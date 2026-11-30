@@ -28,6 +28,13 @@ export type Employee = {
   department_ids?: number[]
   department_names?: string[]
   is_disabled?: boolean
+  /** Chức danh / vị trí theo JD */
+  job_title?: string | null
+  /** Mô tả công việc (từ file JD hoặc JD chung theo phòng ban) */
+  job_description?: string | null
+  /** true = JD chung theo vị trí/phòng ban; false = JD riêng từng người */
+  jd_shared?: boolean | null
+  jd_source?: string | null
   extra?: {
     mainSchoolId?: number | null
     gvcn_class?: string | null
@@ -106,6 +113,7 @@ function matchQuery(e: Employee, q: string) {
     e.email,
     e.main_class,
     e.role_code,
+    e.job_title,
     ...(e.class_names || []),
     ...(e.nodes || []).map((n) => n.name),
   ]

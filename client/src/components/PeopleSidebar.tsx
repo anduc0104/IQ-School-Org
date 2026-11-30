@@ -37,7 +37,11 @@ function EmployeeCard({
   onClick?: () => void
 }) {
   const subtitle =
-    (emp.department_names || [])[0] || employeeDescription(emp) || emp.main_class || null
+    emp.job_title?.replace(/^IQ SCHOOL\s*\|\s*/i, '').split('—')[0].trim() ||
+    (emp.department_names || [])[0] ||
+    employeeDescription(emp) ||
+    emp.main_class ||
+    null
   const tags = emp.nodes || []
 
   return (

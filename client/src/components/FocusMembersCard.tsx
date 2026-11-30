@@ -1,4 +1,4 @@
-import { PanelRight, Users, X } from 'lucide-react'
+import { ChevronLeft, PanelRight, Users, X } from 'lucide-react'
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { api, type Employee, type OrgNode, type SourceSchool } from '../api'
@@ -103,9 +103,14 @@ export function FocusMembersCard({
   const [schools, setSchools] = useState<SourceSchool[]>([])
   const [layout, setLayout] = useState<Layout | null>(null)
   const [activeHighlight, setActiveHighlight] = useState<string | null>(null)
+  const [detail, setDetail] = useState<Employee | null>(null)
   const listRef = useRef<HTMLUListElement>(null)
   const color = node.color || '#0284C7'
   const syncGen = useRef(0)
+
+  useEffect(() => {
+    setDetail(null)
+  }, [node.id])
 
   useEffect(() => {
     let cancelled = false
@@ -222,12 +227,32 @@ export function FocusMembersCard({
           className="flex shrink-0 items-start gap-2 border-b border-slate-200 px-3.5 py-3"
           style={{ backgroundColor: '#ffffff' }}
         >
-          <span className="mt-1 h-3 w-3 shrink-0 rounded-full" style={{ background: color }} />
+          {detail ? (
+            <button
+              type="button"
+              onClick={() => setDetail(null)}
+              className="mt-0.5 shrink-0 rounded-lg p-1 text-slate-500 hover:bg-slate-100"
+              aria-label="Quay lại danh sách"
+            >
+              <ChevronLeft size={18} />
+            </button>
+          ) : (
+            <span className="mt-1 h-3 w-3 shrink-0 rounded-full" style={{ background: color }} />
+          )}
           <div className="min-w-0 flex-1">
-            <p className="truncate text-base font-semibold text-slate-900">{node.name}</p>
+            <p className="truncate text-base font-semibold text-slate-900">
+              {detail ? detail.name : node.name}
+            </p>
             <p className="flex items-center gap-1 text-xs text-slate-500">
-              <Users size={12} aria-hidden />
-              {members.length} nhân sự
+              {detail ? (
+                detail.job_title?.replace(/^IQ SCHOOL\s*\|\s*/i, '').split('—')[0].trim() ||
+                'Mô tả công việc'
+              ) : (
+                <>
+                  <Users size={12} aria-hidden />
+                  {members.length} nhân sự · ấn tên xem JD
+                </>
+              )}
             </p>
           </div>
           <button
@@ -240,49 +265,84 @@ export function FocusMembersCard({
           </button>
         </div>
 
-        <ul
-          ref={listRef}
-          data-no-pan
-          className="min-h-0 flex-1 space-y-1.5 overflow-y-auto overscroll-contain p-2.5"
-          style={{ backgroundColor: '#ffffff' }}
-          onWheel={(e) => {
-            if (e.ctrlKey || e.metaKey) return
-            e.stopPropagation()
-          }}
-        >
-          {members.map((m) => {
-            const highlighted = activeHighlight === m.id
-            return (
-              <li
-                key={m.id}
-                data-member-id={m.id}
-                className={`rounded-xl border px-3 py-2.5 transition ${
-                  highlighted
-                    ? 'border-sky-400 bg-sky-50 ring-2 ring-sky-300/70'
-                    : 'border-slate-200'
-                }`}
-                style={{ backgroundColor: highlighted ? undefined : '#f8fafc' }}
-              >
-                <p className="text-sm text-slate-700">
-                  <span className="font-semibold text-slate-900">{m.name}</span>
-                  <span className="text-slate-500"> - [{schoolLabel(m, schoolsById)}]</span>
+        {detail ? (
+          <div
+            data-no-pan
+            className="min-h-0 flex-1 space-y-3 overflow-y-auto overscroll-contain p-3"
+            style={{ backgroundColor: '#ffffff' }}
+            onWheel={(e) => {
+              if (e.ctrlKey || e.metaKey) return
+              e.stopPropagation()
+            }}
+          >
+            <div className="flex flex-wrap gap-1">
+              {(detail.nodes || []).map((n) => (
+                <TagPill key={n.id} label={n.name} color={n.color} size="sm" />
+              ))}
+            </div>
+            <div className="rounded-xl border border-amber-100 bg-amber-50/80 p-3">
+              <div className="mb-1.5 flex items-center gap-2">
+                <p className="text-[11px] font-semibold tracking-wide text-amber-900/80 uppercase">
+                  Mô tả công việc
                 </p>
-                <div className="mt-1.5 flex flex-wrap gap-1">
-                  {(m.nodes || []).length ? (
-                    (m.nodes || []).map((n) => (
-                      <TagPill key={n.id} label={n.name} color={n.color} size="sm" />
-                    ))
-                  ) : (
-                    <span className="text-[11px] text-slate-400">Chưa gắn node</span>
-                  )}
-                </div>
-              </li>
-            )
-          })}
-          {!members.length && (
-            <li className="px-2 py-6 text-center text-sm text-slate-500">Chưa có nhân sự</li>
-          )}
-        </ul>
+                {detail.jd_shared != null && (
+                  <span className="rounded-full bg-white/80 px-1.5 py-0.5 text-[10px] font-semibold text-slate-600">
+                    {detail.jd_shared ? 'JD chung' : 'JD riêng'}
+                  </span>
+                )}
+              </div>
+              <p className="text-xs leading-relaxed whitespace-pre-wrap text-slate-800">
+                {detail.job_description || 'Chưa có mô tả công việc.'}
+              </p>
+            </div>
+          </div>
+        ) : (
+          <ul
+            ref={listRef}
+            data-no-pan
+            className="min-h-0 flex-1 space-y-1.5 overflow-y-auto overscroll-contain p-2.5"
+            style={{ backgroundColor: '#ffffff' }}
+            onWheel={(e) => {
+              if (e.ctrlKey || e.metaKey) return
+              e.stopPropagation()
+            }}
+          >
+            {members.map((m) => {
+              const highlighted = activeHighlight === m.id
+              return (
+                <li key={m.id} data-member-id={m.id}>
+                  <button
+                    type="button"
+                    onClick={() => setDetail(m)}
+                    className={`w-full rounded-xl border px-3 py-2.5 text-left transition ${
+                      highlighted
+                        ? 'border-sky-400 bg-sky-50 ring-2 ring-sky-300/70'
+                        : 'border-slate-200 hover:border-sky-200 hover:bg-sky-50/50'
+                    }`}
+                    style={{ backgroundColor: highlighted ? undefined : '#f8fafc' }}
+                  >
+                    <p className="text-sm text-slate-700">
+                      <span className="font-semibold text-slate-900">{m.name}</span>
+                      <span className="text-slate-500"> - [{schoolLabel(m, schoolsById)}]</span>
+                    </p>
+                    <div className="mt-1.5 flex flex-wrap gap-1">
+                      {(m.nodes || []).length ? (
+                        (m.nodes || []).map((n) => (
+                          <TagPill key={n.id} label={n.name} color={n.color} size="sm" />
+                        ))
+                      ) : (
+                        <span className="text-[11px] text-slate-400">Chưa gắn node</span>
+                      )}
+                    </div>
+                  </button>
+                </li>
+              )
+            })}
+            {!members.length && (
+              <li className="px-2 py-6 text-center text-sm text-slate-500">Chưa có nhân sự</li>
+            )}
+          </ul>
+        )}
 
         <div className="flex shrink-0 border-t border-slate-200 p-2.5" style={{ backgroundColor: '#ffffff' }}>
           <button

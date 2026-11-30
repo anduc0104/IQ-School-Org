@@ -67,7 +67,11 @@
           "color": "#8B5CF6",
           "is_primary": true
         }
-      ]
+      ],
+      "job_title": "IT",
+      "job_description": "• Số hóa / biên soạn nội dung giảng dạy; chuẩn hóa format theo guideline.\n• Quản lý kho nội dung học thuật; hỗ trợ phần mềm nhà trường, tài khoản, thiết bị.",
+      "jd_shared": true,
+      "jd_source": "fallback/IT"
     },
     {
       "id": "fc84e13e-b291-4e9e-9506-1793ff9180ff",
@@ -127,7 +131,11 @@
           "color": "#8B5CF6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "IT",
+      "job_description": "• Số hóa / biên soạn nội dung giảng dạy; chuẩn hóa format theo guideline.\n• Quản lý kho nội dung học thuật; hỗ trợ phần mềm nhà trường, tài khoản, thiết bị.",
+      "jd_shared": true,
+      "jd_source": "fallback/IT"
     },
     {
       "id": "d904fc6a-6597-4ba5-b57a-2a354cb7ab08",
@@ -165,7 +173,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIẾNG ANH TIỂU HỌC",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, ăn sáng; Yakult 7h50; CN điểm danh, báo ăn, OA; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra Lesson Plan, PPT, Worksheet, Flashcards và Teaching Aids. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Anh theo TKB; duy trì LSE, kiểm tra hiểu bài, phân hóa HS. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn Lesson Plan, chấm workbook/worksheet, sửa lỗi ngôn ngữ, cập nhật điểm và hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố nghe, nói, đọc, viết; hỗ trợ HS chưa đạt; ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "f9d45a96-8613-46f5-8e40-4b5f8b163e07",
@@ -302,7 +314,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIẾNG ANH TIỂU HỌC",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, ăn sáng; Yakult 7h50; CN điểm danh, báo ăn, OA; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra Lesson Plan, PPT, Worksheet, Flashcards và Teaching Aids. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Anh theo TKB; duy trì LSE, kiểm tra hiểu bài, phân hóa HS. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn Lesson Plan, chấm workbook/worksheet, sửa lỗi ngôn ngữ, cập nhật điểm và hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố nghe, nói, đọc, viết; hỗ trợ HS chưa đạt; ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "0caa4594-befb-4f62-adf1-34c873565a04",
@@ -340,7 +356,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Hỗ trợ/đợi lớp",
+      "job_description": "• Hỗ trợ quản lý lớp khi GV dạy tiết / đợi lớp; chăm sóc HS khoảng giao ca.\n• Hỗ trợ bán trú, đưa đón trong khung giờ được phân.\n• Phối hợp GVCN đảm bảo an toàn và nề nếp học sinh.",
+      "jd_shared": true,
+      "jd_source": "fallback/Hỗ trợ/đợi lớp"
     },
     {
       "id": "b052c8a3-1529-4ecd-b2ae-41d00c4185fe",
@@ -423,7 +443,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Không mặc định là GVCN; không làm thay nhiệm vụ y tế. Thống nhất lịch hỗ trợ với quản lý.",
+      "job_description": "• Kế hoạch – giáo án: Lập kế hoạch tuần theo Lesson Plan (nội dung học, hoạt động dạy); chuẩn bị giáo án, học liệu và giáo cụ trước mỗi tiết.\n• Giảng dạy: Dạy đúng TKB từng lớp; thiết kế trò chơi và bài tập sau mỗi tiết; điều chỉnh hoạt động phù hợp lứa tuổi.\n• Môi trường ngôn ngữ: Sử dụng 100% Tiếng Trung trong quá trình dạy; tối đa Tiếng Trung khi giao tiếp với HS; thực hiện nghiêm túc Let’s Speak Chinese (LSPC). Giải thích bằng ngôn ngữ phù hợp khi cần bảo đảm an toàn hoặc học sinh chưa hiểu.\n• Theo dõi học sinh: Nắm tâm lý, năng lực từng lứa tuổi; theo dõi mức độ hiểu bài, củng cố HS còn yếu; rèn kỹ năng và sự tự tin.\n• Bài tập – minh chứng: Gửi bài tập, Link video bài học đã chuẩn bị vào nhóm Zalo lớp theo quy định. Kiểm tra định kì 2 tháng/ 1 bài KT giấy; cuối kỳ 1 video/HS.\n• Phát triển chuyên môn: Chuẩn bị Assembly cùng Leader; tham gia Training của Leaders, hoạt động văn – thể – mỹ, chương trình và sự kiện của trường.\n• Nhiệm vụ: Yêu cầu thực hiện\n• Đón – trả học sinh: Hỗ trợ điểm danh, ổn định nề nếp, bàn giao đúng người theo quy trình; phối hợp GVCN cập nhật sĩ số, báo ăn.\n• Ăn trưa: Hướng dẫn rửa tay, xếp hàng, hỗ trợ chia suất theo quy trình; lưu ý dị ứng, chế độ ăn riêng; giám sát trẻ ăn an toàn.\n• Nghỉ trưa: Chuẩn bị chỗ ngủ, quản lý sĩ số, giữ yên tĩnh; giám sát trong ca trực, bàn giao khi đổi ca.\n• Vệ sinh – 5S: Rèn vệ sinh cá nhân, sắp xếp đồ dùng, giữ khu vực lớp và bán trú gọn gàng; báo nguy cơ mất an toàn.\n• Chăm sóc – hỗ trợ: Hỗ trợ HS trong giờ chuyển tiết, ra chơi; dạy thay hoặc quản lớp theo phân công; báo GVCN, y tế khi HS có vấn đề sức khỏe.",
+      "jd_shared": true,
+      "jd_source": "JD_Giao_vien_Tieng_Trung_IQ.xlsx"
     },
     {
       "id": "d0389142-68d3-4ede-8d82-82a22f079537",
@@ -577,7 +601,11 @@
           "color": "#8B5CF6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Vệ sinh",
+      "job_description": "• Vệ sinh lớp học, hành lang, WC, sân theo checklist hàng ngày.\n• Giám sát chấm công tổ VS; order hóa chất; đảm bảo 5S toàn trường.",
+      "jd_shared": true,
+      "jd_source": "fallback/Vệ sinh"
     },
     {
       "id": "7d67e2ce-e643-492c-9305-05b71d1d0248",
@@ -695,7 +723,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN MẦM NON",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước hoạt động: Soạn kế hoạch giáo dục, giáo án; chuẩn bị học liệu, đồ chơi theo chủ đề và độ tuổi. — Đủ học liệu, đúng mục tiêu.\n• Buổi sáng: Chủ trì hoạt động giáo dục mầm non bằng tiếng Việt, chơi góc, ngoài trời; quan sát, rèn kỹ năng và phân hóa trẻ. — Trẻ tham gia, tiến bộ theo độ tuổi.\n• Chuyển hoạt động: Phối hợp VET/FET quản trẻ, kiểm đếm khi di chuyển; rèn nền nếp, vệ sinh, uống nước. — Không bỏ sót trẻ.\n• Thời gian không trực: Hoàn thiện hồ sơ lớp, đánh giá trẻ; chuẩn bị hoạt động, trao đổi với VET về trẻ cần hỗ trợ. — Hồ sơ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "e499e14d-162f-4bf1-8581-53f49e61d22e",
@@ -783,7 +815,11 @@
           "color": "#10B981",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "JD GIÁO VIÊN MỸ THUẬT",
+      "job_description": "• Chuyên môn chung / Kế hoạch – giáo án: Lập kế hoạch tuần theo chương trình, chuẩn bị giáo án, học liệu và thiết bị trước mỗi tiết.\n• Chuyên môn chung / Giảng dạy: Dạy đúng TKB; tổ chức thực hành, phân hóa theo độ tuổi và năng lực; quản lý sĩ số, nề nếp.\n• Chuyên môn chung / Đánh giá học sinh: Theo dõi tiến bộ, nhận xét sản phẩm/kỹ năng; hỗ trợ học sinh còn hạn chế; cập nhật kết quả theo quy định.\n• Chuyên môn chung / Phối hợp chuyên môn: Tham gia sinh hoạt chuyên môn, đào tạo, dự giờ; phối hợp GVCN trao đổi tình hình học sinh và phụ huynh.\n• Chuyên môn chung / Sự kiện – CLB: Tham gia Assembly, CLB, hội thi, sự kiện theo phân công; lập kế hoạch, tập luyện và chuẩn bị dụng cụ.\n• Chuyên môn chung / 5S – tài sản: Kiểm kê, sử dụng và bảo quản thiết bị; vệ sinh, sắp xếp phòng bộ môn sau tiết; báo hỏng, thiếu.\n• Chuyên môn chung / An toàn: Kiểm tra nguy cơ trước hoạt động; giám sát học sinh; dừng hoạt động không an toàn, báo ngay sự cố và phối hợp y tế.\n• Đặc thù bộ môn / Chuẩn bị vật liệu: Chuẩn bị giấy, màu, bút, vật liệu tạo hình; kiểm tra kéo, keo và vật liệu phù hợp độ tuổi.\n• Đặc thù bộ môn / Thực hành mỹ thuật: Hướng dẫn đường nét, màu sắc, bố cục, tạo hình; làm mẫu vừa đủ, khuyến khích sáng tạo riêng.\n• Đặc thù bộ môn / Sản phẩm – triển lãm: Lưu minh chứng, nhận xét quá trình; trưng bày sản phẩm, trang trí sự kiện theo phân công.\n• Hỗ trợ lớp (khi được giao) / Đón – trả học sinh: Hỗ trợ điểm danh, báo ăn, đón/trả đúng quy trình; bàn giao sĩ số cho GVCN.\n• Hỗ trợ lớp (khi được giao) / Bán trú: Hướng dẫn rửa tay, ăn uống, vệ sinh cá nhân; lưu ý dị ứng/suất ăn riêng; giám sát nghỉ trưa và bàn giao khi đổi ca.\n• Hỗ trợ lớp (khi được giao) / Hỗ trợ lớp: Hỗ trợ chuyển tiết, ra chơi, quản lý lớp hoặc dạy thay theo phân công; phối hợp xử lý phát sinh.\n• Quy trình ngày / Đầu ngày: Kiểm tra TKB, lịch hỗ trợ, giáo án, thiết bị và thông tin học sinh.\n• Quy trình ngày / Trong và sau tiết: Dạy học, thực hành, nhận xét, bàn giao học sinh; thu dọn thiết bị.\n• Quy trình ngày / Cuối ngày: Cập nhật tiến độ, xử lý tồn đọng, chuẩn bị ngày mai.",
+      "jd_shared": true,
+      "jd_source": "JD_Nang_khieu_IQ_3.xlsx / Mỹ thuật"
     },
     {
       "id": "cfbb2060-9a10-472d-978d-cdd0daccfbb0",
@@ -850,7 +886,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN MẦM NON",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước hoạt động: Soạn kế hoạch giáo dục, giáo án; chuẩn bị học liệu, đồ chơi theo chủ đề và độ tuổi. — Đủ học liệu, đúng mục tiêu.\n• Buổi sáng: Chủ trì hoạt động giáo dục mầm non bằng tiếng Việt, chơi góc, ngoài trời; quan sát, rèn kỹ năng và phân hóa trẻ. — Trẻ tham gia, tiến bộ theo độ tuổi.\n• Chuyển hoạt động: Phối hợp VET/FET quản trẻ, kiểm đếm khi di chuyển; rèn nền nếp, vệ sinh, uống nước. — Không bỏ sót trẻ.\n• Thời gian không trực: Hoàn thiện hồ sơ lớp, đánh giá trẻ; chuẩn bị hoạt động, trao đổi với VET về trẻ cần hỗ trợ. — Hồ sơ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "d0cb0be4-42b4-41d0-99f5-43635e61e1b3",
@@ -916,7 +956,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "JD GIÁO VIÊN MỸ THUẬT",
+      "job_description": "• Chuyên môn chung / Kế hoạch – giáo án: Lập kế hoạch tuần theo chương trình, chuẩn bị giáo án, học liệu và thiết bị trước mỗi tiết.\n• Chuyên môn chung / Giảng dạy: Dạy đúng TKB; tổ chức thực hành, phân hóa theo độ tuổi và năng lực; quản lý sĩ số, nề nếp.\n• Chuyên môn chung / Đánh giá học sinh: Theo dõi tiến bộ, nhận xét sản phẩm/kỹ năng; hỗ trợ học sinh còn hạn chế; cập nhật kết quả theo quy định.\n• Chuyên môn chung / Phối hợp chuyên môn: Tham gia sinh hoạt chuyên môn, đào tạo, dự giờ; phối hợp GVCN trao đổi tình hình học sinh và phụ huynh.\n• Chuyên môn chung / Sự kiện – CLB: Tham gia Assembly, CLB, hội thi, sự kiện theo phân công; lập kế hoạch, tập luyện và chuẩn bị dụng cụ.\n• Chuyên môn chung / 5S – tài sản: Kiểm kê, sử dụng và bảo quản thiết bị; vệ sinh, sắp xếp phòng bộ môn sau tiết; báo hỏng, thiếu.\n• Chuyên môn chung / An toàn: Kiểm tra nguy cơ trước hoạt động; giám sát học sinh; dừng hoạt động không an toàn, báo ngay sự cố và phối hợp y tế.\n• Đặc thù bộ môn / Chuẩn bị vật liệu: Chuẩn bị giấy, màu, bút, vật liệu tạo hình; kiểm tra kéo, keo và vật liệu phù hợp độ tuổi.\n• Đặc thù bộ môn / Thực hành mỹ thuật: Hướng dẫn đường nét, màu sắc, bố cục, tạo hình; làm mẫu vừa đủ, khuyến khích sáng tạo riêng.\n• Đặc thù bộ môn / Sản phẩm – triển lãm: Lưu minh chứng, nhận xét quá trình; trưng bày sản phẩm, trang trí sự kiện theo phân công.\n• Hỗ trợ lớp (khi được giao) / Đón – trả học sinh: Hỗ trợ điểm danh, báo ăn, đón/trả đúng quy trình; bàn giao sĩ số cho GVCN.\n• Hỗ trợ lớp (khi được giao) / Bán trú: Hướng dẫn rửa tay, ăn uống, vệ sinh cá nhân; lưu ý dị ứng/suất ăn riêng; giám sát nghỉ trưa và bàn giao khi đổi ca.\n• Hỗ trợ lớp (khi được giao) / Hỗ trợ lớp: Hỗ trợ chuyển tiết, ra chơi, quản lý lớp hoặc dạy thay theo phân công; phối hợp xử lý phát sinh.\n• Quy trình ngày / Đầu ngày: Kiểm tra TKB, lịch hỗ trợ, giáo án, thiết bị và thông tin học sinh.\n• Quy trình ngày / Trong và sau tiết: Dạy học, thực hành, nhận xét, bàn giao học sinh; thu dọn thiết bị.\n• Quy trình ngày / Cuối ngày: Cập nhật tiến độ, xử lý tồn đọng, chuẩn bị ngày mai.",
+      "jd_shared": true,
+      "jd_source": "JD_Nang_khieu_IQ_3.xlsx / Mỹ thuật"
     },
     {
       "id": "1b26f8c3-db29-4012-bdc1-a741860bbcd2",
@@ -984,7 +1028,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Foreign English Teacher (FET) – Giáo viên nước ngoài",
+      "job_description": "• Planning / Kế hoạch / Lesson preparation / Giáo án: Prepare weekly plans, materials and differentiated activities aligned with the assigned IQ curriculum. Lập kế hoạch tuần, chuẩn bị học liệu, phân hóa theo chương trình IQ được giao.\n• Teaching / Giảng dạy / Timetable / TKB: Teach assigned classes on time; follow learning objectives; use age-appropriate English, interactive tasks and checks for understanding. Dạy đúng TKB, mục tiêu; tăng tương tác tiếng Anh, kiểm tra mức độ hiểu bài.\n• Teaching / Giảng dạy / English environment / Môi trường TA: Model accurate pronunciation and natural classroom English; encourage all pupils to speak. Làm mẫu phát âm, giao tiếp tự nhiên; khuyến khích mọi HS nói tiếng Anh.\n• Assessment / Đánh giá / Progress / Tiến bộ: Assess learning, give constructive feedback, record progress and identify pupils needing support. Đánh giá, phản hồi, cập nhật tiến bộ và HS cần hỗ trợ.\n• Class management / Quản lớp / Safety & discipline / An toàn: Maintain positive discipline; supervise pupils; never leave a class without handover; report incidents immediately. Quản lớp tích cực, không bỏ lớp khi chưa bàn giao, báo ngay sự cố.\n• Coordination / Phối hợp / VET & teaching assistants: Agree lesson roles, share materials and feedback with Vietnamese teachers; communicate with parents through designated channels. Thống nhất vai trò với GV Việt Nam, trợ giảng; trao đổi PH qua kênh được phân công.\n• Attendance / Chuyên cần / Leave & cover / Nghỉ và dạy thay: Notify coordinator and HR promptly if unable to teach; follow leave procedures; provide medical documentation where required and share lesson materials for cover when possible. Báo điều phối và HR sớm khi nghỉ; thực hiện quy trình nghỉ, cung cấp giấy khám khi được yêu cầu hợp lệ, gửi học liệu dạy thay nếu có thể.\n• Compliance / Tuân thủ / Documents / Hồ sơ: Coordinate with HR on visa, work permit and required documents; flag expiry or changes early. Phối hợp HR về visa, giấy phép lao động và hồ sơ; báo sớm khi sắp hết hạn hoặc thay đổi.\n• Development / Phát triển / Training & events / Đào tạo: Attend assigned meetings, observations, training, Assembly, clubs and school events. Tham gia họp, dự giờ, đào tạo, Assembly, CLB, sự kiện theo phân công.…",
+      "jd_shared": true,
+      "jd_source": "JD_GVNN_FET_IQ.xlsx"
     },
     {
       "id": "429f4949-792b-4d6c-bec4-32dc9bde9c45",
@@ -1297,7 +1345,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIẾNG ANH TIỂU HỌC",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, ăn sáng; Yakult 7h50; CN điểm danh, báo ăn, OA; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra Lesson Plan, PPT, Worksheet, Flashcards và Teaching Aids. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Anh theo TKB; duy trì LSE, kiểm tra hiểu bài, phân hóa HS. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn Lesson Plan, chấm workbook/worksheet, sửa lỗi ngôn ngữ, cập nhật điểm và hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố nghe, nói, đọc, viết; hỗ trợ HS chưa đạt; ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "4e77e6e7-6987-4422-a10e-dc0167fbe10d",
@@ -1345,7 +1397,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Không mặc định là GVCN; không làm thay nhiệm vụ y tế. Thống nhất lịch hỗ trợ với quản lý.",
+      "job_description": "• Kế hoạch – giáo án: Lập kế hoạch tuần theo Lesson Plan (nội dung học, hoạt động dạy); chuẩn bị giáo án, học liệu và giáo cụ trước mỗi tiết.\n• Giảng dạy: Dạy đúng TKB từng lớp; thiết kế trò chơi và bài tập sau mỗi tiết; điều chỉnh hoạt động phù hợp lứa tuổi.\n• Môi trường ngôn ngữ: Sử dụng 100% Tiếng Trung trong quá trình dạy; tối đa Tiếng Trung khi giao tiếp với HS; thực hiện nghiêm túc Let’s Speak Chinese (LSPC). Giải thích bằng ngôn ngữ phù hợp khi cần bảo đảm an toàn hoặc học sinh chưa hiểu.\n• Theo dõi học sinh: Nắm tâm lý, năng lực từng lứa tuổi; theo dõi mức độ hiểu bài, củng cố HS còn yếu; rèn kỹ năng và sự tự tin.\n• Bài tập – minh chứng: Gửi bài tập, Link video bài học đã chuẩn bị vào nhóm Zalo lớp theo quy định. Kiểm tra định kì 2 tháng/ 1 bài KT giấy; cuối kỳ 1 video/HS.\n• Phát triển chuyên môn: Chuẩn bị Assembly cùng Leader; tham gia Training của Leaders, hoạt động văn – thể – mỹ, chương trình và sự kiện của trường.\n• Nhiệm vụ: Yêu cầu thực hiện\n• Đón – trả học sinh: Hỗ trợ điểm danh, ổn định nề nếp, bàn giao đúng người theo quy trình; phối hợp GVCN cập nhật sĩ số, báo ăn.\n• Ăn trưa: Hướng dẫn rửa tay, xếp hàng, hỗ trợ chia suất theo quy trình; lưu ý dị ứng, chế độ ăn riêng; giám sát trẻ ăn an toàn.\n• Nghỉ trưa: Chuẩn bị chỗ ngủ, quản lý sĩ số, giữ yên tĩnh; giám sát trong ca trực, bàn giao khi đổi ca.\n• Vệ sinh – 5S: Rèn vệ sinh cá nhân, sắp xếp đồ dùng, giữ khu vực lớp và bán trú gọn gàng; báo nguy cơ mất an toàn.\n• Chăm sóc – hỗ trợ: Hỗ trợ HS trong giờ chuyển tiết, ra chơi; dạy thay hoặc quản lớp theo phân công; báo GVCN, y tế khi HS có vấn đề sức khỏe.",
+      "jd_shared": true,
+      "jd_source": "JD_Giao_vien_Tieng_Trung_IQ.xlsx"
     },
     {
       "id": "207a98d4-d66e-4835-9fcd-46a14d1532ff",
@@ -1414,7 +1470,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIẾNG ANH TIỂU HỌC",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, ăn sáng; Yakult 7h50; CN điểm danh, báo ăn, OA; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra Lesson Plan, PPT, Worksheet, Flashcards và Teaching Aids. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Anh theo TKB; duy trì LSE, kiểm tra hiểu bài, phân hóa HS. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn Lesson Plan, chấm workbook/worksheet, sửa lỗi ngôn ngữ, cập nhật điểm và hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố nghe, nói, đọc, viết; hỗ trợ HS chưa đạt; ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "43d91ac4-a5e6-4cb5-8a53-e3ae59983aa1",
@@ -1553,7 +1613,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN MẦM NON",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước hoạt động: Soạn kế hoạch giáo dục, giáo án; chuẩn bị học liệu, đồ chơi theo chủ đề và độ tuổi. — Đủ học liệu, đúng mục tiêu.\n• Buổi sáng: Chủ trì hoạt động giáo dục mầm non bằng tiếng Việt, chơi góc, ngoài trời; quan sát, rèn kỹ năng và phân hóa trẻ. — Trẻ tham gia, tiến bộ theo độ tuổi.\n• Chuyển hoạt động: Phối hợp VET/FET quản trẻ, kiểm đếm khi di chuyển; rèn nền nếp, vệ sinh, uống nước. — Không bỏ sót trẻ.\n• Thời gian không trực: Hoàn thiện hồ sơ lớp, đánh giá trẻ; chuẩn bị hoạt động, trao đổi với VET về trẻ cần hỗ trợ. — Hồ sơ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "04aa0def-3bec-4554-b75c-2869e768adb8",
@@ -1661,7 +1725,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TRỢ GIẢNG TIẾNG ANH MẦM NON (VET)",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước tiết TA: Chuẩn bị bài theo Lesson Plan/KHT, thẻ từ vựng tuần, giáo cụ; thống nhất với FET nội dung và cách quản lớp. — Học liệu đầy đủ.\n• Tiết tiếng Anh: Dạy theo TKB; hỗ trợ FET, quản lớp; cover khi FET nghỉ theo phân công; sử dụng 100% TA trong giờ dạy. — Đạt mục tiêu, bảo đảm an toàn.\n• Chuyển hoạt động: Thực hiện LSPE, tối đa TA khi giao tiếp; phối hợp GVMN quản trẻ, kiểm đếm, rèn kỹ năng và nền nếp. — Trẻ an toàn, có cơ hội giao tiếp.\n• Thời gian không trực: Soạn KHT, chuẩn bị Assembly cùng FET/VET; củng cố cho trẻ còn yếu, theo dõi sự tự tin và tiến bộ. — Học liệu và hỗ trợ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "f81002cd-7eb9-428a-be8c-01df51c5f034",
@@ -1761,7 +1829,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Foreign English Teacher (FET) – Giáo viên nước ngoài",
+      "job_description": "• Planning / Kế hoạch / Lesson preparation / Giáo án: Prepare weekly plans, materials and differentiated activities aligned with the assigned IQ curriculum. Lập kế hoạch tuần, chuẩn bị học liệu, phân hóa theo chương trình IQ được giao.\n• Teaching / Giảng dạy / Timetable / TKB: Teach assigned classes on time; follow learning objectives; use age-appropriate English, interactive tasks and checks for understanding. Dạy đúng TKB, mục tiêu; tăng tương tác tiếng Anh, kiểm tra mức độ hiểu bài.\n• Teaching / Giảng dạy / English environment / Môi trường TA: Model accurate pronunciation and natural classroom English; encourage all pupils to speak. Làm mẫu phát âm, giao tiếp tự nhiên; khuyến khích mọi HS nói tiếng Anh.\n• Assessment / Đánh giá / Progress / Tiến bộ: Assess learning, give constructive feedback, record progress and identify pupils needing support. Đánh giá, phản hồi, cập nhật tiến bộ và HS cần hỗ trợ.\n• Class management / Quản lớp / Safety & discipline / An toàn: Maintain positive discipline; supervise pupils; never leave a class without handover; report incidents immediately. Quản lớp tích cực, không bỏ lớp khi chưa bàn giao, báo ngay sự cố.\n• Coordination / Phối hợp / VET & teaching assistants: Agree lesson roles, share materials and feedback with Vietnamese teachers; communicate with parents through designated channels. Thống nhất vai trò với GV Việt Nam, trợ giảng; trao đổi PH qua kênh được phân công.\n• Attendance / Chuyên cần / Leave & cover / Nghỉ và dạy thay: Notify coordinator and HR promptly if unable to teach; follow leave procedures; provide medical documentation where required and share lesson materials for cover when possible. Báo điều phối và HR sớm khi nghỉ; thực hiện quy trình nghỉ, cung cấp giấy khám khi được yêu cầu hợp lệ, gửi học liệu dạy thay nếu có thể.\n• Compliance / Tuân thủ / Documents / Hồ sơ: Coordinate with HR on visa, work permit and required documents; flag expiry or changes early. Phối hợp HR về visa, giấy phép lao động và hồ sơ; báo sớm khi sắp hết hạn hoặc thay đổi.\n• Development / Phát triển / Training & events / Đào tạo: Attend assigned meetings, observations, training, Assembly, clubs and school events. Tham gia họp, dự giờ, đào tạo, Assembly, CLB, sự kiện theo phân công.…",
+      "jd_shared": true,
+      "jd_source": "JD_GVNN_FET_IQ.xlsx"
     },
     {
       "id": "4861e2f3-a636-421f-ada9-874ce54d6f9c",
@@ -1857,7 +1929,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Foreign English Teacher (FET) – Giáo viên nước ngoài",
+      "job_description": "• Planning / Kế hoạch / Lesson preparation / Giáo án: Prepare weekly plans, materials and differentiated activities aligned with the assigned IQ curriculum. Lập kế hoạch tuần, chuẩn bị học liệu, phân hóa theo chương trình IQ được giao.\n• Teaching / Giảng dạy / Timetable / TKB: Teach assigned classes on time; follow learning objectives; use age-appropriate English, interactive tasks and checks for understanding. Dạy đúng TKB, mục tiêu; tăng tương tác tiếng Anh, kiểm tra mức độ hiểu bài.\n• Teaching / Giảng dạy / English environment / Môi trường TA: Model accurate pronunciation and natural classroom English; encourage all pupils to speak. Làm mẫu phát âm, giao tiếp tự nhiên; khuyến khích mọi HS nói tiếng Anh.\n• Assessment / Đánh giá / Progress / Tiến bộ: Assess learning, give constructive feedback, record progress and identify pupils needing support. Đánh giá, phản hồi, cập nhật tiến bộ và HS cần hỗ trợ.\n• Class management / Quản lớp / Safety & discipline / An toàn: Maintain positive discipline; supervise pupils; never leave a class without handover; report incidents immediately. Quản lớp tích cực, không bỏ lớp khi chưa bàn giao, báo ngay sự cố.\n• Coordination / Phối hợp / VET & teaching assistants: Agree lesson roles, share materials and feedback with Vietnamese teachers; communicate with parents through designated channels. Thống nhất vai trò với GV Việt Nam, trợ giảng; trao đổi PH qua kênh được phân công.\n• Attendance / Chuyên cần / Leave & cover / Nghỉ và dạy thay: Notify coordinator and HR promptly if unable to teach; follow leave procedures; provide medical documentation where required and share lesson materials for cover when possible. Báo điều phối và HR sớm khi nghỉ; thực hiện quy trình nghỉ, cung cấp giấy khám khi được yêu cầu hợp lệ, gửi học liệu dạy thay nếu có thể.\n• Compliance / Tuân thủ / Documents / Hồ sơ: Coordinate with HR on visa, work permit and required documents; flag expiry or changes early. Phối hợp HR về visa, giấy phép lao động và hồ sơ; báo sớm khi sắp hết hạn hoặc thay đổi.\n• Development / Phát triển / Training & events / Đào tạo: Attend assigned meetings, observations, training, Assembly, clubs and school events. Tham gia họp, dự giờ, đào tạo, Assembly, CLB, sự kiện theo phân công.…",
+      "jd_shared": true,
+      "jd_source": "JD_GVNN_FET_IQ.xlsx"
     },
     {
       "id": "4f5da8f4-4118-4485-86de-9116029a98a0",
@@ -1933,7 +2009,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Foreign English Teacher (FET) – Giáo viên nước ngoài",
+      "job_description": "• Planning / Kế hoạch / Lesson preparation / Giáo án: Prepare weekly plans, materials and differentiated activities aligned with the assigned IQ curriculum. Lập kế hoạch tuần, chuẩn bị học liệu, phân hóa theo chương trình IQ được giao.\n• Teaching / Giảng dạy / Timetable / TKB: Teach assigned classes on time; follow learning objectives; use age-appropriate English, interactive tasks and checks for understanding. Dạy đúng TKB, mục tiêu; tăng tương tác tiếng Anh, kiểm tra mức độ hiểu bài.\n• Teaching / Giảng dạy / English environment / Môi trường TA: Model accurate pronunciation and natural classroom English; encourage all pupils to speak. Làm mẫu phát âm, giao tiếp tự nhiên; khuyến khích mọi HS nói tiếng Anh.\n• Assessment / Đánh giá / Progress / Tiến bộ: Assess learning, give constructive feedback, record progress and identify pupils needing support. Đánh giá, phản hồi, cập nhật tiến bộ và HS cần hỗ trợ.\n• Class management / Quản lớp / Safety & discipline / An toàn: Maintain positive discipline; supervise pupils; never leave a class without handover; report incidents immediately. Quản lớp tích cực, không bỏ lớp khi chưa bàn giao, báo ngay sự cố.\n• Coordination / Phối hợp / VET & teaching assistants: Agree lesson roles, share materials and feedback with Vietnamese teachers; communicate with parents through designated channels. Thống nhất vai trò với GV Việt Nam, trợ giảng; trao đổi PH qua kênh được phân công.\n• Attendance / Chuyên cần / Leave & cover / Nghỉ và dạy thay: Notify coordinator and HR promptly if unable to teach; follow leave procedures; provide medical documentation where required and share lesson materials for cover when possible. Báo điều phối và HR sớm khi nghỉ; thực hiện quy trình nghỉ, cung cấp giấy khám khi được yêu cầu hợp lệ, gửi học liệu dạy thay nếu có thể.\n• Compliance / Tuân thủ / Documents / Hồ sơ: Coordinate with HR on visa, work permit and required documents; flag expiry or changes early. Phối hợp HR về visa, giấy phép lao động và hồ sơ; báo sớm khi sắp hết hạn hoặc thay đổi.\n• Development / Phát triển / Training & events / Đào tạo: Attend assigned meetings, observations, training, Assembly, clubs and school events. Tham gia họp, dự giờ, đào tạo, Assembly, CLB, sự kiện theo phân công.…",
+      "jd_shared": true,
+      "jd_source": "JD_GVNN_FET_IQ.xlsx"
     },
     {
       "id": "e2094f78-f5dc-4c47-85cc-d6a1e33cd6df",
@@ -2021,7 +2101,11 @@
           "color": "#10B981",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Y tế",
+      "job_description": "• Sơ cấp cứu, theo dõi sức khỏe HS; tư vấn/phối hợp PH khi ốm.\n• Hồ sơ–báo cáo y tế; kiểm soát vệ sinh–ATTP; quản lý tủ thuốc.\n• Khám SK định kỳ; hỗ trợ y tế dã ngoại/sự kiện.",
+      "jd_shared": true,
+      "jd_source": "fallback/Y tế"
     },
     {
       "id": "2632fd3b-d9a2-420f-8da2-8d826a4f6140",
@@ -2122,7 +2206,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIẾNG ANH TIỂU HỌC",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, ăn sáng; Yakult 7h50; CN điểm danh, báo ăn, OA; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra Lesson Plan, PPT, Worksheet, Flashcards và Teaching Aids. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Anh theo TKB; duy trì LSE, kiểm tra hiểu bài, phân hóa HS. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn Lesson Plan, chấm workbook/worksheet, sửa lỗi ngôn ngữ, cập nhật điểm và hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố nghe, nói, đọc, viết; hỗ trợ HS chưa đạt; ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "4a75cb88-8c97-45ed-8ef7-ff99feeb37f2",
@@ -2234,7 +2322,11 @@
           "color": "#8B5CF6",
           "is_primary": true
         }
-      ]
+      ],
+      "job_title": "IT",
+      "job_description": "• Số hóa / biên soạn nội dung giảng dạy; chuẩn hóa format theo guideline.\n• Quản lý kho nội dung học thuật; hỗ trợ phần mềm nhà trường, tài khoản, thiết bị.",
+      "jd_shared": true,
+      "jd_source": "fallback/IT"
     },
     {
       "id": "0012fdd6-0313-4238-9c4e-c2bbed78c257",
@@ -2307,7 +2399,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN MẦM NON",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước hoạt động: Soạn kế hoạch giáo dục, giáo án; chuẩn bị học liệu, đồ chơi theo chủ đề và độ tuổi. — Đủ học liệu, đúng mục tiêu.\n• Buổi sáng: Chủ trì hoạt động giáo dục mầm non bằng tiếng Việt, chơi góc, ngoài trời; quan sát, rèn kỹ năng và phân hóa trẻ. — Trẻ tham gia, tiến bộ theo độ tuổi.\n• Chuyển hoạt động: Phối hợp VET/FET quản trẻ, kiểm đếm khi di chuyển; rèn nền nếp, vệ sinh, uống nước. — Không bỏ sót trẻ.\n• Thời gian không trực: Hoàn thiện hồ sơ lớp, đánh giá trẻ; chuẩn bị hoạt động, trao đổi với VET về trẻ cần hỗ trợ. — Hồ sơ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "1ca03df6-3a8c-4996-9115-c69cde04c5bb",
@@ -2349,7 +2445,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TRỢ GIẢNG TIẾNG ANH MẦM NON (VET)",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước tiết TA: Chuẩn bị bài theo Lesson Plan/KHT, thẻ từ vựng tuần, giáo cụ; thống nhất với FET nội dung và cách quản lớp. — Học liệu đầy đủ.\n• Tiết tiếng Anh: Dạy theo TKB; hỗ trợ FET, quản lớp; cover khi FET nghỉ theo phân công; sử dụng 100% TA trong giờ dạy. — Đạt mục tiêu, bảo đảm an toàn.\n• Chuyển hoạt động: Thực hiện LSPE, tối đa TA khi giao tiếp; phối hợp GVMN quản trẻ, kiểm đếm, rèn kỹ năng và nền nếp. — Trẻ an toàn, có cơ hội giao tiếp.\n• Thời gian không trực: Soạn KHT, chuẩn bị Assembly cùng FET/VET; củng cố cho trẻ còn yếu, theo dõi sự tự tin và tiến bộ. — Học liệu và hỗ trợ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "8f0114e0-9812-4774-9a09-0ba763ea032b",
@@ -2451,7 +2551,11 @@
           "color": "#0EA5E9",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "HIỆU TRƯỞNG MẦM NON IQ HÀ ĐÔNG",
+      "job_description": "• 1. An toàn và chăm sóc trẻ: Giám sát đón trẻ, quy trình chăm sóc, giờ ăn sáng/trưa/chiều và nghỉ trưa; nhắc nhở giáo viên thực hiện đúng quy trình; xử lý, báo cáo sự cố kịp thời.\n• 2. Chuyên môn giáo dục: Kiểm tra, sửa giáo án; hướng dẫn GV tiếng Việt thực hiện yêu cầu chuyên môn và hồ sơ của cơ quan quản lý giáo dục; theo dõi việc khắc phục sau góp ý.\n• 3. Hồ sơ và công văn: Kiểm tra email cơ quan quản lý giáo dục; tiếp nhận, phân loại, xử lý công văn; hoàn thiện báo cáo, giấy tờ đúng thời hạn; lưu hồ sơ và minh chứng.\n• 4. Bán trú – dinh dưỡng: Đối chiếu sĩ số báo ăn với bếp; kiểm tra chia suất, cách cho trẻ ăn; quan sát chất lượng bữa ăn, tiếp nhận phản hồi của GV và phối hợp xử lý.\n• 5. 5S và cơ sở vật chất: Kiểm tra sảnh ăn, lớp học, cầu thang, lễ tân, phòng ban; sân, khu vui chơi, sân bóng, hàng rào, khu để xe và lối xe phụ huynh; kiểm tra lại cuối ngày, chấm 5S cuối tháng.\n• 6. Điều phối và kiểm tra: Bao quát toàn trường, hỗ trợ lớp khi cần; kiểm tra ngẫu nhiên checklist cuối ngày; theo dõi việc chưa đạt và yêu cầu khắc phục.\n• Thời gian: Công việc — Kết quả cần kiểm soát\n• 07:30–08:30: Bao quát đón trẻ; kiểm tra chia suất ăn sáng, cách cho trẻ ăn; kiểm tra 5S trong và ngoài trường. — Đón trẻ an toàn; bữa ăn đúng quy trình; phát hiện và giao xử lý điểm chưa đạt.\n• 08:30–09:30: Kiểm tra email, công văn cơ quan quản lý giáo dục. — Có danh sách đầu việc, hạn nộp và hướng xử lý.\n• 09:30–10:00: Đối chiếu sĩ số báo ăn với bếp. — Số suất ăn khớp sĩ số thực tế; xử lý chênh lệch.\n• 10:00–11:30: Xử lý công văn, hồ sơ; sửa giáo án, hỗ trợ GV tiếng Việt; quan sát giờ ăn trưa và tiếp nhận phản hồi. — Hồ sơ đúng tiến độ; giáo án được góp ý; vấn đề bữa ăn được ghi nhận.\n• 11:30–14:00: Ăn trưa; hỗ trợ trông lớp theo phân công. — Trẻ được giám sát an toàn trong thời gian ăn, ngủ và nghỉ trưa.\n• 14:00–17:30: Quan sát ăn chiều; tiếp tục hồ sơ và chuyên môn; kiểm tra lại toàn bộ khuôn viên; kiểm tra ngẫu nhiên checklist cuối giờ. — Các vấn đề phát sinh được xử lý hoặc có người và hạn khắc phục.\n• Cuối tháng: Chấm 5S. — Có kết quả đánh giá và danh sách nội dung cần cải thiện.\n• Giờ: Nội dung kiểm tra — Đạt\n• 07:30: Giám sát quy trình đón trẻ đầu giờ. — ☐",
+      "jd_shared": false,
+      "jd_source": "JD_Hieu_truong_Mam_non_Le_Nguyet_IQ.docx"
     },
     {
       "id": "ddeec03c-75a5-4183-a053-9d67baa53701",
@@ -2493,7 +2597,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TRỢ GIẢNG TIẾNG ANH MẦM NON (VET)",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước tiết TA: Chuẩn bị bài theo Lesson Plan/KHT, thẻ từ vựng tuần, giáo cụ; thống nhất với FET nội dung và cách quản lớp. — Học liệu đầy đủ.\n• Tiết tiếng Anh: Dạy theo TKB; hỗ trợ FET, quản lớp; cover khi FET nghỉ theo phân công; sử dụng 100% TA trong giờ dạy. — Đạt mục tiêu, bảo đảm an toàn.\n• Chuyển hoạt động: Thực hiện LSPE, tối đa TA khi giao tiếp; phối hợp GVMN quản trẻ, kiểm đếm, rèn kỹ năng và nền nếp. — Trẻ an toàn, có cơ hội giao tiếp.\n• Thời gian không trực: Soạn KHT, chuẩn bị Assembly cùng FET/VET; củng cố cho trẻ còn yếu, theo dõi sự tự tin và tiến bộ. — Học liệu và hỗ trợ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "3cb7603b-d48e-4836-8624-101a61dfcaa3",
@@ -2617,7 +2725,11 @@
           "color": "#3B82F6",
           "is_primary": true
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN MẦM NON",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước hoạt động: Soạn kế hoạch giáo dục, giáo án; chuẩn bị học liệu, đồ chơi theo chủ đề và độ tuổi. — Đủ học liệu, đúng mục tiêu.\n• Buổi sáng: Chủ trì hoạt động giáo dục mầm non bằng tiếng Việt, chơi góc, ngoài trời; quan sát, rèn kỹ năng và phân hóa trẻ. — Trẻ tham gia, tiến bộ theo độ tuổi.\n• Chuyển hoạt động: Phối hợp VET/FET quản trẻ, kiểm đếm khi di chuyển; rèn nền nếp, vệ sinh, uống nước. — Không bỏ sót trẻ.\n• Thời gian không trực: Hoàn thiện hồ sơ lớp, đánh giá trẻ; chuẩn bị hoạt động, trao đổi với VET về trẻ cần hỗ trợ. — Hồ sơ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "2cfb5c06-1117-47f9-9323-0d9d03a3d5d3",
@@ -2665,7 +2777,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIỂU HỌC (TIẾNG VIỆT)",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, quan sát sức khỏe, hướng dẫn cất đồ, ăn sáng; điểm danh, báo ăn trên app; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra giáo án, PPT, phiếu bài tập và đồ dùng dạy học. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Việt theo TKB; rèn đọc, viết, diễn đạt và tính toán theo môn phụ trách. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn giáo án, chấm chữa đầu vở, rèn chữ và trình bày; cập nhật điểm, hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố kiến thức, kèm HS chưa đạt; phối hợp ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "7b98ff52-904d-4826-a0a5-a7a177432951",
@@ -2804,7 +2920,11 @@
           "color": "#8B5CF6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "IT",
+      "job_description": "• Số hóa / biên soạn nội dung giảng dạy; chuẩn hóa format theo guideline.\n• Quản lý kho nội dung học thuật; hỗ trợ phần mềm nhà trường, tài khoản, thiết bị.",
+      "jd_shared": true,
+      "jd_source": "fallback/IT"
     },
     {
       "id": "7dd5caf1-b22f-4e77-8a7e-83ac3212d448",
@@ -2909,7 +3029,11 @@
           "color": "#3B82F6",
           "is_primary": true
         }
-      ]
+      ],
+      "job_title": "Lưu Thị Tuyết Mai  —  Phụ trách chuyên môn Toán",
+      "job_description": "• Giảng dạy: Năm học 2026–2027: dạy Toán 5A2 và Tin học khối 3, 4, 5; soạn bài, chấm chữa, hỗ trợ HS yếu; hoàn thiện sổ sách bộ môn và sổ sách chủ nhiệm 5A2. — Hiệu trưởng, GV\n• Quản lý tổ Toán: Phân công sổ sách, đề cương/đề thi, lịch/trông thi; dự giờ nhất là nội dung mới; triển khai kế hoạch và công văn; duyệt STEAM, in màu, đề thi; kiểm tra sách HDH, đề xuất và phân phát sách/đồ dùng. —…\n• Hỗ trợ học sinh và điều phối: Phân loại HS, giải pháp tín chỉ, lên khung gửi GV; tư vấn GV/PH khó; phân công cover; test HS mới, đề học bổng/PP, tổ chức thi và phân lớp PP. — GV, HĐNT\n• Thi và số hóa: Phân công GV, khung ôn Toán BBB; hỗ trợ danh sách và tính lương ôn BBB/TOEFL; chuẩn hóa sách/thư viện số; cùng Nhung tổ chức Violympic, Trạng nguyên Tiếng Việt. — BGH, Nhung\n• Hội đồng và phối hợp: Tiếp nhận PH, xử lý phát sinh lớp/HS; họp và triển khai STEM, STEAM, số hóa; điều chỉnh nhân sự, giám sát ăn trưa. — HĐNT, Ban chuyên môn\n• IQ Shopping: Cùng Nhung đề xuất/quyết toán tháng, kiểm kê, nhập hàng, lịch shopping; đề xuất quà cuối năm và Trạng nguyên nhí. — Nhung, kế toán",
+      "jd_shared": false,
+      "jd_source": "IQ_JD_Hoi_dong_truong.xlsx / Tuyết Mai"
     },
     {
       "id": "ad88c152-d989-4811-a655-05487b24beaa",
@@ -2947,7 +3071,11 @@
           "color": "#10B981",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Trông muộn",
+      "job_description": "• Chăm sóc học sinh ngoài giờ chính khóa đến khi PH đón.\n• Điểm danh, đảm bảo an toàn, báo PH khi cần.",
+      "jd_shared": true,
+      "jd_source": "fallback/Trông muộn"
     },
     {
       "id": "431f2c5c-74ca-4923-874a-369c0fbb495f",
@@ -2995,7 +3123,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIỂU HỌC (TIẾNG VIỆT)",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, quan sát sức khỏe, hướng dẫn cất đồ, ăn sáng; điểm danh, báo ăn trên app; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra giáo án, PPT, phiếu bài tập và đồ dùng dạy học. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Việt theo TKB; rèn đọc, viết, diễn đạt và tính toán theo môn phụ trách. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn giáo án, chấm chữa đầu vở, rèn chữ và trình bày; cập nhật điểm, hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố kiến thức, kèm HS chưa đạt; phối hợp ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "88c34bbc-40ff-45df-9419-41bae8f61f0d",
@@ -3037,7 +3169,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN MẦM NON",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước hoạt động: Soạn kế hoạch giáo dục, giáo án; chuẩn bị học liệu, đồ chơi theo chủ đề và độ tuổi. — Đủ học liệu, đúng mục tiêu.\n• Buổi sáng: Chủ trì hoạt động giáo dục mầm non bằng tiếng Việt, chơi góc, ngoài trời; quan sát, rèn kỹ năng và phân hóa trẻ. — Trẻ tham gia, tiến bộ theo độ tuổi.\n• Chuyển hoạt động: Phối hợp VET/FET quản trẻ, kiểm đếm khi di chuyển; rèn nền nếp, vệ sinh, uống nước. — Không bỏ sót trẻ.\n• Thời gian không trực: Hoàn thiện hồ sơ lớp, đánh giá trẻ; chuẩn bị hoạt động, trao đổi với VET về trẻ cần hỗ trợ. — Hồ sơ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "f77c9b77-0f03-4773-a0ea-099f131cfe8a",
@@ -3141,7 +3277,11 @@
           "color": "#8B5CF6",
           "is_primary": true
         }
-      ]
+      ],
+      "job_title": "Bếp",
+      "job_description": "• Quản lý nguyên liệu, chất lượng món, ATTP; xây dựng thực đơn & cost.\n• Phân công nhân sự bếp; kiểm soát quy trình chế biến trước khi phục vụ HS.",
+      "jd_shared": true,
+      "jd_source": "fallback/Bếp"
     },
     {
       "id": "7528173c-92cd-4813-92a1-7eb2267cfe95",
@@ -3187,7 +3327,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIẾNG ANH TIỂU HỌC",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, ăn sáng; Yakult 7h50; CN điểm danh, báo ăn, OA; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra Lesson Plan, PPT, Worksheet, Flashcards và Teaching Aids. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Anh theo TKB; duy trì LSE, kiểm tra hiểu bài, phân hóa HS. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn Lesson Plan, chấm workbook/worksheet, sửa lỗi ngôn ngữ, cập nhật điểm và hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố nghe, nói, đọc, viết; hỗ trợ HS chưa đạt; ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "579bde19-8caf-4bdb-8470-a3912de74a7c",
@@ -3230,7 +3374,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TRỢ GIẢNG TIẾNG ANH MẦM NON (VET)",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước tiết TA: Chuẩn bị bài theo Lesson Plan/KHT, thẻ từ vựng tuần, giáo cụ; thống nhất với FET nội dung và cách quản lớp. — Học liệu đầy đủ.\n• Tiết tiếng Anh: Dạy theo TKB; hỗ trợ FET, quản lớp; cover khi FET nghỉ theo phân công; sử dụng 100% TA trong giờ dạy. — Đạt mục tiêu, bảo đảm an toàn.\n• Chuyển hoạt động: Thực hiện LSPE, tối đa TA khi giao tiếp; phối hợp GVMN quản trẻ, kiểm đếm, rèn kỹ năng và nền nếp. — Trẻ an toàn, có cơ hội giao tiếp.\n• Thời gian không trực: Soạn KHT, chuẩn bị Assembly cùng FET/VET; củng cố cho trẻ còn yếu, theo dõi sự tự tin và tiến bộ. — Học liệu và hỗ trợ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "8abde782-9f0f-480f-b81e-12c12145eaf9",
@@ -3268,7 +3416,11 @@
           "color": "#8B5CF6",
           "is_primary": true
         }
-      ]
+      ],
+      "job_title": "Bảo trì",
+      "job_description": "• Kiểm tra/sửa điện, nước, quạt, ĐH, khóa, bàn ghế, thiết bị học tập.\n• Xử lý sự cố CSVC; kiểm tra an toàn; hỗ trợ set-up lớp/sự kiện.",
+      "jd_shared": true,
+      "jd_source": "fallback/Bảo trì"
     },
     {
       "id": "ebdab284-284e-452b-ae20-c9ac10c353b4",
@@ -3311,8 +3463,18 @@
           "name": "Hội đồng trường",
           "color": "#0EA5E9",
           "is_primary": false
+        },
+        {
+          "id": "0da68061-181a-4e31-8506-cc449488b583",
+          "name": "HĐQT",
+          "color": "#0EA5E9",
+          "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁM ĐỐC ĐIỀU HÀNH (CEO) – NGUYỄN BÁ HÙNG",
+      "job_description": "• 1. Chiến lược & tổ chức: Xây dựng kế hoạch năm, mục tiêu từng cơ sở và 4 luồng; trình cấp có thẩm quyền phê duyệt ngân sách, đầu tư, cơ cấu. Giao mục tiêu, người chịu trách nhiệm và hạn hoàn thành.\n• 2. Luồng 1 – Giáo dục: Chỉ đạo chất lượng Tiếng Việt, Tiếng Anh, Toán, Tiếng Trung, năng khiếu, GVNN; cùng hiệu trưởng và quản lý chuyên môn kiểm soát kết quả học tập, chương trình, định mức và phương án thiếu GV.\n• 3. Luồng 2 – Dịch vụ: Kiểm soát chăm sóc học sinh, CLB, đưa đón, trông muộn, dã ngoại, dự án, y tế; giám sát an toàn, chất lượng dịch vụ và phối hợp xử lý sự cố.\n• 4. Luồng 3 – Tăng trưởng: Chỉ đạo quan hệ khách hàng, tư vấn tuyển sinh, marketing, content, hội thảo, CTV; theo dõi tuyển mới, chuyển đổi, tái ghi danh, No Out và chi phí tuyển sinh.\n• 5. Luồng 4 – Vận hành: Chỉ đạo pháp chế, kế toán, IT, bảo vệ, bảo trì, vệ sinh; phối hợp công đoàn đúng vai trò. Điều phối HR, ngân sách, lương, BHXH, hồ sơ và kiểm soát rủi ro theo phân công.\n• 6. Tài chính & nguồn lực: Theo dõi doanh thu, thu tiền, công nợ, dòng tiền, chi phí nhân sự và vận hành; quyết định trong hạn mức được giao, trình duyệt các khoản vượt thẩm quyền.\n• 7. Quản trị đội ngũ: Giao việc cho quản lý luồng và hiệu trưởng; đánh giá kết quả, phát triển đội ngũ kế cận; giải quyết xung đột liên bộ phận và kiểm tra tiến độ khắc phục.\n• Đầu ngày: Xem báo cáo nhanh các cơ sở: sĩ số, an toàn, nhân sự vắng, lớp thiếu GV, sự cố hệ thống. — Vấn đề ưu tiên; người xử lý; hạn xử lý.\n• Buổi sáng: Rà soát 4 luồng; kiểm tra chỉ tiêu tuyển sinh, học sinh có nguy cơ Out, chất lượng chuyên môn và dịch vụ. — Quyết định điều phối; giao việc rõ ràng.\n• Giữa ngày: Kiểm tra dòng tiền, thu chi, công nợ, đề nghị phê duyệt; xử lý hồ sơ vượt thẩm quyền quản lý. — Phê duyệt hoặc chuyển cấp có thẩm quyền.\n• Buổi chiều: Họp ngắn theo nhu cầu; kiểm tra tiến độ dự án, xử lý phản hồi phụ huynh, nhân sự, rủi ro. — Kết luận, người chịu trách nhiệm, deadline.\n• Cuối ngày: Kiểm tra việc chưa xong và các cam kết đến hạn; xác định ưu tiên ngày mai. — Danh sách việc tồn và ưu tiên tiếp theo.\n• Tần suất: Nội dung\n• Hằng tuần: Họp quản lý 4 luồng và hiệu trưởng; rà soát chỉ tiêu, tài chính, rủi ro, quyết định cần phê duyệt; chốt kế hoạch tuần tới.\n• Hằng tháng: Đánh giá KPI, doanh thu – chi phí – dòng tiền, sĩ số, chất lượng giáo dục, nhân sự; điều chỉnh nguồn lực và ngân sách.…",
+      "jd_shared": false,
+      "jd_source": "JD_CEO_Nguyen_Ba_Hung_IQ.docx"
     },
     {
       "id": "a18454d4-a919-4099-adf7-70f2189ccffc",
@@ -3356,7 +3518,11 @@
           "color": "#10B981",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Bếp",
+      "job_description": "• Quản lý nguyên liệu, chất lượng món, ATTP; xây dựng thực đơn & cost.\n• Phân công nhân sự bếp; kiểm soát quy trình chế biến trước khi phục vụ HS.",
+      "jd_shared": true,
+      "jd_source": "fallback/Bếp"
     },
     {
       "id": "7cdade2c-f168-46b7-8805-3491c4357d89",
@@ -3471,7 +3637,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "JD GIÁO VIÊN THỂ DỤC",
+      "job_description": "• Chuyên môn chung / Kế hoạch – giáo án: Lập kế hoạch tuần theo chương trình, chuẩn bị giáo án, học liệu và thiết bị trước mỗi tiết.\n• Chuyên môn chung / Giảng dạy: Dạy đúng TKB; tổ chức thực hành, phân hóa theo độ tuổi và năng lực; quản lý sĩ số, nề nếp.\n• Chuyên môn chung / Đánh giá học sinh: Theo dõi tiến bộ, nhận xét sản phẩm/kỹ năng; hỗ trợ học sinh còn hạn chế; cập nhật kết quả theo quy định.\n• Chuyên môn chung / Phối hợp chuyên môn: Tham gia sinh hoạt chuyên môn, đào tạo, dự giờ; phối hợp GVCN trao đổi tình hình học sinh và phụ huynh.\n• Chuyên môn chung / Sự kiện – CLB: Tham gia Assembly, CLB, hội thi, sự kiện theo phân công; lập kế hoạch, tập luyện và chuẩn bị dụng cụ.\n• Chuyên môn chung / 5S – tài sản: Kiểm kê, sử dụng và bảo quản thiết bị; vệ sinh, sắp xếp phòng bộ môn sau tiết; báo hỏng, thiếu.\n• Chuyên môn chung / An toàn: Kiểm tra nguy cơ trước hoạt động; giám sát học sinh; dừng hoạt động không an toàn, báo ngay sự cố và phối hợp y tế.\n• Đặc thù bộ môn / Sân bãi – dụng cụ: Kiểm tra sân, thời tiết, dụng cụ, trang phục và tình trạng sức khỏe cần lưu ý trước tiết.\n• Đặc thù bộ môn / Tổ chức vận động: Khởi động, hướng dẫn kỹ thuật, luyện tập phân nhóm, điều chỉnh cường độ, thả lỏng; bố trí uống nước và nghỉ phù hợp.\n• Đặc thù bộ môn / Phong trào thể thao: Theo dõi kỹ năng vận động, thể lực theo kế hoạch; tổ chức trò chơi, giải đấu và tập luyện đội tuyển khi được giao.\n• Hỗ trợ lớp (khi được giao) / Đón – trả học sinh: Hỗ trợ điểm danh, báo ăn, đón/trả đúng quy trình; bàn giao sĩ số cho GVCN.\n• Hỗ trợ lớp (khi được giao) / Bán trú: Hướng dẫn rửa tay, ăn uống, vệ sinh cá nhân; lưu ý dị ứng/suất ăn riêng; giám sát nghỉ trưa và bàn giao khi đổi ca.\n• Hỗ trợ lớp (khi được giao) / Hỗ trợ lớp: Hỗ trợ chuyển tiết, ra chơi, quản lý lớp hoặc dạy thay theo phân công; phối hợp xử lý phát sinh.\n• Quy trình ngày / Đầu ngày: Kiểm tra TKB, lịch hỗ trợ, giáo án, thiết bị và thông tin học sinh.\n• Quy trình ngày / Trong và sau tiết: Dạy học, thực hành, nhận xét, bàn giao học sinh; thu dọn thiết bị.\n• Quy trình ngày / Cuối ngày: Cập nhật tiến độ, xử lý tồn đọng, chuẩn bị ngày mai.",
+      "jd_shared": true,
+      "jd_source": "JD_Nang_khieu_IQ_3.xlsx / Thể dục"
     },
     {
       "id": "9ec2a2eb-6f15-4f99-b7ed-09504098e862",
@@ -3521,7 +3691,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIẾNG ANH TIỂU HỌC",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, ăn sáng; Yakult 7h50; CN điểm danh, báo ăn, OA; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra Lesson Plan, PPT, Worksheet, Flashcards và Teaching Aids. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Anh theo TKB; duy trì LSE, kiểm tra hiểu bài, phân hóa HS. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn Lesson Plan, chấm workbook/worksheet, sửa lỗi ngôn ngữ, cập nhật điểm và hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố nghe, nói, đọc, viết; hỗ trợ HS chưa đạt; ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "e09b413b-ded8-462a-aee3-3bea756e73d4",
@@ -3559,7 +3733,11 @@
           "color": "#8B5CF6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Bếp",
+      "job_description": "• Quản lý nguyên liệu, chất lượng món, ATTP; xây dựng thực đơn & cost.\n• Phân công nhân sự bếp; kiểm soát quy trình chế biến trước khi phục vụ HS.",
+      "jd_shared": true,
+      "jd_source": "fallback/Bếp"
     },
     {
       "id": "3aa88ae1-5dc4-4857-acd6-be1f9074c325",
@@ -3603,7 +3781,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIẾNG ANH TIỂU HỌC",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, ăn sáng; Yakult 7h50; CN điểm danh, báo ăn, OA; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra Lesson Plan, PPT, Worksheet, Flashcards và Teaching Aids. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Anh theo TKB; duy trì LSE, kiểm tra hiểu bài, phân hóa HS. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn Lesson Plan, chấm workbook/worksheet, sửa lỗi ngôn ngữ, cập nhật điểm và hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố nghe, nói, đọc, viết; hỗ trợ HS chưa đạt; ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "21a60bdb-7795-42a4-9fdf-5d2d54c1a4b4",
@@ -3736,7 +3918,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIỂU HỌC (TIẾNG VIỆT)",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, quan sát sức khỏe, hướng dẫn cất đồ, ăn sáng; điểm danh, báo ăn trên app; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra giáo án, PPT, phiếu bài tập và đồ dùng dạy học. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Việt theo TKB; rèn đọc, viết, diễn đạt và tính toán theo môn phụ trách. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn giáo án, chấm chữa đầu vở, rèn chữ và trình bày; cập nhật điểm, hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố kiến thức, kèm HS chưa đạt; phối hợp ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "cb44e9d4-8e09-4cb3-84c7-85171a57938d",
@@ -3965,7 +4151,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Giáo viên Toán",
+      "job_description": "• Giảng dạy Toán theo chương trình IQ; soạn giáo án, đề kiểm tra, chấm chữa.\n• Phối hợp tổ chuyên môn báo cáo điểm, dự giờ, nâng chất lượng.\n• Hỗ trợ chủ nhiệm / hoạt động ngoại khóa theo phân công.\nGiờ làm theo quy định nhà trường (T2–T6 + sáng T7 khi được phân).",
+      "jd_shared": true,
+      "jd_source": "fallback/Toán"
     },
     {
       "id": "9835df05-abdc-45ee-b139-33761b067e2a",
@@ -4046,7 +4236,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIỂU HỌC (TIẾNG VIỆT)",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, quan sát sức khỏe, hướng dẫn cất đồ, ăn sáng; điểm danh, báo ăn trên app; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra giáo án, PPT, phiếu bài tập và đồ dùng dạy học. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Việt theo TKB; rèn đọc, viết, diễn đạt và tính toán theo môn phụ trách. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn giáo án, chấm chữa đầu vở, rèn chữ và trình bày; cập nhật điểm, hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố kiến thức, kèm HS chưa đạt; phối hợp ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "a041d683-88ef-4c13-823b-265fe81165bf",
@@ -4116,7 +4310,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIẾNG ANH TIỂU HỌC",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, ăn sáng; Yakult 7h50; CN điểm danh, báo ăn, OA; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra Lesson Plan, PPT, Worksheet, Flashcards và Teaching Aids. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Anh theo TKB; duy trì LSE, kiểm tra hiểu bài, phân hóa HS. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn Lesson Plan, chấm workbook/worksheet, sửa lỗi ngôn ngữ, cập nhật điểm và hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố nghe, nói, đọc, viết; hỗ trợ HS chưa đạt; ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "7398aef8-fc69-4ca5-86c2-61b2d8bc37d2",
@@ -4220,7 +4418,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIẾNG ANH TIỂU HỌC",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, ăn sáng; Yakult 7h50; CN điểm danh, báo ăn, OA; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra Lesson Plan, PPT, Worksheet, Flashcards và Teaching Aids. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Anh theo TKB; duy trì LSE, kiểm tra hiểu bài, phân hóa HS. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn Lesson Plan, chấm workbook/worksheet, sửa lỗi ngôn ngữ, cập nhật điểm và hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố nghe, nói, đọc, viết; hỗ trợ HS chưa đạt; ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "103bc32d-ea4d-4c78-9589-47ba4628f309",
@@ -4264,7 +4466,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIỂU HỌC (TIẾNG VIỆT)",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, quan sát sức khỏe, hướng dẫn cất đồ, ăn sáng; điểm danh, báo ăn trên app; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra giáo án, PPT, phiếu bài tập và đồ dùng dạy học. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Việt theo TKB; rèn đọc, viết, diễn đạt và tính toán theo môn phụ trách. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn giáo án, chấm chữa đầu vở, rèn chữ và trình bày; cập nhật điểm, hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố kiến thức, kèm HS chưa đạt; phối hợp ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "3e098835-bedc-4ad5-9414-80e7a676246e",
@@ -4345,7 +4551,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIẾNG ANH TIỂU HỌC",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, ăn sáng; Yakult 7h50; CN điểm danh, báo ăn, OA; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra Lesson Plan, PPT, Worksheet, Flashcards và Teaching Aids. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Anh theo TKB; duy trì LSE, kiểm tra hiểu bài, phân hóa HS. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn Lesson Plan, chấm workbook/worksheet, sửa lỗi ngôn ngữ, cập nhật điểm và hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố nghe, nói, đọc, viết; hỗ trợ HS chưa đạt; ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "7fca9230-3082-462b-9dbb-8b41d5766293",
@@ -4484,7 +4694,11 @@
           "color": "#8B5CF6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "IQ SCHOOL  |  KT02  |  KẾ TOÁN THU HÀ NỘI & TIỀN LƯƠNG — Nhân sự: Hiền   •   Phạm vi: MN và TH Hà Đông; tính lương Hà Đông, Hoàng Mai",
+      "job_description": "• Học phí: Cập nhật HS mới, nghỉ, chuyển lớp, gói phí, ưu đãi đã duyệt; tính phí kỳ mới và gửi thông báo cho PH.\n• Thu phí: Kiểm tra sao kê, phiếu thu; nhận diện khoản chuyển, cập nhật app và đối chiếu Excel; xử lý khoản chưa rõ.\n• Công nợ: Rà soát khoản đến hạn, quá hạn; nhắc PH, giải đáp, theo dõi cam kết; trình điều chỉnh/hoàn phí.\n• Hóa đơn: Chuyển dữ liệu thu học phí và khoản ngoài học phí cho Hoà; đối chiếu tình trạng xuất hóa đơn.\n• Xe đưa đón: Đối chiếu danh sách đi xe, tính phí, lương GV đưa đón; tổng hợp doanh thu, chi phí, lãi/lỗ.\n• Lương: Nhận chấm công, KPI, tiết dạy, phụ cấp, nghỉ và biến động từ HR; tính lương HĐ/HM, đối chiếu căn cứ BHXH, thuế.\n• Lương: Trình Hằng kiểm tra, người có thẩm quyền duyệt; bàn giao file trả lương cho Việt Anh, đối chiếu kết quả và phản hồi NLĐ.\n• Quỹ: Nếu được giao giữ quỹ: lập phiếu thu/chi đã duyệt, kiểm đếm, bàn giao chứng từ; không tự duyệt chi.\n• Dữ liệu: Đối chiếu app và dữ liệu kế toán; cung cấp số liệu thu, giải trình và lưu chứng từ theo pháp nhân.",
+      "jd_shared": false,
+      "jd_source": "JD kế toán 12.2026.xlsx / Hiền"
     },
     {
       "id": "ba56f8ab-7235-47a8-8e53-61ab2ba7fae7",
@@ -4526,7 +4740,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TRỢ GIẢNG TIẾNG ANH MẦM NON (VET)",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước tiết TA: Chuẩn bị bài theo Lesson Plan/KHT, thẻ từ vựng tuần, giáo cụ; thống nhất với FET nội dung và cách quản lớp. — Học liệu đầy đủ.\n• Tiết tiếng Anh: Dạy theo TKB; hỗ trợ FET, quản lớp; cover khi FET nghỉ theo phân công; sử dụng 100% TA trong giờ dạy. — Đạt mục tiêu, bảo đảm an toàn.\n• Chuyển hoạt động: Thực hiện LSPE, tối đa TA khi giao tiếp; phối hợp GVMN quản trẻ, kiểm đếm, rèn kỹ năng và nền nếp. — Trẻ an toàn, có cơ hội giao tiếp.\n• Thời gian không trực: Soạn KHT, chuẩn bị Assembly cùng FET/VET; củng cố cho trẻ còn yếu, theo dõi sự tự tin và tiến bộ. — Học liệu và hỗ trợ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "0f1539d0-c195-4e35-9495-0ed302f9d804",
@@ -4599,7 +4817,11 @@
           "color": "#8B5CF6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "IQ SCHOOL  |  KT05  |  KẾ TOÁN THUẾ — Nhân sự: Hoà   •   Phạm vi: Các pháp nhân thuộc phạm vi IQ được giao",
+      "job_description": "• Hóa đơn đầu ra: Nhận dữ liệu thu từ kế toán cơ sở; kiểm tra thông tin, thời điểm lập, nội dung và xử lý hóa đơn sai sót theo quy định.\n• Hóa đơn đầu vào: Kiểm tra thông tin pháp nhân, tính hợp lệ, hợp đồng, nghiệm thu, chứng từ thanh toán; yêu cầu bổ sung khi thiếu.\n• MISA: Tập hợp và hạch toán thu chi, ngân hàng, công nợ, tài sản, lương theo hồ sơ và phân quyền; đối chiếu app/MISA.\n• Thuế: Lập lịch kê khai, nộp thuế; tính và lập hồ sơ GTGT, TNDN, TNCN và nghĩa vụ khác theo từng pháp nhân.\n• Thuế: Trình soát xét trước khi nộp; theo dõi trạng thái tiếp nhận, thông báo thuế, chứng từ nộp tiền và xử lý sai sót.\n• TNCN: Đối chiếu HĐLĐ, bảng lương, khấu trừ, MST và NPT; lập kê khai/quyết toán, chứng từ khấu trừ theo quy định.\n• Khóa sổ: Đối chiếu công nợ đầu vào/ra, doanh thu, chi phí, tài sản; lập số liệu thuế và BCTC để KTT soát xét.\n• Rủi ro: Cập nhật chính sách thuế; cảnh báo rủi ro, tham mưu xử lý đúng luật; không tự điều chỉnh doanh thu/chi phí thiếu căn cứ.\n• Lưu trữ: Hoàn thiện hồ sơ lịch sử theo phân công; phối hợp giải trình thanh tra, kiểm tra, lưu bản điện tử theo pháp nhân.",
+      "jd_shared": false,
+      "jd_source": "JD kế toán 12.2026.xlsx / Hoà"
     },
     {
       "id": "3b8ff295-d825-41bc-b649-292c0f086c28",
@@ -4672,7 +4894,11 @@
           "color": "#8B5CF6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Bếp",
+      "job_description": "• Quản lý nguyên liệu, chất lượng món, ATTP; xây dựng thực đơn & cost.\n• Phân công nhân sự bếp; kiểm soát quy trình chế biến trước khi phục vụ HS.",
+      "jd_shared": true,
+      "jd_source": "fallback/Bếp"
     },
     {
       "id": "3b922de3-e536-4e0f-878f-7099c49efb8f",
@@ -4730,7 +4956,11 @@
           "color": "#3B82F6",
           "is_primary": true
         }
-      ]
+      ],
+      "job_title": "Nguyễn Thị Hải Yến  —  Quản lý chuyên môn tiếng Anh Khối 1, Mầm non và Tiền tiểu học",
+      "job_description": "• Hội đồng và số hóa: Nắm thông tin nhóm lớp/HĐNT; họp, thực hiện phân công, đánh giá GV; tham gia số hóa. — HĐNT\n• Chuyên môn Khối 1: Xây dựng chương trình song ngữ HĐ/NB và Singapore; đào tạo GV, theo dõi tiến độ, duyệt đề, STEM, học liệu; hồ sơ phòng sở, điểm KPI James và báo cáo kỳ. — James, GV, BGH\n• Học sinh và giáo viên: Test đầu vào, HS yếu, lộ trình tín chỉ, tư vấn PH; phân công hoặc trực tiếp cover; hướng dẫn FET cover; lọc CV, phỏng vấn, demo và hướng dẫn GV mới. — GV, HR, PH\n• Tiếng Anh Mầm non: Kế hoạch tuần/tháng, chương trình, test, phiếu đánh giá, thi học kỳ; dự giờ tháng/quý, đào tạo, kèm GV; học liệu, sách/thẻ và đồ dùng 3 cơ sở; ngoại khóa, cuộc thi, LSPE; tổng hợp kết quả xếp lớp.…\n• Tiền tiểu học: Test PP tháng 2, điều phối 3 ngày thi, nhập điểm/xếp lớp; sách, chương trình, test tháng; giám sát, bàn giao cuối tháng 5; test P1, phân loại và trao đổi PH. — GV PP, BGH\n• GVNN và trợ lý James: Kết nối GVNN với pháp chế về hồ sơ lao động/cư trú, trao đổi tài liệu và xử lý phát sinh; thực hiện nhiệm vụ James giao, chuẩn bị đề thi MN, kết nối GVTA khối 1. — James, pháp chế\n• Thi quốc tế, liên cơ sở và LSPE: Tìm hiểu thi, tài liệu ôn, phân công, tổ chức thi, liên hệ Cambridge và chứng chỉ; hỗ trợ NB chương trình, sách/thẻ, đề khối 1; chấm LSPE, phối hợp sự kiện và tín chỉ (kể cả đề khối …",
+      "jd_shared": false,
+      "jd_source": "IQ_JD_Hoi_dong_truong.xlsx / Hải Yến"
     },
     {
       "id": "552b5c7f-20f2-4399-ab71-7bd881e12337",
@@ -4803,7 +5033,11 @@
           "color": "#8B5CF6",
           "is_primary": true
         }
-      ]
+      ],
+      "job_title": "IQ SCHOOL  |  KT01  |  KẾ TOÁN TRƯỞNG — Nhân sự: Hằng   •   Phạm vi: Toàn hệ thống IQ; theo thẩm quyền từng pháp nhân",
+      "job_description": "• Điều hành: Phân công việc, chốt ưu tiên, lịch báo cáo và hạn nghĩa vụ; kiểm tra tồn đọng, điều phối giữa 5 kế toán.\n• Kiểm soát thu: Soát biểu phí, ưu đãi, công nợ, hoàn phí và đối chiếu doanh thu theo từng trường; kiểm tra mẫu chứng từ.\n• Kiểm soát chi: Kiểm tra dự toán, hồ sơ chi, công nợ, tài khoản thụ hưởng, phân quyền và trình người có thẩm quyền duyệt.\n• Dòng tiền: Theo dõi số dư, dự báo thu chi, lịch lương, thuế, BHXH, vay và công nợ; cảnh báo thiếu hụt.\n• Lương & BHXH: Soát bảng lương, căn cứ chấm công/KPI, khấu trừ, biến động BHXH và đối chiếu hồ sơ trước trình duyệt.\n• Thuế: Soát tờ khai, hóa đơn, nghĩa vụ, báo cáo và rủi ro thuế; giám sát thời hạn nộp và thanh toán.\n• Khóa sổ: Tổ chức đối chiếu ngân hàng, quỹ, công nợ, doanh thu/chi phí, MISA/app; kiểm kê và khóa sổ đúng kỳ.\n• Báo cáo quản trị: Tổng hợp thu chi, kết quả hoạt động, công nợ, ngân sách, dòng tiền và dự báo; báo cáo lãnh đạo.\n• Tuân thủ: Phối hợp HR rà soát đối tượng đóng quỹ PCTT, xác định nghĩa vụ đơn vị, giao kế toán nộp sau phê duyệt; theo dõi chứng từ.\n• Hệ thống: Chuẩn hóa quy trình, phân quyền, lưu trữ; giám sát hồ sơ thanh tra, xử lý sai lệch và đào tạo nhân sự.",
+      "jd_shared": false,
+      "jd_source": "JD kế toán 12.2026.xlsx / Hằng"
     },
     {
       "id": "38a641b3-0fc7-44fa-b814-1d812f61b02c",
@@ -4851,7 +5085,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIẾNG ANH TIỂU HỌC",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, ăn sáng; Yakult 7h50; CN điểm danh, báo ăn, OA; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra Lesson Plan, PPT, Worksheet, Flashcards và Teaching Aids. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Anh theo TKB; duy trì LSE, kiểm tra hiểu bài, phân hóa HS. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn Lesson Plan, chấm workbook/worksheet, sửa lỗi ngôn ngữ, cập nhật điểm và hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố nghe, nói, đọc, viết; hỗ trợ HS chưa đạt; ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "00991c6b-499b-426d-8cb8-320b2378465e",
@@ -4893,7 +5131,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN MẦM NON",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước hoạt động: Soạn kế hoạch giáo dục, giáo án; chuẩn bị học liệu, đồ chơi theo chủ đề và độ tuổi. — Đủ học liệu, đúng mục tiêu.\n• Buổi sáng: Chủ trì hoạt động giáo dục mầm non bằng tiếng Việt, chơi góc, ngoài trời; quan sát, rèn kỹ năng và phân hóa trẻ. — Trẻ tham gia, tiến bộ theo độ tuổi.\n• Chuyển hoạt động: Phối hợp VET/FET quản trẻ, kiểm đếm khi di chuyển; rèn nền nếp, vệ sinh, uống nước. — Không bỏ sót trẻ.\n• Thời gian không trực: Hoàn thiện hồ sơ lớp, đánh giá trẻ; chuẩn bị hoạt động, trao đổi với VET về trẻ cần hỗ trợ. — Hồ sơ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "84824681-513a-4f41-94f5-6efed2c833ef",
@@ -5023,7 +5265,11 @@
           "color": "#F59E0B",
           "is_primary": true
         }
-      ]
+      ],
+      "job_title": "Nguyễn Thị Kiều — Quản lý tuyển sinh, Tiểu học và Mầm non",
+      "job_description": "• Kế hoạch & chính sách: Phối hợp Sơn lập kế hoạch năm/quý/tháng, phân tích chỉ tiêu và tiến độ; đề xuất, duyệt học phí, học bổng, ưu đãi, giữ chỗ và tái đăng ký theo thẩm quyền.\n• Nội dung & sự kiện: Biên soạn brochure, profile, email và tài liệu tư vấn; xây dựng kế hoạch, nội dung, kịch bản tọa đàm, Open Day, hội thảo và trải nghiệm.\n• Tư vấn & nhập học: Tiếp nhận data, gọi điện, tư vấn qua email/Zalo; giải đáp học thuật, học phí; tổ chức tham quan, học thử, test; phối hợp đánh giá, xếp lớp, tư vấn lộ trình, tính và thu phí theo quy định.\n• Chăm sóc & kết quả: Theo sát phụ huynh 1–3 tháng đầu, phối hợp GV xử lý phản hồi; chịu trách nhiệm chỉ tiêu, tỷ lệ chuyển đổi data → nhập học và giữ chân học sinh.\n• Chất lượng học sinh: Phối hợp GVCN, GV bộ môn, Leader hỗ trợ HS gặp khó khăn; theo dõi tiến độ và làm việc với PH. Xử lý sự cố, theo dõi sau xử lý.\n• Thi & khen thưởng: Lập kế hoạch kỳ thi chung (trừ Cambridge), duyệt danh sách, phân tích kết quả; xây dựng tiêu chí và duyệt khen thưởng cuối năm.\n• Quan hệ phụ huynh: Lập kế hoạch họp PH đầu năm, giữa kỳ, cuối năm; xử lý phản hồi, khiếu nại; soạn/duyệt thông báo, đổi lớp, chuyển hệ; ổn định PH đầu năm.\n• Công tác năm học: Kế hoạch HPH, tổng kết, khen thưởng, quà tặng, No Out, đón HS quay lại; duyệt xếp lớp, tách/gộp lớp, chương trình hè liên quan HS.\n• An toàn & chăm sóc: Xử lý sự cố Line đỏ, phối hợp y tế/GV/PH, báo cáo HĐQT và phòng ngừa tái diễn; kiểm soát dịch bệnh, giao nhận trẻ, ăn–ngủ–vệ sinh–thay đồ, 5S và CSVC ảnh hưởng trực tiếp đến trẻ.\n• Chuyên môn & chương trình: Xây dựng, điều chỉnh TKB; tổ chức đánh giá trẻ 2 lần/năm, họp GV, quyết định chuyển lớp; tối thiểu 2 cuộc thi/năm, kiểm soát kinh phí; phê duyệt kế hoạch sự kiện, dã ngoại và đảm bảo an toàn.\n• Điều phối giáo viên: Lập danh sách trực sớm, điều phối GV hỗ trợ; hướng dẫn GV mới về an toàn, quy trình và tương tác PH; họp, đào tạo định kỳ/đột xuất; bố trí GV thay thế, thông báo PH khi cần.\n• Phụ huynh & No Out: Tiếp nhận, xử lý và phản hồi ý kiến PH; lập kế hoạch họp PH 3 lần/năm; kiểm soát tiếp nhận trẻ mới, nguy cơ nghỉ học; xác nhận No Out hàng tháng và tổng hợp cuối năm.",
+      "jd_shared": false,
+      "jd_source": "IQ_JD_Hoi_dong_truong.xlsx / Thị Kiều"
     },
     {
       "id": "0b3daba9-0464-4f31-ad57-f6b3b9c69818",
@@ -5065,7 +5311,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN MẦM NON",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước hoạt động: Soạn kế hoạch giáo dục, giáo án; chuẩn bị học liệu, đồ chơi theo chủ đề và độ tuổi. — Đủ học liệu, đúng mục tiêu.\n• Buổi sáng: Chủ trì hoạt động giáo dục mầm non bằng tiếng Việt, chơi góc, ngoài trời; quan sát, rèn kỹ năng và phân hóa trẻ. — Trẻ tham gia, tiến bộ theo độ tuổi.\n• Chuyển hoạt động: Phối hợp VET/FET quản trẻ, kiểm đếm khi di chuyển; rèn nền nếp, vệ sinh, uống nước. — Không bỏ sót trẻ.\n• Thời gian không trực: Hoàn thiện hồ sơ lớp, đánh giá trẻ; chuẩn bị hoạt động, trao đổi với VET về trẻ cần hỗ trợ. — Hồ sơ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "2fc421bb-85a6-4522-a2ed-261fe5ed7d91",
@@ -5111,7 +5361,11 @@
           "color": "#3B82F6",
           "is_primary": true
         }
-      ]
+      ],
+      "job_title": "Không mặc định là GVCN; không làm thay nhiệm vụ y tế. Thống nhất lịch hỗ trợ với quản lý.",
+      "job_description": "• Kế hoạch – giáo án: Lập kế hoạch tuần theo Lesson Plan (nội dung học, hoạt động dạy); chuẩn bị giáo án, học liệu và giáo cụ trước mỗi tiết.\n• Giảng dạy: Dạy đúng TKB từng lớp; thiết kế trò chơi và bài tập sau mỗi tiết; điều chỉnh hoạt động phù hợp lứa tuổi.\n• Môi trường ngôn ngữ: Sử dụng 100% Tiếng Trung trong quá trình dạy; tối đa Tiếng Trung khi giao tiếp với HS; thực hiện nghiêm túc Let’s Speak Chinese (LSPC). Giải thích bằng ngôn ngữ phù hợp khi cần bảo đảm an toàn hoặc học sinh chưa hiểu.\n• Theo dõi học sinh: Nắm tâm lý, năng lực từng lứa tuổi; theo dõi mức độ hiểu bài, củng cố HS còn yếu; rèn kỹ năng và sự tự tin.\n• Bài tập – minh chứng: Gửi bài tập, Link video bài học đã chuẩn bị vào nhóm Zalo lớp theo quy định. Kiểm tra định kì 2 tháng/ 1 bài KT giấy; cuối kỳ 1 video/HS.\n• Phát triển chuyên môn: Chuẩn bị Assembly cùng Leader; tham gia Training của Leaders, hoạt động văn – thể – mỹ, chương trình và sự kiện của trường.\n• Nhiệm vụ: Yêu cầu thực hiện\n• Đón – trả học sinh: Hỗ trợ điểm danh, ổn định nề nếp, bàn giao đúng người theo quy trình; phối hợp GVCN cập nhật sĩ số, báo ăn.\n• Ăn trưa: Hướng dẫn rửa tay, xếp hàng, hỗ trợ chia suất theo quy trình; lưu ý dị ứng, chế độ ăn riêng; giám sát trẻ ăn an toàn.\n• Nghỉ trưa: Chuẩn bị chỗ ngủ, quản lý sĩ số, giữ yên tĩnh; giám sát trong ca trực, bàn giao khi đổi ca.\n• Vệ sinh – 5S: Rèn vệ sinh cá nhân, sắp xếp đồ dùng, giữ khu vực lớp và bán trú gọn gàng; báo nguy cơ mất an toàn.\n• Chăm sóc – hỗ trợ: Hỗ trợ HS trong giờ chuyển tiết, ra chơi; dạy thay hoặc quản lớp theo phân công; báo GVCN, y tế khi HS có vấn đề sức khỏe.",
+      "jd_shared": true,
+      "jd_source": "JD_Giao_vien_Tieng_Trung_IQ.xlsx"
     },
     {
       "id": "d0420452-07ff-4394-a05b-a43a7fa2bfbe",
@@ -5159,7 +5413,11 @@
           "color": "#10B981",
           "is_primary": true
         }
-      ]
+      ],
+      "job_title": "Đưa đón",
+      "job_description": "• Đón/trả học sinh trên xe đưa đón; điểm danh, ký nhận với bảo vệ/PH.\n• Đảm bảo an toàn lên–xuống xe; báo cáo sự cố kịp thời.",
+      "jd_shared": true,
+      "jd_source": "fallback/Đưa đón"
     },
     {
       "id": "aecd37c8-d6dc-42fa-ace5-a9fbd353c6e5",
@@ -5293,7 +5551,11 @@
           "color": "#10B981",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "JD GIÁO VIÊN MỸ THUẬT",
+      "job_description": "• Chuyên môn chung / Kế hoạch – giáo án: Lập kế hoạch tuần theo chương trình, chuẩn bị giáo án, học liệu và thiết bị trước mỗi tiết.\n• Chuyên môn chung / Giảng dạy: Dạy đúng TKB; tổ chức thực hành, phân hóa theo độ tuổi và năng lực; quản lý sĩ số, nề nếp.\n• Chuyên môn chung / Đánh giá học sinh: Theo dõi tiến bộ, nhận xét sản phẩm/kỹ năng; hỗ trợ học sinh còn hạn chế; cập nhật kết quả theo quy định.\n• Chuyên môn chung / Phối hợp chuyên môn: Tham gia sinh hoạt chuyên môn, đào tạo, dự giờ; phối hợp GVCN trao đổi tình hình học sinh và phụ huynh.\n• Chuyên môn chung / Sự kiện – CLB: Tham gia Assembly, CLB, hội thi, sự kiện theo phân công; lập kế hoạch, tập luyện và chuẩn bị dụng cụ.\n• Chuyên môn chung / 5S – tài sản: Kiểm kê, sử dụng và bảo quản thiết bị; vệ sinh, sắp xếp phòng bộ môn sau tiết; báo hỏng, thiếu.\n• Chuyên môn chung / An toàn: Kiểm tra nguy cơ trước hoạt động; giám sát học sinh; dừng hoạt động không an toàn, báo ngay sự cố và phối hợp y tế.\n• Đặc thù bộ môn / Chuẩn bị vật liệu: Chuẩn bị giấy, màu, bút, vật liệu tạo hình; kiểm tra kéo, keo và vật liệu phù hợp độ tuổi.\n• Đặc thù bộ môn / Thực hành mỹ thuật: Hướng dẫn đường nét, màu sắc, bố cục, tạo hình; làm mẫu vừa đủ, khuyến khích sáng tạo riêng.\n• Đặc thù bộ môn / Sản phẩm – triển lãm: Lưu minh chứng, nhận xét quá trình; trưng bày sản phẩm, trang trí sự kiện theo phân công.\n• Hỗ trợ lớp (khi được giao) / Đón – trả học sinh: Hỗ trợ điểm danh, báo ăn, đón/trả đúng quy trình; bàn giao sĩ số cho GVCN.\n• Hỗ trợ lớp (khi được giao) / Bán trú: Hướng dẫn rửa tay, ăn uống, vệ sinh cá nhân; lưu ý dị ứng/suất ăn riêng; giám sát nghỉ trưa và bàn giao khi đổi ca.\n• Hỗ trợ lớp (khi được giao) / Hỗ trợ lớp: Hỗ trợ chuyển tiết, ra chơi, quản lý lớp hoặc dạy thay theo phân công; phối hợp xử lý phát sinh.\n• Quy trình ngày / Đầu ngày: Kiểm tra TKB, lịch hỗ trợ, giáo án, thiết bị và thông tin học sinh.\n• Quy trình ngày / Trong và sau tiết: Dạy học, thực hành, nhận xét, bàn giao học sinh; thu dọn thiết bị.\n• Quy trình ngày / Cuối ngày: Cập nhật tiến độ, xử lý tồn đọng, chuẩn bị ngày mai.",
+      "jd_shared": true,
+      "jd_source": "JD_Nang_khieu_IQ_3.xlsx / Mỹ thuật"
     },
     {
       "id": "cf43138c-f39f-4220-9465-a952b07ce395",
@@ -5403,7 +5665,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIẾNG ANH TIỂU HỌC",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, ăn sáng; Yakult 7h50; CN điểm danh, báo ăn, OA; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra Lesson Plan, PPT, Worksheet, Flashcards và Teaching Aids. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Anh theo TKB; duy trì LSE, kiểm tra hiểu bài, phân hóa HS. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn Lesson Plan, chấm workbook/worksheet, sửa lỗi ngôn ngữ, cập nhật điểm và hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố nghe, nói, đọc, viết; hỗ trợ HS chưa đạt; ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "78ed224a-9741-47b3-b2f9-b6d86f4b5fce",
@@ -5453,7 +5719,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIỂU HỌC (TIẾNG VIỆT)",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, quan sát sức khỏe, hướng dẫn cất đồ, ăn sáng; điểm danh, báo ăn trên app; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra giáo án, PPT, phiếu bài tập và đồ dùng dạy học. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Việt theo TKB; rèn đọc, viết, diễn đạt và tính toán theo môn phụ trách. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn giáo án, chấm chữa đầu vở, rèn chữ và trình bày; cập nhật điểm, hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố kiến thức, kèm HS chưa đạt; phối hợp ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "c94cdeef-67b3-4899-acde-e337a7981a62",
@@ -5503,7 +5773,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Giáo viên Toán",
+      "job_description": "• Giảng dạy Toán theo chương trình IQ; soạn giáo án, đề kiểm tra, chấm chữa.\n• Phối hợp tổ chuyên môn báo cáo điểm, dự giờ, nâng chất lượng.\n• Hỗ trợ chủ nhiệm / hoạt động ngoại khóa theo phân công.\nGiờ làm theo quy định nhà trường (T2–T6 + sáng T7 khi được phân).",
+      "jd_shared": true,
+      "jd_source": "fallback/Toán"
     },
     {
       "id": "ee08873e-5969-438a-a5b9-332b526bf7d7",
@@ -5538,7 +5812,11 @@
           "color": "#8B5CF6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Vệ sinh",
+      "job_description": "• Vệ sinh lớp học, hành lang, WC, sân theo checklist hàng ngày.\n• Giám sát chấm công tổ VS; order hóa chất; đảm bảo 5S toàn trường.",
+      "jd_shared": true,
+      "jd_source": "fallback/Vệ sinh"
     },
     {
       "id": "17684330-92f4-4e9d-8538-26fd428b3000",
@@ -5652,7 +5930,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIỂU HỌC (TIẾNG VIỆT)",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, quan sát sức khỏe, hướng dẫn cất đồ, ăn sáng; điểm danh, báo ăn trên app; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra giáo án, PPT, phiếu bài tập và đồ dùng dạy học. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Việt theo TKB; rèn đọc, viết, diễn đạt và tính toán theo môn phụ trách. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn giáo án, chấm chữa đầu vở, rèn chữ và trình bày; cập nhật điểm, hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố kiến thức, kèm HS chưa đạt; phối hợp ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "37c0aa37-50df-4dfb-a867-56b34783c7b5",
@@ -5696,7 +5978,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIẾNG ANH TIỂU HỌC",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, ăn sáng; Yakult 7h50; CN điểm danh, báo ăn, OA; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra Lesson Plan, PPT, Worksheet, Flashcards và Teaching Aids. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Anh theo TKB; duy trì LSE, kiểm tra hiểu bài, phân hóa HS. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn Lesson Plan, chấm workbook/worksheet, sửa lỗi ngôn ngữ, cập nhật điểm và hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố nghe, nói, đọc, viết; hỗ trợ HS chưa đạt; ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "f4afed40-a313-4814-8c4d-395def7f43f1",
@@ -5740,7 +6026,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIỂU HỌC (TIẾNG VIỆT)",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, quan sát sức khỏe, hướng dẫn cất đồ, ăn sáng; điểm danh, báo ăn trên app; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra giáo án, PPT, phiếu bài tập và đồ dùng dạy học. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Việt theo TKB; rèn đọc, viết, diễn đạt và tính toán theo môn phụ trách. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn giáo án, chấm chữa đầu vở, rèn chữ và trình bày; cập nhật điểm, hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố kiến thức, kèm HS chưa đạt; phối hợp ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "2f0e27bc-c88a-46f2-b344-b86a03e9879d",
@@ -5813,7 +6103,11 @@
           "color": "#8B5CF6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Bếp",
+      "job_description": "• Quản lý nguyên liệu, chất lượng món, ATTP; xây dựng thực đơn & cost.\n• Phân công nhân sự bếp; kiểm soát quy trình chế biến trước khi phục vụ HS.",
+      "jd_shared": true,
+      "jd_source": "fallback/Bếp"
     },
     {
       "id": "d181bc9c-cfa8-4cb4-b85d-aea9a138fbf9",
@@ -5863,7 +6157,11 @@
           "color": "#10B981",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Y tế",
+      "job_description": "• Sơ cấp cứu, theo dõi sức khỏe HS; tư vấn/phối hợp PH khi ốm.\n• Hồ sơ–báo cáo y tế; kiểm soát vệ sinh–ATTP; quản lý tủ thuốc.\n• Khám SK định kỳ; hỗ trợ y tế dã ngoại/sự kiện.",
+      "jd_shared": true,
+      "jd_source": "fallback/Y tế"
     },
     {
       "id": "4b3baab2-7612-49b2-b4ff-21f7aac1f543",
@@ -5971,7 +6269,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TRỢ GIẢNG TIẾNG ANH MẦM NON (VET)",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước tiết TA: Chuẩn bị bài theo Lesson Plan/KHT, thẻ từ vựng tuần, giáo cụ; thống nhất với FET nội dung và cách quản lớp. — Học liệu đầy đủ.\n• Tiết tiếng Anh: Dạy theo TKB; hỗ trợ FET, quản lớp; cover khi FET nghỉ theo phân công; sử dụng 100% TA trong giờ dạy. — Đạt mục tiêu, bảo đảm an toàn.\n• Chuyển hoạt động: Thực hiện LSPE, tối đa TA khi giao tiếp; phối hợp GVMN quản trẻ, kiểm đếm, rèn kỹ năng và nền nếp. — Trẻ an toàn, có cơ hội giao tiếp.\n• Thời gian không trực: Soạn KHT, chuẩn bị Assembly cùng FET/VET; củng cố cho trẻ còn yếu, theo dõi sự tự tin và tiến bộ. — Học liệu và hỗ trợ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "cd5c57aa-2256-4514-98ed-63eb2d10bfe3",
@@ -6102,7 +6404,11 @@
           "color": "#8B5CF6",
           "is_primary": true
         }
-      ]
+      ],
+      "job_title": "Pháp chế",
+      "job_description": "• Đảm bảo tuân thủ pháp luật; tư vấn BLĐ.\n• Soạn/thẩm định hợp đồng, giấy ủy quyền, văn bản nội bộ, quy chế.\n• Thủ tục pháp lý DN/dự án; giấy phép LĐ người nước ngoài.",
+      "jd_shared": true,
+      "jd_source": "fallback/Pháp chế"
     },
     {
       "id": "e0e572d3-2577-4f38-9109-39379692afa7",
@@ -6185,7 +6491,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Giáo viên Toán",
+      "job_description": "• Giảng dạy Toán theo chương trình IQ; soạn giáo án, đề kiểm tra, chấm chữa.\n• Phối hợp tổ chuyên môn báo cáo điểm, dự giờ, nâng chất lượng.\n• Hỗ trợ chủ nhiệm / hoạt động ngoại khóa theo phân công.\nGiờ làm theo quy định nhà trường (T2–T6 + sáng T7 khi được phân).",
+      "jd_shared": true,
+      "jd_source": "fallback/Toán"
     },
     {
       "id": "7a00a1d1-c1b0-4812-a229-57e9582cc4ea",
@@ -6328,7 +6638,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TRỢ GIẢNG TIẾNG ANH MẦM NON (VET)",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước tiết TA: Chuẩn bị bài theo Lesson Plan/KHT, thẻ từ vựng tuần, giáo cụ; thống nhất với FET nội dung và cách quản lớp. — Học liệu đầy đủ.\n• Tiết tiếng Anh: Dạy theo TKB; hỗ trợ FET, quản lớp; cover khi FET nghỉ theo phân công; sử dụng 100% TA trong giờ dạy. — Đạt mục tiêu, bảo đảm an toàn.\n• Chuyển hoạt động: Thực hiện LSPE, tối đa TA khi giao tiếp; phối hợp GVMN quản trẻ, kiểm đếm, rèn kỹ năng và nền nếp. — Trẻ an toàn, có cơ hội giao tiếp.\n• Thời gian không trực: Soạn KHT, chuẩn bị Assembly cùng FET/VET; củng cố cho trẻ còn yếu, theo dõi sự tự tin và tiến bộ. — Học liệu và hỗ trợ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "0aca4eb8-2696-4b10-82a8-879410aa0dbf",
@@ -6376,7 +6690,11 @@
           "color": "#10B981",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN MẦM NON",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước hoạt động: Soạn kế hoạch giáo dục, giáo án; chuẩn bị học liệu, đồ chơi theo chủ đề và độ tuổi. — Đủ học liệu, đúng mục tiêu.\n• Buổi sáng: Chủ trì hoạt động giáo dục mầm non bằng tiếng Việt, chơi góc, ngoài trời; quan sát, rèn kỹ năng và phân hóa trẻ. — Trẻ tham gia, tiến bộ theo độ tuổi.\n• Chuyển hoạt động: Phối hợp VET/FET quản trẻ, kiểm đếm khi di chuyển; rèn nền nếp, vệ sinh, uống nước. — Không bỏ sót trẻ.\n• Thời gian không trực: Hoàn thiện hồ sơ lớp, đánh giá trẻ; chuẩn bị hoạt động, trao đổi với VET về trẻ cần hỗ trợ. — Hồ sơ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "871479f0-6107-4c69-be4c-699437c82ff7",
@@ -6547,7 +6865,11 @@
           "color": "#3B82F6",
           "is_primary": true
         }
-      ]
+      ],
+      "job_title": "Nguyễn Thị Tươi  —  Quản lý chuyên môn tiếng Anh Khối 2–5",
+      "job_description": "• Hội đồng và số hóa: Nắm tình hình nhóm lớp, nhiệm vụ HĐNT, họp xử lý phát sinh, đánh giá GV và số hóa. — HĐNT\n• Chương trình Khối 2–5: Phân công sổ sách, đề/lịch thi; xây dựng và điều chỉnh chương trình các hệ; theo dõi tiến độ, đào tạo Singapore/GV mới, học liệu chuẩn IQ; dự giờ trung bình 2 lần/tháng/lớp (13 lớp theo nguồn,…\n• Kiểm tra và học liệu: Ôn tập, đề tháng, vào điểm KPI James; duyệt STEM/STEAM, in màu, giáo án/test phòng sở, báo cáo kỳ; kiểm tra video tháng; quản lý tồn, đặt, kiểm chất lượng, phát sách và gửi NB. — James, GV, kế …\n• Học sinh, giáo viên và PH: Phân loại, hỗ trợ HS yếu/tín chỉ, test HS vào ngang, lộ trình riêng, tư vấn PH; phân công/tự cover; hướng dẫn FET và bàn giao tài liệu, dạy tín chỉ khi thiếu GV; đề test tín chỉ GV. — GV, …\n• Kịch nghệ, tranh biện và thi: Lập kế hoạch, thuê/chuẩn bị đồ, theo dõi và duyệt chất lượng, xử lý phát sinh, giải thưởng; thi học bổng PP; tìm thi quốc tế, tài liệu ôn và phân công; nhiệm vụ sự kiện/dã ngoại. — HĐ c…\n• James, NB và LSPE: Kết nối James với GVTA, thực hiện việc giao; hỗ trợ leader NB, sách và đề khối 2; phối hợp thông báo, chấm KPI LSPE, nhắc LSE; kế hoạch test LSE GVTV, xin duyệt, lịch, điều phối và tổng hợp điểm. …\n• GDNC và Cambridge: Chuẩn bị tài liệu và dạy GDNC; quản lý phần mềm Cambridge, lấy code, tạo tài khoản, kích hoạt và xử lý lỗi. — GV, kỹ thuật",
+      "jd_shared": false,
+      "jd_source": "IQ_JD_Hoi_dong_truong.xlsx / Thị Tươi"
     },
     {
       "id": "c4647c87-159d-4a45-a1bf-be8bf1fe5743",
@@ -6620,7 +6942,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TRỢ GIẢNG TIẾNG ANH MẦM NON (VET)",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước tiết TA: Chuẩn bị bài theo Lesson Plan/KHT, thẻ từ vựng tuần, giáo cụ; thống nhất với FET nội dung và cách quản lớp. — Học liệu đầy đủ.\n• Tiết tiếng Anh: Dạy theo TKB; hỗ trợ FET, quản lớp; cover khi FET nghỉ theo phân công; sử dụng 100% TA trong giờ dạy. — Đạt mục tiêu, bảo đảm an toàn.\n• Chuyển hoạt động: Thực hiện LSPE, tối đa TA khi giao tiếp; phối hợp GVMN quản trẻ, kiểm đếm, rèn kỹ năng và nền nếp. — Trẻ an toàn, có cơ hội giao tiếp.\n• Thời gian không trực: Soạn KHT, chuẩn bị Assembly cùng FET/VET; củng cố cho trẻ còn yếu, theo dõi sự tự tin và tiến bộ. — Học liệu và hỗ trợ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "ae9e3e9b-be02-4a25-a179-2f4442129548",
@@ -6750,7 +7076,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN MẦM NON",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước hoạt động: Soạn kế hoạch giáo dục, giáo án; chuẩn bị học liệu, đồ chơi theo chủ đề và độ tuổi. — Đủ học liệu, đúng mục tiêu.\n• Buổi sáng: Chủ trì hoạt động giáo dục mầm non bằng tiếng Việt, chơi góc, ngoài trời; quan sát, rèn kỹ năng và phân hóa trẻ. — Trẻ tham gia, tiến bộ theo độ tuổi.\n• Chuyển hoạt động: Phối hợp VET/FET quản trẻ, kiểm đếm khi di chuyển; rèn nền nếp, vệ sinh, uống nước. — Không bỏ sót trẻ.\n• Thời gian không trực: Hoàn thiện hồ sơ lớp, đánh giá trẻ; chuẩn bị hoạt động, trao đổi với VET về trẻ cần hỗ trợ. — Hồ sơ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "3809df17-1804-410c-be03-8e011e627bcf",
@@ -6788,7 +7118,11 @@
           "color": "#8B5CF6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Bếp",
+      "job_description": "• Quản lý nguyên liệu, chất lượng món, ATTP; xây dựng thực đơn & cost.\n• Phân công nhân sự bếp; kiểm soát quy trình chế biến trước khi phục vụ HS.",
+      "jd_shared": true,
+      "jd_source": "fallback/Bếp"
     },
     {
       "id": "f763f051-50cc-4260-a31d-a7c432818750",
@@ -6879,7 +7213,11 @@
           "color": "#8B5CF6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Khác",
+      "job_description": "• Các vị trí/công việc phát sinh ngoài các phòng ban chính.\n• Thực hiện theo điều phối của Luồng 4 / BGH.",
+      "jd_shared": true,
+      "jd_source": "fallback/Khác"
     },
     {
       "id": "10f05dac-b694-4a10-9ee3-74efeeaf9557",
@@ -7063,7 +7401,11 @@
           "color": "#10B981",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Ngô Thị Huệ  —  HR hệ thống – phụ trách Luồng 4",
+      "job_description": "• Lương, chế độ, BHXH: Tổng hợp phát sinh và tồn tháng trước; đối chiếu bảng lương, chốt số báo cáo BGĐ; giải đáp quyền lợi, đề xuất điều chỉnh; kiểm tra danh sách đóng/dừng BHXH; in và ký HĐ. — Kế toán, BGĐ\n• Tuyển dụng và định biên: Tuyển toàn hệ thống HN/NB, điều chuyển giáo viên, kiểm soát định biên và chi phí; tuyển/thay thế GVNN. — BGĐ, cơ sở, James\n• GVNN và TKB: Làm việc trung tâm cung cấp GVNN (01 full-time và cover); điều phối lớp/cơ sở, đàm phán, cập nhật TKB với James, kiểm soát KPI tiếng Anh. — Academic, James, trung tâm\n• Vận hành Luồng 4: Quản lý pháp chế, kế toán, IT, bếp, số hóa, bảo trì, 5S; giám sát suất ăn GV và đối tác bảo vệ, lao công. — Các tổ, nhà cung cấp\n• KPI và phát triển đội ngũ: Xây dựng KPI qua app, đánh giá định kỳ; kế hoạch đào tạo GVNV, đào tạo y tế, phát triển leader; khảo sát nội bộ. — BGĐ, leader\n• Văn hóa và sự kiện: Lập kế hoạch, ngân sách, chọn nhà cung cấp, phân công và giám sát sự kiện nội bộ; sinh nhật quý, ngày lễ, nghỉ mát, tất niên. — BGĐ, GVNV\n• Tuân thủ, ISO và số hóa: Cập nhật luật lao động, BHXH, thuế; xây dựng ISO theo quý; kiểm soát quy trình, triển khai app/dữ liệu; xử lý phản hồi PH liên quan nhân sự/Luồng 4. — BGĐ, IT, BGH",
+      "jd_shared": false,
+      "jd_source": "IQ_JD_Hoi_dong_truong.xlsx / Huệ - HR"
     },
     {
       "id": "4d3b1c1a-f5e2-4377-bebe-3d29e71f8d67",
@@ -7167,7 +7509,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TRỢ GIẢNG TIẾNG ANH MẦM NON (VET)",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước tiết TA: Chuẩn bị bài theo Lesson Plan/KHT, thẻ từ vựng tuần, giáo cụ; thống nhất với FET nội dung và cách quản lớp. — Học liệu đầy đủ.\n• Tiết tiếng Anh: Dạy theo TKB; hỗ trợ FET, quản lớp; cover khi FET nghỉ theo phân công; sử dụng 100% TA trong giờ dạy. — Đạt mục tiêu, bảo đảm an toàn.\n• Chuyển hoạt động: Thực hiện LSPE, tối đa TA khi giao tiếp; phối hợp GVMN quản trẻ, kiểm đếm, rèn kỹ năng và nền nếp. — Trẻ an toàn, có cơ hội giao tiếp.\n• Thời gian không trực: Soạn KHT, chuẩn bị Assembly cùng FET/VET; củng cố cho trẻ còn yếu, theo dõi sự tự tin và tiến bộ. — Học liệu và hỗ trợ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "d81ffb79-6355-4859-9158-a54c70b54099",
@@ -7247,7 +7593,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Foreign English Teacher (FET) – Giáo viên nước ngoài",
+      "job_description": "• Planning / Kế hoạch / Lesson preparation / Giáo án: Prepare weekly plans, materials and differentiated activities aligned with the assigned IQ curriculum. Lập kế hoạch tuần, chuẩn bị học liệu, phân hóa theo chương trình IQ được giao.\n• Teaching / Giảng dạy / Timetable / TKB: Teach assigned classes on time; follow learning objectives; use age-appropriate English, interactive tasks and checks for understanding. Dạy đúng TKB, mục tiêu; tăng tương tác tiếng Anh, kiểm tra mức độ hiểu bài.\n• Teaching / Giảng dạy / English environment / Môi trường TA: Model accurate pronunciation and natural classroom English; encourage all pupils to speak. Làm mẫu phát âm, giao tiếp tự nhiên; khuyến khích mọi HS nói tiếng Anh.\n• Assessment / Đánh giá / Progress / Tiến bộ: Assess learning, give constructive feedback, record progress and identify pupils needing support. Đánh giá, phản hồi, cập nhật tiến bộ và HS cần hỗ trợ.\n• Class management / Quản lớp / Safety & discipline / An toàn: Maintain positive discipline; supervise pupils; never leave a class without handover; report incidents immediately. Quản lớp tích cực, không bỏ lớp khi chưa bàn giao, báo ngay sự cố.\n• Coordination / Phối hợp / VET & teaching assistants: Agree lesson roles, share materials and feedback with Vietnamese teachers; communicate with parents through designated channels. Thống nhất vai trò với GV Việt Nam, trợ giảng; trao đổi PH qua kênh được phân công.\n• Attendance / Chuyên cần / Leave & cover / Nghỉ và dạy thay: Notify coordinator and HR promptly if unable to teach; follow leave procedures; provide medical documentation where required and share lesson materials for cover when possible. Báo điều phối và HR sớm khi nghỉ; thực hiện quy trình nghỉ, cung cấp giấy khám khi được yêu cầu hợp lệ, gửi học liệu dạy thay nếu có thể.\n• Compliance / Tuân thủ / Documents / Hồ sơ: Coordinate with HR on visa, work permit and required documents; flag expiry or changes early. Phối hợp HR về visa, giấy phép lao động và hồ sơ; báo sớm khi sắp hết hạn hoặc thay đổi.\n• Development / Phát triển / Training & events / Đào tạo: Attend assigned meetings, observations, training, Assembly, clubs and school events. Tham gia họp, dự giờ, đào tạo, Assembly, CLB, sự kiện theo phân công.…",
+      "jd_shared": true,
+      "jd_source": "JD_GVNN_FET_IQ.xlsx"
     },
     {
       "id": "50a32701-42ba-4fc2-aa5a-ea50da95c53f",
@@ -7293,7 +7643,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIỂU HỌC (TIẾNG VIỆT)",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, quan sát sức khỏe, hướng dẫn cất đồ, ăn sáng; điểm danh, báo ăn trên app; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra giáo án, PPT, phiếu bài tập và đồ dùng dạy học. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Việt theo TKB; rèn đọc, viết, diễn đạt và tính toán theo môn phụ trách. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn giáo án, chấm chữa đầu vở, rèn chữ và trình bày; cập nhật điểm, hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố kiến thức, kèm HS chưa đạt; phối hợp ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "2a409077-7db1-429e-bb7b-431ee9db8a3e",
@@ -7470,7 +7824,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TRỢ GIẢNG TIẾNG ANH MẦM NON (VET)",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước tiết TA: Chuẩn bị bài theo Lesson Plan/KHT, thẻ từ vựng tuần, giáo cụ; thống nhất với FET nội dung và cách quản lớp. — Học liệu đầy đủ.\n• Tiết tiếng Anh: Dạy theo TKB; hỗ trợ FET, quản lớp; cover khi FET nghỉ theo phân công; sử dụng 100% TA trong giờ dạy. — Đạt mục tiêu, bảo đảm an toàn.\n• Chuyển hoạt động: Thực hiện LSPE, tối đa TA khi giao tiếp; phối hợp GVMN quản trẻ, kiểm đếm, rèn kỹ năng và nền nếp. — Trẻ an toàn, có cơ hội giao tiếp.\n• Thời gian không trực: Soạn KHT, chuẩn bị Assembly cùng FET/VET; củng cố cho trẻ còn yếu, theo dõi sự tự tin và tiến bộ. — Học liệu và hỗ trợ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "91215788-9c90-4f7f-a425-673600bdabe4",
@@ -7687,7 +8045,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TRỢ GIẢNG TIẾNG ANH MẦM NON (VET)",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước tiết TA: Chuẩn bị bài theo Lesson Plan/KHT, thẻ từ vựng tuần, giáo cụ; thống nhất với FET nội dung và cách quản lớp. — Học liệu đầy đủ.\n• Tiết tiếng Anh: Dạy theo TKB; hỗ trợ FET, quản lớp; cover khi FET nghỉ theo phân công; sử dụng 100% TA trong giờ dạy. — Đạt mục tiêu, bảo đảm an toàn.\n• Chuyển hoạt động: Thực hiện LSPE, tối đa TA khi giao tiếp; phối hợp GVMN quản trẻ, kiểm đếm, rèn kỹ năng và nền nếp. — Trẻ an toàn, có cơ hội giao tiếp.\n• Thời gian không trực: Soạn KHT, chuẩn bị Assembly cùng FET/VET; củng cố cho trẻ còn yếu, theo dõi sự tự tin và tiến bộ. — Học liệu và hỗ trợ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "4caa8b00-f65a-4b5e-9a8b-9d1a0ada4282",
@@ -7792,7 +8154,11 @@
           "color": "#8B5CF6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "IQ SCHOOL  |  KT03  |  KẾ TOÁN THU HOÀNG MAI – LCB – BHXH – HNCHECK — Nhân sự: Luyên  •  Phạm vi: Hoàng Mai, LCB, HNCHECK HM, SBV, BĐS và DA DakNong",
+      "job_description": "• Học phí HM: Cập nhật biến động HS, tính phí mới/kỳ tiếp theo, kiểm tra ưu đãi; gửi thông báo thu.\n• Thu HM: Đối chiếu tiền thu với sao kê, phiếu thu; cập nhật app/Excel; xử lý khoản chưa xác định.\n• Công nợ HM: Theo dõi, nhắc nợ, giải đáp PH; trình giảm/hoàn phí; chuyển dữ liệu xuất hóa đơn.\n• Chi HM: Kiểm tra đề nghị chi, đối chiếu công nợ NCC, tập hợp chứng từ; trình duyệt và chuyển khoản thanh toán CN hoặc lập hồ sơ vay giải ngân theo phân quyền.\n• BHXH HM: Nhận biến động nhân sự, rà soát mức đóng và đối tượng; lập hồ sơ tăng giảm, ốm đau, thai sản; theo dõi phản hồi.\n• BHXH và lương HM: Đối chiếu BHXH phải nộp/đã nộp; chuyển số liệu khấu trừ lương, trình thanh toán; kiểm tra và tính lương trông muộn.\n• LCB: Theo dõi doanh thu phòng, hợp đồng, hoa hồng sale, chi phí xây dựng/vận hành, công nợ và lịch thanh toán.\n• LCB – vay và lương: Theo dõi khoản vay, lãi vay, lịch trả; lập hồ sơ thanh toán, chuyển dữ liệu hóa đơn/thuế; tính lương LCB.\n• HNCHECK HM: Thực hiện kiểm tra HNCHECK HM theo quy trình được giao; ghi nhận sai lệch, yêu cầu xử lý và theo dõi đóng việc.\n• Dữ liệu và công việc khác: Lưu chứng từ HM/LCB; đối chiếu app với MISA. Theo dõi thu liên quan trung tâm SBV (điện, nước, thuê văn phòng, tiền thuê đất); thu tiền thuê BĐS trong nước, kiểm tra tiền BĐS nước ngoài; theo dõi chi phí DA DakNong.",
+      "jd_shared": false,
+      "jd_source": "JD kế toán 12.2026.xlsx / Luyên"
     },
     {
       "id": "fe414a6f-57e5-447c-b941-4c2f95eb9840",
@@ -7896,7 +8262,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Không mặc định là GVCN; không làm thay nhiệm vụ y tế. Thống nhất lịch hỗ trợ với quản lý.",
+      "job_description": "• Kế hoạch – giáo án: Lập kế hoạch tuần theo Lesson Plan (nội dung học, hoạt động dạy); chuẩn bị giáo án, học liệu và giáo cụ trước mỗi tiết.\n• Giảng dạy: Dạy đúng TKB từng lớp; thiết kế trò chơi và bài tập sau mỗi tiết; điều chỉnh hoạt động phù hợp lứa tuổi.\n• Môi trường ngôn ngữ: Sử dụng 100% Tiếng Trung trong quá trình dạy; tối đa Tiếng Trung khi giao tiếp với HS; thực hiện nghiêm túc Let’s Speak Chinese (LSPC). Giải thích bằng ngôn ngữ phù hợp khi cần bảo đảm an toàn hoặc học sinh chưa hiểu.\n• Theo dõi học sinh: Nắm tâm lý, năng lực từng lứa tuổi; theo dõi mức độ hiểu bài, củng cố HS còn yếu; rèn kỹ năng và sự tự tin.\n• Bài tập – minh chứng: Gửi bài tập, Link video bài học đã chuẩn bị vào nhóm Zalo lớp theo quy định. Kiểm tra định kì 2 tháng/ 1 bài KT giấy; cuối kỳ 1 video/HS.\n• Phát triển chuyên môn: Chuẩn bị Assembly cùng Leader; tham gia Training của Leaders, hoạt động văn – thể – mỹ, chương trình và sự kiện của trường.\n• Nhiệm vụ: Yêu cầu thực hiện\n• Đón – trả học sinh: Hỗ trợ điểm danh, ổn định nề nếp, bàn giao đúng người theo quy trình; phối hợp GVCN cập nhật sĩ số, báo ăn.\n• Ăn trưa: Hướng dẫn rửa tay, xếp hàng, hỗ trợ chia suất theo quy trình; lưu ý dị ứng, chế độ ăn riêng; giám sát trẻ ăn an toàn.\n• Nghỉ trưa: Chuẩn bị chỗ ngủ, quản lý sĩ số, giữ yên tĩnh; giám sát trong ca trực, bàn giao khi đổi ca.\n• Vệ sinh – 5S: Rèn vệ sinh cá nhân, sắp xếp đồ dùng, giữ khu vực lớp và bán trú gọn gàng; báo nguy cơ mất an toàn.\n• Chăm sóc – hỗ trợ: Hỗ trợ HS trong giờ chuyển tiết, ra chơi; dạy thay hoặc quản lớp theo phân công; báo GVCN, y tế khi HS có vấn đề sức khỏe.",
+      "jd_shared": true,
+      "jd_source": "JD_Giao_vien_Tieng_Trung_IQ.xlsx"
     },
     {
       "id": "b5001643-4974-4ee6-b2fb-5a15972ec6bf",
@@ -8146,7 +8516,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Foreign English Teacher (FET) – Giáo viên nước ngoài",
+      "job_description": "• Planning / Kế hoạch / Lesson preparation / Giáo án: Prepare weekly plans, materials and differentiated activities aligned with the assigned IQ curriculum. Lập kế hoạch tuần, chuẩn bị học liệu, phân hóa theo chương trình IQ được giao.\n• Teaching / Giảng dạy / Timetable / TKB: Teach assigned classes on time; follow learning objectives; use age-appropriate English, interactive tasks and checks for understanding. Dạy đúng TKB, mục tiêu; tăng tương tác tiếng Anh, kiểm tra mức độ hiểu bài.\n• Teaching / Giảng dạy / English environment / Môi trường TA: Model accurate pronunciation and natural classroom English; encourage all pupils to speak. Làm mẫu phát âm, giao tiếp tự nhiên; khuyến khích mọi HS nói tiếng Anh.\n• Assessment / Đánh giá / Progress / Tiến bộ: Assess learning, give constructive feedback, record progress and identify pupils needing support. Đánh giá, phản hồi, cập nhật tiến bộ và HS cần hỗ trợ.\n• Class management / Quản lớp / Safety & discipline / An toàn: Maintain positive discipline; supervise pupils; never leave a class without handover; report incidents immediately. Quản lớp tích cực, không bỏ lớp khi chưa bàn giao, báo ngay sự cố.\n• Coordination / Phối hợp / VET & teaching assistants: Agree lesson roles, share materials and feedback with Vietnamese teachers; communicate with parents through designated channels. Thống nhất vai trò với GV Việt Nam, trợ giảng; trao đổi PH qua kênh được phân công.\n• Attendance / Chuyên cần / Leave & cover / Nghỉ và dạy thay: Notify coordinator and HR promptly if unable to teach; follow leave procedures; provide medical documentation where required and share lesson materials for cover when possible. Báo điều phối và HR sớm khi nghỉ; thực hiện quy trình nghỉ, cung cấp giấy khám khi được yêu cầu hợp lệ, gửi học liệu dạy thay nếu có thể.\n• Compliance / Tuân thủ / Documents / Hồ sơ: Coordinate with HR on visa, work permit and required documents; flag expiry or changes early. Phối hợp HR về visa, giấy phép lao động và hồ sơ; báo sớm khi sắp hết hạn hoặc thay đổi.\n• Development / Phát triển / Training & events / Đào tạo: Attend assigned meetings, observations, training, Assembly, clubs and school events. Tham gia họp, dự giờ, đào tạo, Assembly, CLB, sự kiện theo phân công.…",
+      "jd_shared": true,
+      "jd_source": "JD_GVNN_FET_IQ.xlsx"
     },
     {
       "id": "ad3a784c-f59b-477b-bc45-9cb8e301d707",
@@ -8416,7 +8790,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIẾNG ANH TIỂU HỌC",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, ăn sáng; Yakult 7h50; CN điểm danh, báo ăn, OA; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra Lesson Plan, PPT, Worksheet, Flashcards và Teaching Aids. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Anh theo TKB; duy trì LSE, kiểm tra hiểu bài, phân hóa HS. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn Lesson Plan, chấm workbook/worksheet, sửa lỗi ngôn ngữ, cập nhật điểm và hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố nghe, nói, đọc, viết; hỗ trợ HS chưa đạt; ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "13f8abf6-578c-4d68-94f1-cb33dae3baa8",
@@ -8571,7 +8949,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TRỢ GIẢNG TIẾNG ANH MẦM NON (VET)",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước tiết TA: Chuẩn bị bài theo Lesson Plan/KHT, thẻ từ vựng tuần, giáo cụ; thống nhất với FET nội dung và cách quản lớp. — Học liệu đầy đủ.\n• Tiết tiếng Anh: Dạy theo TKB; hỗ trợ FET, quản lớp; cover khi FET nghỉ theo phân công; sử dụng 100% TA trong giờ dạy. — Đạt mục tiêu, bảo đảm an toàn.\n• Chuyển hoạt động: Thực hiện LSPE, tối đa TA khi giao tiếp; phối hợp GVMN quản trẻ, kiểm đếm, rèn kỹ năng và nền nếp. — Trẻ an toàn, có cơ hội giao tiếp.\n• Thời gian không trực: Soạn KHT, chuẩn bị Assembly cùng FET/VET; củng cố cho trẻ còn yếu, theo dõi sự tự tin và tiến bộ. — Học liệu và hỗ trợ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "a9399c3a-33bf-46c6-877f-33dfcb875f13",
@@ -8606,7 +8988,11 @@
           "color": "#8B5CF6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Vệ sinh",
+      "job_description": "• Vệ sinh lớp học, hành lang, WC, sân theo checklist hàng ngày.\n• Giám sát chấm công tổ VS; order hóa chất; đảm bảo 5S toàn trường.",
+      "jd_shared": true,
+      "jd_source": "fallback/Vệ sinh"
     },
     {
       "id": "61167677-c7c7-4960-bc43-3cfbe9280999",
@@ -8648,7 +9034,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN MẦM NON",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước hoạt động: Soạn kế hoạch giáo dục, giáo án; chuẩn bị học liệu, đồ chơi theo chủ đề và độ tuổi. — Đủ học liệu, đúng mục tiêu.\n• Buổi sáng: Chủ trì hoạt động giáo dục mầm non bằng tiếng Việt, chơi góc, ngoài trời; quan sát, rèn kỹ năng và phân hóa trẻ. — Trẻ tham gia, tiến bộ theo độ tuổi.\n• Chuyển hoạt động: Phối hợp VET/FET quản trẻ, kiểm đếm khi di chuyển; rèn nền nếp, vệ sinh, uống nước. — Không bỏ sót trẻ.\n• Thời gian không trực: Hoàn thiện hồ sơ lớp, đánh giá trẻ; chuẩn bị hoạt động, trao đổi với VET về trẻ cần hỗ trợ. — Hồ sơ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "ae2d17d9-2970-4564-a3c2-191f428baedd",
@@ -8683,7 +9073,11 @@
           "color": "#8B5CF6",
           "is_primary": true
         }
-      ]
+      ],
+      "job_title": "Vệ sinh",
+      "job_description": "• Vệ sinh lớp học, hành lang, WC, sân theo checklist hàng ngày.\n• Giám sát chấm công tổ VS; order hóa chất; đảm bảo 5S toàn trường.",
+      "jd_shared": true,
+      "jd_source": "fallback/Vệ sinh"
     },
     {
       "id": "a5782007-78e0-4562-8232-f18d0f1b06ed",
@@ -8727,7 +9121,11 @@
           "color": "#10B981",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Đưa đón",
+      "job_description": "• Đón/trả học sinh trên xe đưa đón; điểm danh, ký nhận với bảo vệ/PH.\n• Đảm bảo an toàn lên–xuống xe; báo cáo sự cố kịp thời.",
+      "jd_shared": true,
+      "jd_source": "fallback/Đưa đón"
     },
     {
       "id": "58b1ef10-ae99-4a25-bdcd-25fcb40c1cf5",
@@ -8909,7 +9307,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Giáo viên Toán",
+      "job_description": "• Giảng dạy Toán theo chương trình IQ; soạn giáo án, đề kiểm tra, chấm chữa.\n• Phối hợp tổ chuyên môn báo cáo điểm, dự giờ, nâng chất lượng.\n• Hỗ trợ chủ nhiệm / hoạt động ngoại khóa theo phân công.\nGiờ làm theo quy định nhà trường (T2–T6 + sáng T7 khi được phân).",
+      "jd_shared": true,
+      "jd_source": "fallback/Toán"
     },
     {
       "id": "e7d4c1a8-c436-4438-be07-4dd73410b8d6",
@@ -8951,7 +9353,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN MẦM NON",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước hoạt động: Soạn kế hoạch giáo dục, giáo án; chuẩn bị học liệu, đồ chơi theo chủ đề và độ tuổi. — Đủ học liệu, đúng mục tiêu.\n• Buổi sáng: Chủ trì hoạt động giáo dục mầm non bằng tiếng Việt, chơi góc, ngoài trời; quan sát, rèn kỹ năng và phân hóa trẻ. — Trẻ tham gia, tiến bộ theo độ tuổi.\n• Chuyển hoạt động: Phối hợp VET/FET quản trẻ, kiểm đếm khi di chuyển; rèn nền nếp, vệ sinh, uống nước. — Không bỏ sót trẻ.\n• Thời gian không trực: Hoàn thiện hồ sơ lớp, đánh giá trẻ; chuẩn bị hoạt động, trao đổi với VET về trẻ cần hỗ trợ. — Hồ sơ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "434e9bee-2a85-424d-b3f6-18b2484ae280",
@@ -9001,7 +9407,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIỂU HỌC (TIẾNG VIỆT)",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, quan sát sức khỏe, hướng dẫn cất đồ, ăn sáng; điểm danh, báo ăn trên app; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra giáo án, PPT, phiếu bài tập và đồ dùng dạy học. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Việt theo TKB; rèn đọc, viết, diễn đạt và tính toán theo môn phụ trách. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn giáo án, chấm chữa đầu vở, rèn chữ và trình bày; cập nhật điểm, hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố kiến thức, kèm HS chưa đạt; phối hợp ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "0fedc24d-587a-4307-ac0d-562029a637fe",
@@ -9045,7 +9455,11 @@
           "color": "#F59E0B",
           "is_primary": true
         }
-      ]
+      ],
+      "job_title": "Marketing",
+      "job_description": "• Lên chiến dịch truyền thông theo quý/năm; tìm kiếm KH tiềm năng.\n• Tổ chức sự kiện/hội thảo giáo dục; phối hợp Content đăng bài/video.",
+      "jd_shared": true,
+      "jd_source": "fallback/Marketing"
     },
     {
       "id": "612dc061-62b1-4236-bae9-6b1e8262d5b5",
@@ -9114,7 +9528,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIẾNG ANH TIỂU HỌC",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, ăn sáng; Yakult 7h50; CN điểm danh, báo ăn, OA; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra Lesson Plan, PPT, Worksheet, Flashcards và Teaching Aids. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Anh theo TKB; duy trì LSE, kiểm tra hiểu bài, phân hóa HS. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn Lesson Plan, chấm workbook/worksheet, sửa lỗi ngôn ngữ, cập nhật điểm và hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố nghe, nói, đọc, viết; hỗ trợ HS chưa đạt; ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "3b5dcd26-5c6e-4f22-86ac-2241132d9c21",
@@ -9193,7 +9611,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Không mặc định là GVCN; không làm thay nhiệm vụ y tế. Thống nhất lịch hỗ trợ với quản lý.",
+      "job_description": "• Kế hoạch – giáo án: Lập kế hoạch tuần theo Lesson Plan (nội dung học, hoạt động dạy); chuẩn bị giáo án, học liệu và giáo cụ trước mỗi tiết.\n• Giảng dạy: Dạy đúng TKB từng lớp; thiết kế trò chơi và bài tập sau mỗi tiết; điều chỉnh hoạt động phù hợp lứa tuổi.\n• Môi trường ngôn ngữ: Sử dụng 100% Tiếng Trung trong quá trình dạy; tối đa Tiếng Trung khi giao tiếp với HS; thực hiện nghiêm túc Let’s Speak Chinese (LSPC). Giải thích bằng ngôn ngữ phù hợp khi cần bảo đảm an toàn hoặc học sinh chưa hiểu.\n• Theo dõi học sinh: Nắm tâm lý, năng lực từng lứa tuổi; theo dõi mức độ hiểu bài, củng cố HS còn yếu; rèn kỹ năng và sự tự tin.\n• Bài tập – minh chứng: Gửi bài tập, Link video bài học đã chuẩn bị vào nhóm Zalo lớp theo quy định. Kiểm tra định kì 2 tháng/ 1 bài KT giấy; cuối kỳ 1 video/HS.\n• Phát triển chuyên môn: Chuẩn bị Assembly cùng Leader; tham gia Training của Leaders, hoạt động văn – thể – mỹ, chương trình và sự kiện của trường.\n• Nhiệm vụ: Yêu cầu thực hiện\n• Đón – trả học sinh: Hỗ trợ điểm danh, ổn định nề nếp, bàn giao đúng người theo quy trình; phối hợp GVCN cập nhật sĩ số, báo ăn.\n• Ăn trưa: Hướng dẫn rửa tay, xếp hàng, hỗ trợ chia suất theo quy trình; lưu ý dị ứng, chế độ ăn riêng; giám sát trẻ ăn an toàn.\n• Nghỉ trưa: Chuẩn bị chỗ ngủ, quản lý sĩ số, giữ yên tĩnh; giám sát trong ca trực, bàn giao khi đổi ca.\n• Vệ sinh – 5S: Rèn vệ sinh cá nhân, sắp xếp đồ dùng, giữ khu vực lớp và bán trú gọn gàng; báo nguy cơ mất an toàn.\n• Chăm sóc – hỗ trợ: Hỗ trợ HS trong giờ chuyển tiết, ra chơi; dạy thay hoặc quản lớp theo phân công; báo GVCN, y tế khi HS có vấn đề sức khỏe.",
+      "jd_shared": true,
+      "jd_source": "JD_Giao_vien_Tieng_Trung_IQ.xlsx"
     },
     {
       "id": "a5cc2d4b-2d3f-4949-bab8-627e40af6483",
@@ -9270,7 +9692,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN MẦM NON",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước hoạt động: Soạn kế hoạch giáo dục, giáo án; chuẩn bị học liệu, đồ chơi theo chủ đề và độ tuổi. — Đủ học liệu, đúng mục tiêu.\n• Buổi sáng: Chủ trì hoạt động giáo dục mầm non bằng tiếng Việt, chơi góc, ngoài trời; quan sát, rèn kỹ năng và phân hóa trẻ. — Trẻ tham gia, tiến bộ theo độ tuổi.\n• Chuyển hoạt động: Phối hợp VET/FET quản trẻ, kiểm đếm khi di chuyển; rèn nền nếp, vệ sinh, uống nước. — Không bỏ sót trẻ.\n• Thời gian không trực: Hoàn thiện hồ sơ lớp, đánh giá trẻ; chuẩn bị hoạt động, trao đổi với VET về trẻ cần hỗ trợ. — Hồ sơ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "ae0fe1c5-9b10-443c-b9cf-f11f11ae3330",
@@ -9737,7 +10163,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Giáo viên Toán",
+      "job_description": "• Giảng dạy Toán theo chương trình IQ; soạn giáo án, đề kiểm tra, chấm chữa.\n• Phối hợp tổ chuyên môn báo cáo điểm, dự giờ, nâng chất lượng.\n• Hỗ trợ chủ nhiệm / hoạt động ngoại khóa theo phân công.\nGiờ làm theo quy định nhà trường (T2–T6 + sáng T7 khi được phân).",
+      "jd_shared": true,
+      "jd_source": "fallback/Toán"
     },
     {
       "id": "b5daac7e-64e1-4b01-ba23-68a6493f8d73",
@@ -9886,7 +10316,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIẾNG ANH TIỂU HỌC",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, ăn sáng; Yakult 7h50; CN điểm danh, báo ăn, OA; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra Lesson Plan, PPT, Worksheet, Flashcards và Teaching Aids. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Anh theo TKB; duy trì LSE, kiểm tra hiểu bài, phân hóa HS. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn Lesson Plan, chấm workbook/worksheet, sửa lỗi ngôn ngữ, cập nhật điểm và hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố nghe, nói, đọc, viết; hỗ trợ HS chưa đạt; ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "6cfe2e9d-2525-47dd-ba2f-9adb261e7a86",
@@ -10103,7 +10537,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIỂU HỌC (TIẾNG VIỆT)",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, quan sát sức khỏe, hướng dẫn cất đồ, ăn sáng; điểm danh, báo ăn trên app; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra giáo án, PPT, phiếu bài tập và đồ dùng dạy học. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Việt theo TKB; rèn đọc, viết, diễn đạt và tính toán theo môn phụ trách. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn giáo án, chấm chữa đầu vở, rèn chữ và trình bày; cập nhật điểm, hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố kiến thức, kèm HS chưa đạt; phối hợp ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "8e994be3-afe2-4ed8-82d2-862b40390cea",
@@ -10271,7 +10709,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIẾNG ANH TIỂU HỌC",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, ăn sáng; Yakult 7h50; CN điểm danh, báo ăn, OA; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra Lesson Plan, PPT, Worksheet, Flashcards và Teaching Aids. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Anh theo TKB; duy trì LSE, kiểm tra hiểu bài, phân hóa HS. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn Lesson Plan, chấm workbook/worksheet, sửa lỗi ngôn ngữ, cập nhật điểm và hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố nghe, nói, đọc, viết; hỗ trợ HS chưa đạt; ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "0df8e3f3-6c1f-4c97-b783-0ea24a695ab2",
@@ -10578,7 +11020,11 @@
           "color": "#F59E0B",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Content",
+      "job_description": "• Lên ý tưởng, viết bài, biên tập ảnh/video cho fanpage/zalo/kênh trường.\n• Phối hợp sự kiện–tuyển sinh lấy tư liệu; lịch đăng bài theo phân công.",
+      "jd_shared": true,
+      "jd_source": "fallback/Content"
     },
     {
       "id": "35ea8a0c-75c6-4825-b2d6-2a4343ea6cbc",
@@ -10651,7 +11097,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TIẾNG ANH TIỂU HỌC",
+      "job_description": "• Đầu ca: Chấm công; kiểm tra 5S, ánh sáng, điều hòa, thiết bị, học liệu. — Lớp sẵn sàng đón HS.\n• 7h30–8h00: Đón HS, ăn sáng; Yakult 7h50; CN điểm danh, báo ăn, OA; liên hệ PH khi HS nghỉ chưa rõ lý do. — Sĩ số và báo ăn chính xác.\n• Trước mỗi tiết: Kiểm tra Lesson Plan, PPT, Worksheet, Flashcards và Teaching Aids. — Học liệu sẵn sàng.\n• Buổi sáng: Dạy các môn bằng tiếng Anh theo TKB; duy trì LSE, kiểm tra hiểu bài, phân hóa HS. — Đạt mục tiêu bài học.\n• Giờ ra chơi: Trực theo lịch; giám sát an toàn, vệ sinh, uống nước, vào lớp đúng giờ. — HS an toàn.\n• Giờ trống tiết: Soạn Lesson Plan, chấm workbook/worksheet, sửa lỗi ngôn ngữ, cập nhật điểm và hồ sơ. — Đúng tiến độ.\n• 11h00–13h30: Tổ chức ăn trưa, vệ sinh, ngủ trưa; theo dõi sức khỏe theo lịch bán trú. — An toàn, nền nếp.\n• 13h30–16h00: Dạy theo TKB; củng cố nghe, nói, đọc, viết; hỗ trợ HS chưa đạt; ăn chiều theo lịch. — Nắm kết quả HS.\n• 16h00–16h30: Kiểm tra bài tập, giao nhiệm vụ về nhà, nhắc chuẩn bị sách vở. — HS hiểu nhiệm vụ.\n• 16h30–17h00: Trả HS đúng người đón; trao đổi PH; bàn giao ca trực. — Bàn giao an toàn.\n• Cuối ca: Kiểm tra 5S, tắt thiết bị; hoàn tất chấm chữa, bàn giao việc tồn; chuẩn bị bài hôm sau. — Hoàn tất công việc.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     },
     {
       "id": "c27a6fc5-3801-4e4d-b381-170c801f8a2d",
@@ -10693,7 +11143,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "GIÁO VIÊN TRỢ GIẢNG TIẾNG ANH MẦM NON (VET)",
+      "job_description": "• 7h15–8h00: Cùng đón trẻ, kiểm tra sức khỏe, đồ dùng cá nhân; vệ sinh lớp, lau kệ/giá tủ, kiểm tra an toàn; tổ chức ăn sáng theo lịch. — Lớp sạch, trẻ được tiếp nhận an toàn.\n• Đầu buổi: Điểm danh, báo ăn trên app theo phân công; liên hệ PH khi trẻ nghỉ chưa rõ lý do; thống nhất nhiệm vụ hai cô. — Sĩ số, suất ăn chính xác.\n• Trước tiết TA: Chuẩn bị bài theo Lesson Plan/KHT, thẻ từ vựng tuần, giáo cụ; thống nhất với FET nội dung và cách quản lớp. — Học liệu đầy đủ.\n• Tiết tiếng Anh: Dạy theo TKB; hỗ trợ FET, quản lớp; cover khi FET nghỉ theo phân công; sử dụng 100% TA trong giờ dạy. — Đạt mục tiêu, bảo đảm an toàn.\n• Chuyển hoạt động: Thực hiện LSPE, tối đa TA khi giao tiếp; phối hợp GVMN quản trẻ, kiểm đếm, rèn kỹ năng và nền nếp. — Trẻ an toàn, có cơ hội giao tiếp.\n• Thời gian không trực: Soạn KHT, chuẩn bị Assembly cùng FET/VET; củng cố cho trẻ còn yếu, theo dõi sự tự tin và tiến bộ. — Học liệu và hỗ trợ đúng tiến độ.\n• 11h00–11h30: Phối hợp tổ chức ăn trưa, vệ sinh cá nhân; quét và lau lớp trước khi trẻ ngủ. — Trẻ ăn an toàn; lớp sạch.\n• Giờ ngủ trưa: Chuẩn bị chỗ ngủ, theo dõi trẻ theo lịch trực; kê bàn ghế gọn đúng nơi quy định; bàn giao khi đổi ca. — Trẻ được giám sát liên tục.\n• Buổi chiều: Tổ chức hoạt động theo TKB; hỗ trợ trẻ thức dậy, vệ sinh, ăn chiều; theo dõi sức khỏe và nền nếp. — Trẻ an toàn, đạt mục tiêu hoạt động.\n• Giờ trả trẻ: Kiểm tra đồ dùng, vệ sinh cá nhân; trả đúng người đón; trao đổi với PH và bàn giao trẻ còn lại cho người trực. — Bàn giao an toàn, thông tin thống nhất.\n• Cuối ca: Dọn lớp, thu gom rác theo quy định cơ sở, sắp xếp học liệu, kiểm tra thiết bị; bàn giao việc tồn; chuẩn bị ngày sau. — Lớp gọn, sẵn sàng ngày tiếp theo.",
+      "jd_shared": true,
+      "jd_source": "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     },
     {
       "id": "3c077ec2-9e70-4a00-864e-0d6aefbc4ac9",
@@ -11016,7 +11470,11 @@
           "color": "#8B5CF6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "IQ SCHOOL  |  KT04  |  KẾ TOÁN NGÂN HÀNG – CHI – BHXH HÀ ĐÔNG — Nhân sự: Việt Anh   •   Phạm vi: Ngân hàng và chi theo phân quyền; BHXH MN/TH Hà Đông",
+      "job_description": "• Ngân hàng: Tải sao kê từng tài khoản/pháp nhân; phân loại thu chi; chuyển dữ liệu thu cho kế toán cơ sở và xử lý khoản chưa rõ.\n• Hồ sơ chi: Nhận đề nghị chi, kiểm tra phê duyệt, hợp đồng, nghiệm thu, hóa đơn, tài khoản NCC và nguy cơ trùng thanh toán.\n• Thanh toán: Lập lệnh chi đúng pháp nhân, đúng tài khoản, số tiền, nội dung; trình duyệt độc lập, thực hiện theo quyền được cấp.\n• Chi phí: Cập nhật khoản chi, tạm ứng, hoàn ứng, công nợ NCC; đối chiếu tiền ăn HS/GV, sự kiện, thiết bị, kỳ thi khi được giao.\n• Công nợ: Chốt đối chiếu NCC, lập lịch thanh toán theo hạn; cảnh báo hồ sơ thiếu và khoản quá hạn.\n• Lương: Nhận bảng lương đã duyệt từ Hiền/Nguyệt; chuẩn bị file ngân hàng, đối chiếu giao dịch thành công/thất bại, báo lại người tính lương.\n• BHXH HĐ: Rà soát biến động MN/TH theo HR, làm tăng giảm, ốm đau, thai sản và theo dõi hồ sơ trả về.\n• BHXH HĐ: Đối chiếu phải đóng, đã đóng và truy thu; gửi dữ liệu lương, lập hồ sơ nộp BHXH sau duyệt.\n• Ngân hàng: Theo dõi vay, lãi, lịch trả; chuẩn bị hồ sơ vay, nộp thuế và giao dịch kho bạc theo phân công.\n• Chốt dữ liệu: Đối chiếu sổ ngân hàng, sổ chi với sao kê và MISA; gửi chứng từ cho Hoà, lưu bộ hồ sơ.",
+      "jd_shared": false,
+      "jd_source": "JD kế toán 12.2026.xlsx / Việt Anh"
     },
     {
       "id": "5175fa7f-3a6f-43ff-a260-581bf8bb3dbe",
@@ -11050,7 +11508,11 @@
           "color": "#8B5CF6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "IT",
+      "job_description": "• Số hóa / biên soạn nội dung giảng dạy; chuẩn hóa format theo guideline.\n• Quản lý kho nội dung học thuật; hỗ trợ phần mềm nhà trường, tài khoản, thiết bị.",
+      "jd_shared": true,
+      "jd_source": "fallback/IT"
     },
     {
       "id": "05de4e54-6446-4e30-9a50-961f1827cd8f",
@@ -11106,7 +11568,11 @@
           "color": "#3B82F6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Giáo viên Toán",
+      "job_description": "• Giảng dạy Toán theo chương trình IQ; soạn giáo án, đề kiểm tra, chấm chữa.\n• Phối hợp tổ chuyên môn báo cáo điểm, dự giờ, nâng chất lượng.\n• Hỗ trợ chủ nhiệm / hoạt động ngoại khóa theo phân công.\nGiờ làm theo quy định nhà trường (T2–T6 + sáng T7 khi được phân).",
+      "jd_shared": true,
+      "jd_source": "fallback/Toán"
     },
     {
       "id": "fb9448b5-3341-4669-83f6-3f8be0cf9f48",
@@ -11313,7 +11779,11 @@
           "color": "#10B981",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "JD GIÁO VIÊN ÂM NHẠC",
+      "job_description": "• Chuyên môn chung / Kế hoạch – giáo án: Lập kế hoạch tuần theo chương trình, chuẩn bị giáo án, học liệu và thiết bị trước mỗi tiết.\n• Chuyên môn chung / Giảng dạy: Dạy đúng TKB; tổ chức thực hành, phân hóa theo độ tuổi và năng lực; quản lý sĩ số, nề nếp.\n• Chuyên môn chung / Đánh giá học sinh: Theo dõi tiến bộ, nhận xét sản phẩm/kỹ năng; hỗ trợ học sinh còn hạn chế; cập nhật kết quả theo quy định.\n• Chuyên môn chung / Phối hợp chuyên môn: Tham gia sinh hoạt chuyên môn, đào tạo, dự giờ; phối hợp GVCN trao đổi tình hình học sinh và phụ huynh.\n• Chuyên môn chung / Sự kiện – CLB: Tham gia Assembly, CLB, hội thi, sự kiện theo phân công; lập kế hoạch, tập luyện và chuẩn bị dụng cụ.\n• Chuyên môn chung / 5S – tài sản: Kiểm kê, sử dụng và bảo quản thiết bị; vệ sinh, sắp xếp phòng bộ môn sau tiết; báo hỏng, thiếu.\n• Chuyên môn chung / An toàn: Kiểm tra nguy cơ trước hoạt động; giám sát học sinh; dừng hoạt động không an toàn, báo ngay sự cố và phối hợp y tế.\n• Đặc thù bộ môn / Nhạc cụ – âm thanh: Chuẩn bị nhạc cụ, bài hát, loa và học liệu; kiểm tra dây điện, âm lượng phù hợp.\n• Đặc thù bộ môn / Thực hành âm nhạc: Hướng dẫn hát, nghe nhạc, tiết tấu, vận động theo nhạc và nhạc cụ phù hợp độ tuổi; không ép giọng.\n• Đặc thù bộ môn / Biểu diễn – văn nghệ: Lựa chọn tiết mục phù hợp; tập luyện, phối hợp MC/kỹ thuật, quản lý học sinh khi biểu diễn; lưu minh chứng.\n• Hỗ trợ lớp (khi được giao) / Đón – trả học sinh: Hỗ trợ điểm danh, báo ăn, đón/trả đúng quy trình; bàn giao sĩ số cho GVCN.\n• Hỗ trợ lớp (khi được giao) / Bán trú: Hướng dẫn rửa tay, ăn uống, vệ sinh cá nhân; lưu ý dị ứng/suất ăn riêng; giám sát nghỉ trưa và bàn giao khi đổi ca.\n• Hỗ trợ lớp (khi được giao) / Hỗ trợ lớp: Hỗ trợ chuyển tiết, ra chơi, quản lý lớp hoặc dạy thay theo phân công; phối hợp xử lý phát sinh.\n• Quy trình ngày / Đầu ngày: Kiểm tra TKB, lịch hỗ trợ, giáo án, thiết bị và thông tin học sinh.\n• Quy trình ngày / Trong và sau tiết: Dạy học, thực hành, nhận xét, bàn giao học sinh; thu dọn thiết bị.\n• Quy trình ngày / Cuối ngày: Cập nhật tiến độ, xử lý tồn đọng, chuẩn bị ngày mai.",
+      "jd_shared": true,
+      "jd_source": "JD_Nang_khieu_IQ_3.xlsx / Âm nhạc"
     },
     {
       "id": "f3c6148e-564f-466d-9b35-bcb103483bd0",
@@ -11386,7 +11856,11 @@
           "color": "#8B5CF6",
           "is_primary": false
         }
-      ]
+      ],
+      "job_title": "Khác",
+      "job_description": "• Các vị trí/công việc phát sinh ngoài các phòng ban chính.\n• Thực hiện theo điều phối của Luồng 4 / BGH.",
+      "jd_shared": true,
+      "jd_source": "fallback/Khác"
     },
     {
       "id": "c75c0e3d-a57e-44de-9ba6-61866601521f",
@@ -11442,7 +11916,11 @@
           "color": "#3B82F6",
           "is_primary": true
         }
-      ]
+      ],
+      "job_title": "Đỗ Thị Trang Nhung  —  Hiệu trưởng – chuyên môn Tiếng Việt",
+      "job_description": "• Điều hành và hội đồng: Trực nhóm, mail, phân loại và triển khai công văn; họp (trung bình 2 lần/tháng), nhiệm vụ HĐ, giám sát ăn trưa, số hóa; quản lý bằng GVNV. — HĐNT, các bộ phận\n• Văn thư và báo cáo: Chỉ tiêu/hồ sơ tuyển sinh lớp 1; kế hoạch giáo dục, TKB, phụ lục, PPCT, quy chế và sổ GV; công văn đi/đến; kiểm tra nội bộ tháng, phổ cập, báo cáo kỳ/năm, khen thưởng và chuyển đổi số. — Văn thư, GV\n• Hồ sơ học sinh và phần mềm: Sổ đăng bộ, hồ sơ đến/đi; cập nhật CSDL ngành, phổ cập, phân công, khen thưởng, điểm/nhận xét, chuẩn GV; soát và phát hành học bạ số; hỗ trợ Enetviet. — GV, kỹ thuật\n• Chuyên môn Tiếng Việt: Phân công sổ sách, đề cương/đề thi, lịch thi; dự giờ trung bình 4 lần/tháng khi có thời gian; kiểm tra chương trình, sách HDH, đồ dùng, STEAM và in màu; phân loại HS, tín chỉ, PH, cover; thi h…\n• Giáo dục nhân cách và giảng dạy: Lên lịch, tư liệu, phân công soạn bài tháng, cover; điều chỉnh nội dung theo tình huống/sự kiện; hỗ trợ HS; dạy PP2 5 tiết/tuần theo nguồn. — GV, HS\n• IQ Shopping và sự kiện: Cùng Mai đề xuất/quyết toán, kiểm kê, nhập hàng, lịch shopping; thông báo, phân công GV, xe và an toàn dã ngoại; Trạng nguyên nhí; hỗ trợ Violympic, Trạng nguyên Tiếng Việt. — Mai, BTC",
+      "jd_shared": false,
+      "jd_source": "IQ_JD_Hoi_dong_truong.xlsx / Trang Nhung"
     },
     {
       "id": "e2277ff5-0302-414f-86ff-fbe31180acb3",

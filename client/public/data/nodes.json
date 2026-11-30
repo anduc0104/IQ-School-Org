@@ -16,7 +16,7 @@
       "notes": null,
       "created_at": "2026-11-26T03:43:42.253Z",
       "updated_at": "2026-11-26T09:35:04.456Z",
-      "member_count": 0
+      "member_count": 1
     },
     {
       "id": "5fd5df2e-43b4-4b50-b8dd-65e302a4ef20",
@@ -638,7 +638,7 @@
       "notes": null,
       "created_at": "2026-11-26T03:43:42.253Z",
       "updated_at": "2026-11-26T09:35:04.456Z",
-      "member_count": 0,
+      "member_count": 1,
       "children": [
         {
           "id": "5fd5df2e-43b4-4b50-b8dd-65e302a4ef20",

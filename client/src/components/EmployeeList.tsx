@@ -1,6 +1,7 @@
 import { ChevronLeft, ChevronRight, Filter, Search } from 'lucide-react'
 import { useEffect, useMemo, useState } from 'react'
 import type { Employee, OrgNode } from '../api'
+import { EmployeeDetail } from './EmployeeDetail'
 import { MultiSelect } from './MultiSelect'
 import { TagPill } from './TagPill'
 import { TreeTagPicker } from './TreeTagPicker'
@@ -45,6 +46,7 @@ export function EmployeeList({ employees, nodes, tree }: Props) {
           emp.email,
           emp.main_class,
           emp.role_code,
+          emp.job_title,
           ...(emp.class_names || []),
           ...(emp.nodes || []).map((n) => n.name),
         ]
@@ -194,48 +196,7 @@ export function EmployeeList({ employees, nodes, tree }: Props) {
         </div>
       )}
 
-      {detail && (
-        <div className="rounded-2xl border border-sky-100 bg-sky-50/60 p-4">
-          <div className="mb-3 flex items-start justify-between gap-3">
-            <div>
-              <h3 className="text-sm font-semibold text-slate-800">{detail.name}</h3>
-              {detail.english_name && (
-                <p className="text-xs text-slate-500">{detail.english_name}</p>
-              )}
-            </div>
-            <button
-              type="button"
-              onClick={() => setDetail(null)}
-              className="rounded-lg border border-slate-200 bg-white px-3 py-1.5 text-xs font-medium text-slate-700"
-            >
-              Đóng
-            </button>
-          </div>
-          <dl className="grid gap-2 text-sm md:grid-cols-2">
-            <div>
-              <dt className="text-xs text-slate-500">Email</dt>
-              <dd className="text-slate-800">{detail.email || '—'}</dd>
-            </div>
-            <div>
-              <dt className="text-xs text-slate-500">SĐT</dt>
-              <dd className="text-slate-800">{detail.phone || '—'}</dd>
-            </div>
-            <div>
-              <dt className="text-xs text-slate-500">Lớp chính</dt>
-              <dd className="text-slate-800">{detail.main_class || '—'}</dd>
-            </div>
-            <div>
-              <dt className="text-xs text-slate-500">Vai trò</dt>
-              <dd className="text-slate-800">{detail.role_code || '—'}</dd>
-            </div>
-          </dl>
-          <div className="mt-3 flex flex-wrap gap-1.5">
-            {(detail.nodes || []).map((n) => (
-              <TagPill key={n.id} label={n.name} color={n.color} />
-            ))}
-          </div>
-        </div>
-      )}
+      {detail && <EmployeeDetail employee={detail} onClose={() => setDetail(null)} />}
 
       <div className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm">
         <div className="overflow-auto">
