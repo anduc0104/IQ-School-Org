@@ -15,6 +15,7 @@ import {
   useState,
   type ReactNode,
 } from 'react'
+import { BREAKPOINT_PHONE } from '../hooks/useViewportMode'
 import { ChartViewContext } from './ChartViewContext'
 
 export type ChartMode = 'select' | 'rearrange'
@@ -74,7 +75,32 @@ export const ChartViewport = forwardRef<ChartViewportHandle, Props>(function Cha
     originX: number
     originY: number
   } | null>(null)
+  const pinchRef = useRef<{
+    active: boolean
+    startDist: number
+    startZoom: number
+    midX: number
+    midY: number
+  } | null>(null)
   const focusToken = useRef(0)
+  const [isCoarsePointer, setIsCoarsePointer] = useState(
+    () => typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches,
+  )
+  const [isPhone, setIsPhone] = useState(
+    () => typeof window !== 'undefined' && window.innerWidth < BREAKPOINT_PHONE,
+  )
+
+  useEffect(() => {
+    const mq = window.matchMedia('(pointer: coarse)')
+    const onPointer = () => setIsCoarsePointer(mq.matches)
+    const onResize = () => setIsPhone(window.innerWidth < BREAKPOINT_PHONE)
+    mq.addEventListener('change', onPointer)
+    window.addEventListener('resize', onResize)
+    return () => {
+      mq.removeEventListener('change', onPointer)
+      window.removeEventListener('resize', onResize)
+    }
+  }, [])
 
   const clampZoom = (z: number) => Math.min(MAX_ZOOM, Math.max(MIN_ZOOM, z))
 
@@ -128,9 +154,11 @@ export const ChartViewport = forwardRef<ChartViewportHandle, Props>(function Cha
 
   const focusNode = useCallback((nodeId: string) => {
     const token = ++focusToken.current
-    // Một nhịp mượt: zoom trước, đo lại node, pan về 1/3 trái — không pan lần 2
+    // Phone: căn giữa phía trên (chừa chỗ bottom sheet). Desktop: lệch trái 1/3.
+    const phone = window.innerWidth < BREAKPOINT_PHONE
+    const focusZoom = phone ? 1.25 : FOCUS_ZOOM
     setSmooth(true)
-    setZoom(FOCUS_ZOOM)
+    setZoom(focusZoom)
 
     requestAnimationFrame(() => {
       requestAnimationFrame(() => {
@@ -145,8 +173,12 @@ export const ChartViewport = forwardRef<ChartViewportHandle, Props>(function Cha
         }
         const shellRect = shell.getBoundingClientRect()
         const nodeRect = el.getBoundingClientRect()
-        const targetX = shellRect.left + shellRect.width / 3
-        const targetY = shellRect.top + shellRect.height / 2
+        const targetX = phone
+          ? shellRect.left + shellRect.width / 2
+          : shellRect.left + shellRect.width / 3
+        const targetY = phone
+          ? shellRect.top + shellRect.height * 0.28
+          : shellRect.top + shellRect.height / 2
         const nodeCx = nodeRect.left + nodeRect.width / 2
         const nodeCy = nodeRect.top + nodeRect.height / 2
         setOffset((prev) => ({
@@ -192,13 +224,17 @@ export const ChartViewport = forwardRef<ChartViewportHandle, Props>(function Cha
     return () => window.removeEventListener('keydown', onKey)
   }, [fullscreen, focusActive, onFullscreenChange])
 
-  // Ctrl + drag → kéo nền (không đụng focus/card)
+  // Desktop: Ctrl+drag. Touch / coarse pointer: one-finger pan (skip node buttons).
   function onPointerDown(e: React.PointerEvent) {
     if (e.button !== 0) return
-    if (!(e.ctrlKey || e.metaKey)) return
+    if (pinchRef.current?.active) return
 
     const target = e.target as HTMLElement
     if (target.closest('[data-no-pan]')) return
+
+    const touchPan =
+      e.pointerType === 'touch' || (isCoarsePointer && e.pointerType !== 'mouse')
+    if (!touchPan && !(e.ctrlKey || e.metaKey)) return
 
     e.preventDefault()
     setSmooth(false)
@@ -214,6 +250,7 @@ export const ChartViewport = forwardRef<ChartViewportHandle, Props>(function Cha
   }
 
   function onPointerMove(e: React.PointerEvent) {
+    if (pinchRef.current?.active) return
     const d = dragRef.current
     if (!d?.active) return
     setOffset({
@@ -233,6 +270,60 @@ export const ChartViewport = forwardRef<ChartViewportHandle, Props>(function Cha
     }
   }
 
+  // Pinch-to-zoom (touch)
+  useEffect(() => {
+    const el = shellRef.current
+    if (!el) return
+
+    const dist = (a: Touch, b: Touch) => {
+      const dx = a.clientX - b.clientX
+      const dy = a.clientY - b.clientY
+      return Math.hypot(dx, dy)
+    }
+
+    const onTouchStart = (e: TouchEvent) => {
+      if (e.touches.length !== 2) return
+      const t0 = e.touches[0]
+      const t1 = e.touches[1]
+      dragRef.current = null
+      setPanning(false)
+      pinchRef.current = {
+        active: true,
+        startDist: dist(t0, t1),
+        startZoom: zoomRef.current,
+        midX: (t0.clientX + t1.clientX) / 2,
+        midY: (t0.clientY + t1.clientY) / 2,
+      }
+    }
+
+    const onTouchMove = (e: TouchEvent) => {
+      const pinch = pinchRef.current
+      if (!pinch?.active || e.touches.length !== 2) return
+      e.preventDefault()
+      const t0 = e.touches[0]
+      const t1 = e.touches[1]
+      const d = dist(t0, t1)
+      if (pinch.startDist < 8) return
+      const nextZoom = pinch.startZoom * (d / pinch.startDist)
+      zoomAtClientPoint(pinch.midX, pinch.midY, nextZoom)
+    }
+
+    const onTouchEnd = () => {
+      if (pinchRef.current?.active) pinchRef.current.active = false
+    }
+
+    el.addEventListener('touchstart', onTouchStart, { passive: true })
+    el.addEventListener('touchmove', onTouchMove, { passive: false })
+    el.addEventListener('touchend', onTouchEnd)
+    el.addEventListener('touchcancel', onTouchEnd)
+    return () => {
+      el.removeEventListener('touchstart', onTouchStart)
+      el.removeEventListener('touchmove', onTouchMove)
+      el.removeEventListener('touchend', onTouchEnd)
+      el.removeEventListener('touchcancel', onTouchEnd)
+    }
+  }, [zoomAtClientPoint])
+
   // Mode switcher UI removed — Ctrl+scroll zoom, Ctrl+kéo pan. Props kept for App compat.
   void mode
   void onModeChange
@@ -248,24 +339,29 @@ export const ChartViewport = forwardRef<ChartViewportHandle, Props>(function Cha
           className={`pointer-events-none absolute top-2 right-2 left-2 z-20 flex flex-wrap items-start justify-end gap-2 ${
             fullscreen ? 'top-3 right-3 left-3' : ''
           }`}
+          style={
+            fullscreen
+              ? { top: 'max(0.75rem, var(--safe-top))', right: 'max(0.75rem, var(--safe-right))' }
+              : undefined
+          }
         >
-          <div className="pointer-events-auto flex flex-wrap items-center gap-1 rounded-xl border border-slate-200/90 bg-white/95 p-1 shadow-md backdrop-blur">
+          <div className="pointer-events-auto flex max-w-full flex-wrap items-center gap-0.5 rounded-xl border border-slate-200/90 bg-white/95 p-1 shadow-md backdrop-blur sm:gap-1">
             <button
               type="button"
               title="Thu nhỏ"
               onClick={() => zoomBy(-ZOOM_STEP)}
-              className="rounded-lg p-1.5 text-slate-600 hover:bg-slate-100"
+              className="min-h-10 min-w-10 rounded-lg p-2 text-slate-600 hover:bg-slate-100 sm:min-h-0 sm:min-w-0 sm:p-1.5"
             >
               <ZoomOut size={16} />
             </button>
-            <span className="min-w-[3.25rem] text-center text-xs font-semibold tabular-nums text-slate-700">
+            <span className="min-w-[2.75rem] text-center text-xs font-semibold tabular-nums text-slate-700 sm:min-w-[3.25rem]">
               {Math.round(zoom * 100)}%
             </span>
             <button
               type="button"
               title="Phóng to"
               onClick={() => zoomBy(ZOOM_STEP)}
-              className="rounded-lg p-1.5 text-slate-600 hover:bg-slate-100"
+              className="min-h-10 min-w-10 rounded-lg p-2 text-slate-600 hover:bg-slate-100 sm:min-h-0 sm:min-w-0 sm:p-1.5"
             >
               <ZoomIn size={16} />
             </button>
@@ -273,12 +369,12 @@ export const ChartViewport = forwardRef<ChartViewportHandle, Props>(function Cha
               type="button"
               title="Reset view"
               onClick={resetView}
-              className="rounded-lg px-2 py-1.5 text-xs font-semibold text-slate-600 hover:bg-slate-100"
+              className="min-h-10 rounded-lg px-2.5 py-2 text-xs font-semibold text-slate-600 hover:bg-slate-100 sm:min-h-0 sm:py-1.5"
             >
               100%
             </button>
-            <div className="mx-0.5 h-5 w-px bg-slate-200" />
-            <label className="inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-2 py-1.5 text-xs text-slate-600 hover:bg-slate-100">
+            <div className="mx-0.5 hidden h-5 w-px bg-slate-200 sm:block" />
+            <label className="hidden cursor-pointer items-center gap-1.5 rounded-lg px-2 py-1.5 text-xs text-slate-600 hover:bg-slate-100 sm:inline-flex">
               <input
                 type="checkbox"
                 checked={showCounts}
@@ -292,7 +388,7 @@ export const ChartViewport = forwardRef<ChartViewportHandle, Props>(function Cha
                 type="button"
                 title="Làm mới"
                 onClick={onRefresh}
-                className="rounded-lg p-1.5 text-slate-600 hover:bg-slate-100"
+                className="min-h-10 min-w-10 rounded-lg p-2 text-slate-600 hover:bg-slate-100 sm:min-h-0 sm:min-w-0 sm:p-1.5"
               >
                 <RefreshCw size={15} className={loading ? 'animate-spin' : ''} />
               </button>
@@ -301,7 +397,7 @@ export const ChartViewport = forwardRef<ChartViewportHandle, Props>(function Cha
               type="button"
               title={fullscreen ? 'Thoát toàn màn hình (Esc)' : 'Toàn màn hình sơ đồ'}
               onClick={() => onFullscreenChange(!fullscreen)}
-              className={`inline-flex items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-semibold transition ${
+              className={`inline-flex min-h-10 items-center gap-1.5 rounded-lg px-2.5 py-2 text-xs font-semibold transition sm:min-h-0 sm:py-1.5 ${
                 fullscreen ? 'bg-slate-900 text-white' : 'text-slate-600 hover:bg-slate-100'
               }`}
             >
@@ -313,7 +409,7 @@ export const ChartViewport = forwardRef<ChartViewportHandle, Props>(function Cha
 
         <div
           ref={shellRef}
-          className={`relative min-h-0 flex-1 overflow-hidden bg-[radial-gradient(circle_at_1px_1px,#e2e8f0_1px,transparent_0)] bg-[size:18px_18px] ${
+          className={`relative min-h-0 flex-1 touch-none overflow-hidden bg-[radial-gradient(circle_at_1px_1px,#e2e8f0_1px,transparent_0)] bg-[size:18px_18px] ${
             panning ? 'cursor-grab active:cursor-grabbing' : ''
           }`}
           onPointerDown={onPointerDown}
@@ -336,34 +432,46 @@ export const ChartViewport = forwardRef<ChartViewportHandle, Props>(function Cha
         </div>
 
         <div
-          className={`pointer-events-none absolute z-20 max-w-[min(100%-1.5rem,28rem)] rounded-xl border border-slate-200/80 bg-white/95 px-3 py-2 text-[11px] leading-snug text-slate-600 shadow-md backdrop-blur ${
+          className={`pointer-events-none absolute z-20 max-w-[min(100%-1rem,28rem)] rounded-xl border border-slate-200/80 bg-white/95 px-2.5 py-2 text-[11px] leading-snug text-slate-600 shadow-md backdrop-blur sm:px-3 ${
             fullscreen ? 'bottom-3 left-3' : 'bottom-2 left-2'
           }`}
+          style={{
+            bottom: 'max(0.5rem, var(--safe-bottom))',
+            left: 'max(0.5rem, var(--safe-left))',
+          }}
         >
           <div className="mb-1 flex items-center gap-1.5 text-[11px] font-semibold text-slate-800">
             <Expand size={12} className="text-sky-600" />
             Thao tác sơ đồ
           </div>
-          <ul className="space-y-0.5">
-            <li>
-              <kbd className="rounded border border-slate-200 bg-slate-50 px-1 py-px font-mono text-[10px] font-semibold text-slate-700">
-                Ctrl
-              </kbd>{' '}
-              + lăn chuột — phóng to / thu nhỏ (về phía con trỏ)
-            </li>
-            <li>
-              <kbd className="rounded border border-slate-200 bg-slate-50 px-1 py-px font-mono text-[10px] font-semibold text-slate-700">
-                Ctrl
-              </kbd>{' '}
-              + kéo nền — di chuyển sơ đồ (không mất focus)
-            </li>
-            <li>
-              <kbd className="rounded border border-slate-200 bg-slate-50 px-1 py-px font-mono text-[10px] font-semibold text-slate-700">
-                Esc
-              </kbd>{' '}
-              — thoát focus node
-            </li>
-          </ul>
+          {isCoarsePointer || isPhone ? (
+            <ul className="space-y-0.5">
+              <li>Chạm node — xem nhân sự</li>
+              <li>Kéo nền — di chuyển sơ đồ</li>
+              <li>Chụm 2 ngón — phóng to / thu nhỏ</li>
+            </ul>
+          ) : (
+            <ul className="space-y-0.5">
+              <li>
+                <kbd className="rounded border border-slate-200 bg-slate-50 px-1 py-px font-mono text-[10px] font-semibold text-slate-700">
+                  Ctrl
+                </kbd>{' '}
+                + lăn chuột — phóng to / thu nhỏ
+              </li>
+              <li>
+                <kbd className="rounded border border-slate-200 bg-slate-50 px-1 py-px font-mono text-[10px] font-semibold text-slate-700">
+                  Ctrl
+                </kbd>{' '}
+                + kéo nền — di chuyển sơ đồ
+              </li>
+              <li>
+                <kbd className="rounded border border-slate-200 bg-slate-50 px-1 py-px font-mono text-[10px] font-semibold text-slate-700">
+                  Esc
+                </kbd>{' '}
+                — thoát focus node
+              </li>
+            </ul>
+          )}
         </div>
       </div>
     </ChartViewContext.Provider>

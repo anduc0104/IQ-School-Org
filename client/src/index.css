@@ -12,6 +12,14 @@
   --color-muted: #64748B;
   --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
   --font-body: 'Source Sans 3', system-ui, sans-serif;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  /* iPhone ~390–430; Z Fold cover ~344–384; unfolded ~674–900 */
+  --layout-phone: 640px;
+  --layout-fold: 900px;
+  --layout-desktop: 1100px;
 }
 
 * {
@@ -22,6 +30,19 @@ html,
 body,
 #root {
   min-height: 100%;
+  min-height: 100dvh;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* iPhone / Z Fold cover: chữ nhỏ hơn ~2px (16 → 14) */
+@media (max-width: 639.98px) {
+  html {
+    font-size: 14px;
+  }
 }
 
 body {
@@ -32,6 +53,27 @@ body {
     radial-gradient(ellipse 80% 50% at 10% -10%, #E0F2FE 0%, transparent 55%),
     radial-gradient(ellipse 60% 40% at 100% 0%, #CCFBF1 0%, transparent 50%),
     var(--color-bg);
+}
+
+/* Touch: avoid accidental text selection / callouts while panning chart */
+.touch-pan-y {
+  touch-action: pan-y;
+}
+
+.touch-none {
+  touch-action: none;
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+}
+
+.safe-pb {
+  padding-bottom: max(0.75rem, var(--safe-bottom));
+}
+
+.safe-pt {
+  padding-top: max(0.5rem, var(--safe-top));
 }
 
 h1, h2, h3, h4 {

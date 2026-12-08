@@ -12,6 +12,14 @@ export type OrgNode = {
   children?: OrgNode[]
 }
 
+export type NodeJobDescription = {
+  job_title?: string | null
+  job_description?: string | null
+  jd_shared?: boolean | null
+  jd_source?: string | null
+  jd_status?: string | null
+}
+
 export type Employee = {
   id: string
   source_id?: number | null
@@ -28,19 +36,40 @@ export type Employee = {
   department_ids?: number[]
   department_names?: string[]
   is_disabled?: boolean
-  /** Chức danh / vị trí theo JD */
+  /** Chức danh / vị trí theo JD (mặc định) */
   job_title?: string | null
-  /** Mô tả công việc (từ file JD hoặc JD chung theo phòng ban) */
+  /** Mô tả công việc mặc định */
   job_description?: string | null
   /** true = JD chung theo vị trí/phòng ban; false = JD riêng từng người */
   jd_shared?: boolean | null
   jd_source?: string | null
+  jd_status?: string | null
+  /** JD theo từng node — khi xem ở node nào thì lấy JD node đó */
+  node_jds?: Record<string, NodeJobDescription> | null
   extra?: {
     mainSchoolId?: number | null
     gvcn_class?: string | null
     gvbm_class?: string | null
   } | null
   nodes?: { id: string; name: string; color: string; is_primary?: boolean }[]
+}
+
+/** Lấy JD theo ngữ cảnh node đang xem; không có thì fallback mặc định. */
+export function resolveEmployeeJd(
+  emp: Employee,
+  contextNodeName?: string | null,
+): NodeJobDescription & { contextNode?: string | null } {
+  if (contextNodeName && emp.node_jds?.[contextNodeName]) {
+    return { ...emp.node_jds[contextNodeName], contextNode: contextNodeName }
+  }
+  return {
+    job_title: emp.job_title,
+    job_description: emp.job_description,
+    jd_shared: emp.jd_shared,
+    jd_source: emp.jd_source,
+    jd_status: emp.jd_status,
+    contextNode: contextNodeName || null,
+  }
 }
 
 /** Description: GVCN → GVBM → phòng ban */
@@ -116,6 +145,7 @@ function matchQuery(e: Employee, q: string) {
     e.job_title,
     ...(e.class_names || []),
     ...(e.nodes || []).map((n) => n.name),
+    ...Object.keys(e.node_jds || {}),
   ]
     .filter(Boolean)
     .join(' ')

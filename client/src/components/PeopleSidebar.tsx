@@ -12,6 +12,8 @@ type Props = {
   employees: Employee[]
   onSelectNode?: (node: OrgNode) => void
   onSelectEmployee?: (emp: Employee, node: OrgNode) => void
+  /** Drawer / bottom sheet — full width, no rigid min-width */
+  overlay?: boolean
 }
 
 function matchesQuery(emp: Employee, q: string) {
@@ -135,7 +137,7 @@ function NodeSection({
       >
         <button
           type="button"
-          className="flex h-7 w-6 shrink-0 items-center justify-center rounded text-slate-400 hover:bg-slate-100 hover:text-slate-600"
+          className="flex h-10 w-9 shrink-0 items-center justify-center rounded-lg text-slate-400 hover:bg-slate-100 hover:text-slate-600 sm:h-7 sm:w-6"
           onClick={() => (hasKids || filteredMembers.length > 0) && toggleExpand(node.id)}
           aria-label={isOpen ? 'Thu gọn' : 'Mở rộng'}
         >
@@ -153,7 +155,7 @@ function NodeSection({
         <button
           type="button"
           onClick={() => onSelectNode?.(node)}
-          className="flex min-w-0 flex-1 items-center gap-1.5 py-1.5 pr-1 text-left"
+          className="flex min-w-0 flex-1 items-center gap-1.5 py-2.5 pr-1 text-left sm:py-1.5"
           title={`Xem node ${node.name}`}
         >
           <span className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ background: color }} aria-hidden />
@@ -175,7 +177,7 @@ function NodeSection({
             type="button"
             title={`Focus ${node.name}`}
             onClick={() => onSelectNode(node)}
-            className="mr-1 shrink-0 rounded-md px-1.5 py-1 text-[10px] font-semibold text-sky-600 opacity-80 hover:bg-sky-50 hover:opacity-100"
+            className="mr-1 min-h-9 shrink-0 rounded-md px-2.5 py-1.5 text-[11px] font-semibold text-sky-600 opacity-90 hover:bg-sky-50 hover:opacity-100 sm:min-h-0 sm:px-1.5 sm:py-1 sm:text-[10px]"
           >
             Xem
           </button>
@@ -247,6 +249,7 @@ export function PeopleSidebar({
   employees,
   onSelectNode,
   onSelectEmployee,
+  overlay = false,
 }: Props) {
   const [query, setQuery] = useState('')
   const [expanded, setExpanded] = useState<Set<string>>(() => seedExpanded(tree, 0))
@@ -290,7 +293,18 @@ export function PeopleSidebar({
   const forceOpen = query.trim().length > 0
 
   return (
-    <aside className="flex h-full w-[min(100%,360px)] min-w-[280px] shrink-0 flex-col overflow-hidden border-l border-slate-200 bg-white shadow-sm">
+    <aside
+      className={`flex h-full min-h-0 shrink-0 flex-col overflow-hidden bg-white shadow-sm ${
+        overlay
+          ? 'w-full max-w-none border-0 sm:w-[min(100vw,380px)] sm:border-l sm:border-slate-200'
+          : 'w-[min(100%,360px)] min-w-[280px] border-l border-slate-200'
+      } ${overlay ? 'rounded-t-2xl sm:rounded-none' : ''}`}
+    >
+      {overlay && (
+        <div className="flex shrink-0 justify-center pt-2 sm:hidden" aria-hidden>
+          <span className="h-1 w-10 rounded-full bg-slate-300" />
+        </div>
+      )}
       <div className="flex shrink-0 items-start justify-between gap-2 border-b border-slate-100 px-3 py-3">
         <div className="min-w-0">
           <div className="flex items-center gap-1.5">
@@ -304,7 +318,7 @@ export function PeopleSidebar({
         <button
           type="button"
           onClick={onClose}
-          className="shrink-0 rounded-lg p-1.5 text-slate-500 transition hover:bg-slate-100 hover:text-slate-800"
+          className="min-h-10 min-w-10 shrink-0 rounded-lg p-2 text-slate-500 transition hover:bg-slate-100 hover:text-slate-800 sm:min-h-0 sm:min-w-0 sm:p-1.5"
           aria-label="Đóng sidebar nhân sự"
           title="Đóng"
         >
@@ -315,14 +329,14 @@ export function PeopleSidebar({
       <div className="shrink-0 border-b border-slate-100 px-3 py-2">
         <div className="relative">
           <Search
-            className="pointer-events-none absolute top-2 left-2.5 text-slate-400"
+            className="pointer-events-none absolute top-3 left-3 text-slate-400 sm:top-2 sm:left-2.5"
             size={15}
           />
           <input
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             placeholder="Tìm nhân viên, tag…"
-            className="w-full rounded-lg border border-slate-200 bg-slate-50 py-1.5 pr-3 pl-8 text-xs outline-none ring-sky-500 focus:bg-white focus:ring-2"
+            className="w-full rounded-lg border border-slate-200 bg-slate-50 py-2.5 pr-3 pl-9 text-sm outline-none ring-sky-500 focus:bg-white focus:ring-2 sm:py-1.5 sm:pl-8 sm:text-xs"
           />
         </div>
       </div>

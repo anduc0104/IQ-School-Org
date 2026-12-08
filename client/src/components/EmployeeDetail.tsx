@@ -1,5 +1,5 @@
 import { Briefcase, X } from 'lucide-react'
-import type { Employee } from '../api'
+import { resolveEmployeeJd, type Employee } from '../api'
 import { TagPill } from './TagPill'
 
 type Props = {
@@ -7,6 +7,8 @@ type Props = {
   onClose: () => void
   /** inline card (list) vs overlay panel */
   variant?: 'card' | 'panel'
+  /** Khi mở từ một node — hiện đúng JD của node đó */
+  contextNodeName?: string | null
 }
 
 function formatJobTitle(title?: string | null) {
@@ -18,9 +20,18 @@ function formatJobTitle(title?: string | null) {
     .trim()
 }
 
-export function EmployeeDetail({ employee, onClose, variant = 'card' }: Props) {
-  const title = formatJobTitle(employee.job_title)
-  const jd = (employee.job_description || '').trim()
+export function EmployeeDetail({
+  employee,
+  onClose,
+  variant = 'card',
+  contextNodeName = null,
+}: Props) {
+  const jdInfo = resolveEmployeeJd(employee, contextNodeName)
+  const title = formatJobTitle(jdInfo.job_title)
+  const jd = (jdInfo.job_description || '').trim()
+  const nodeJdEntries = Object.entries(employee.node_jds || {})
+  const showAllNodes = !contextNodeName && nodeJdEntries.length > 1
+
   const shell =
     variant === 'panel'
       ? 'flex h-full min-h-0 flex-col overflow-hidden bg-white'
@@ -49,6 +60,11 @@ export function EmployeeDetail({ employee, onClose, variant = 'card' }: Props) {
             <p className="mt-1 flex items-start gap-1.5 text-sm text-sky-800">
               <Briefcase size={14} className="mt-0.5 shrink-0" aria-hidden />
               <span>{title}</span>
+            </p>
+          )}
+          {contextNodeName && (
+            <p className="mt-1 text-[11px] text-slate-500">
+              JD theo node: <span className="font-medium text-slate-700">{contextNodeName}</span>
             </p>
           )}
         </div>
@@ -94,31 +110,82 @@ export function EmployeeDetail({ employee, onClose, variant = 'card' }: Props) {
           </div>
         )}
 
-        <div className="rounded-xl border border-amber-100 bg-amber-50/70 p-3">
-          <div className="mb-2 flex flex-wrap items-center gap-2">
-            <h4 className="text-xs font-semibold tracking-wide text-amber-900/80 uppercase">
-              Mô tả công việc
-            </h4>
-            {employee.jd_shared != null && (
-              <span
-                className={`rounded-full px-2 py-0.5 text-[10px] font-semibold ${
-                  employee.jd_shared
-                    ? 'bg-slate-200/80 text-slate-700'
-                    : 'bg-sky-200/80 text-sky-900'
-                }`}
+        {showAllNodes ? (
+          nodeJdEntries.map(([nodeName, nodeJd]) => {
+            const nodeTitle = formatJobTitle(nodeJd.job_title)
+            const nodeText = (nodeJd.job_description || '').trim()
+            return (
+              <div
+                key={nodeName}
+                className="rounded-xl border border-amber-100 bg-amber-50/70 p-3"
               >
-                {employee.jd_shared ? 'JD chung theo vị trí' : 'JD riêng'}
-              </span>
+                <div className="mb-2 flex flex-wrap items-center gap-2">
+                  <h4 className="text-xs font-semibold tracking-wide text-amber-900/80 uppercase">
+                    JD · {nodeName}
+                  </h4>
+                  {nodeJd.jd_shared != null && (
+                    <span
+                      className={`rounded-full px-2 py-0.5 text-[10px] font-semibold ${
+                        nodeJd.jd_shared
+                          ? 'bg-slate-200/80 text-slate-700'
+                          : 'bg-sky-200/80 text-sky-900'
+                      }`}
+                    >
+                      {nodeJd.jd_shared ? 'JD chung' : 'JD riêng'}
+                    </span>
+                  )}
+                  {nodeJd.jd_status === 'pending' && (
+                    <span className="rounded-full bg-orange-100 px-2 py-0.5 text-[10px] font-semibold text-orange-800">
+                      Chờ phân vai
+                    </span>
+                  )}
+                </div>
+                {nodeTitle && (
+                  <p className="mb-1.5 text-sm font-medium text-sky-900">{nodeTitle}</p>
+                )}
+                {nodeText ? (
+                  <div className="space-y-1.5 text-sm leading-relaxed whitespace-pre-wrap text-slate-800">
+                    {nodeText}
+                  </div>
+                ) : (
+                  <p className="text-sm text-slate-500">Chưa có mô tả công việc.</p>
+                )}
+              </div>
+            )
+          })
+        ) : (
+          <div className="rounded-xl border border-amber-100 bg-amber-50/70 p-3">
+            <div className="mb-2 flex flex-wrap items-center gap-2">
+              <h4 className="text-xs font-semibold tracking-wide text-amber-900/80 uppercase">
+                Mô tả công việc
+                {contextNodeName ? ` · ${contextNodeName}` : ''}
+              </h4>
+              {jdInfo.jd_shared != null && (
+                <span
+                  className={`rounded-full px-2 py-0.5 text-[10px] font-semibold ${
+                    jdInfo.jd_shared
+                      ? 'bg-slate-200/80 text-slate-700'
+                      : 'bg-sky-200/80 text-sky-900'
+                  }`}
+                >
+                  {jdInfo.jd_shared ? 'JD chung theo vị trí' : 'JD riêng'}
+                </span>
+              )}
+              {jdInfo.jd_status === 'pending' && (
+                <span className="rounded-full bg-orange-100 px-2 py-0.5 text-[10px] font-semibold text-orange-800">
+                  Chờ phân vai
+                </span>
+              )}
+            </div>
+            {jd ? (
+              <div className="space-y-1.5 text-sm leading-relaxed whitespace-pre-wrap text-slate-800">
+                {jd}
+              </div>
+            ) : (
+              <p className="text-sm text-slate-500">Chưa có mô tả công việc.</p>
             )}
           </div>
-          {jd ? (
-            <div className="space-y-1.5 text-sm leading-relaxed whitespace-pre-wrap text-slate-800">
-              {jd}
-            </div>
-          ) : (
-            <p className="text-sm text-slate-500">Chưa có mô tả công việc.</p>
-          )}
-        </div>
+        )}
       </div>
     </div>
   )

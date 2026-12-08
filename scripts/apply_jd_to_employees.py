@@ -1,5 +1,9 @@
 # -*- coding: utf-8 -*-
-"""Gán mô tả công việc từ thư mục JD vào employees.json."""
+"""Gán mô tả công việc từ JD/ vào employees.json.
+
+Ưu tiên: JD riêng theo người > JD theo node/phòng ban.
+Mỗi nhân sự có thể có node_jds[node_name] để UI hiện đúng JD theo node đang xem.
+"""
 from __future__ import annotations
 
 import json
@@ -7,14 +11,16 @@ import re
 import unicodedata
 from pathlib import Path
 
-from docx import Document
 import openpyxl
+from docx import Document
 
 ROOT = Path(r"c:\Users\Admin\Desktop\IQ Diagram")
 JD_DIR = ROOT / "JD"
+LUONG4_DIR = ROOT / "LUỒNG 4"
+TAILIEU_DIR = ROOT / "tài liệu"
 EMP_PATH = ROOT / "client" / "public" / "data" / "employees.json"
 
-# Fallback tóm tắt theo phòng ban (khi chưa có file JD mới trong /JD)
+# Fallback ngắn khi chưa có file JD chi tiết
 JD_BY_DEPT = {
     "HĐQT": (
         "• Định hướng chiến lược, giám sát hoạt động hệ thống IQ School.\n"
@@ -49,7 +55,7 @@ JD_BY_DEPT = {
         "• Giảng dạy Toán theo chương trình IQ; soạn giáo án, đề kiểm tra, chấm chữa.\n"
         "• Phối hợp tổ chuyên môn báo cáo điểm, dự giờ, nâng chất lượng.\n"
         "• Hỗ trợ chủ nhiệm / hoạt động ngoại khóa theo phân công.\n"
-        "Giờ làm theo quy định nhà trường (T2–T6 + sáng T7 khi được phân)."
+        "• Giờ làm theo quy định nhà trường (T2–T6 + sáng T7 khi được phân)."
     ),
     "Hỗ trợ/đợi lớp": (
         "• Hỗ trợ quản lý lớp khi GV dạy tiết / đợi lớp; chăm sóc HS khoảng giao ca.\n"
@@ -60,95 +66,45 @@ JD_BY_DEPT = {
         "• Đầu mối chăm sóc/điều phối thông tin học sinh toàn trường.\n"
         "• Phối hợp các bộ phận dịch vụ để theo dõi chuyên cần, phản hồi PH."
     ),
-    "CLB": (
-        "• Tổ chức và giảng dạy câu lạc bộ theo phân công.\n"
-        "• Quản lý danh sách HS CLB, điểm danh, an toàn; báo cáo kết quả buổi học.\n"
-        "• Phối hợp sự kiện trưng bày / biểu diễn sản phẩm CLB."
-    ),
-    "Đưa đón": (
-        "• Đón/trả học sinh trên xe đưa đón; điểm danh, ký nhận với bảo vệ/PH.\n"
-        "• Đảm bảo an toàn lên–xuống xe; báo cáo sự cố kịp thời."
-    ),
-    "Trông muộn": (
-        "• Chăm sóc học sinh ngoài giờ chính khóa đến khi PH đón.\n"
-        "• Điểm danh, đảm bảo an toàn, báo PH khi cần."
-    ),
-    "Sự kiện dã ngoại": (
-        "• Lên kế hoạch, phân công, giám sát sự kiện / dã ngoại / tiệc PH.\n"
-        "• Set-up, service, an toàn học sinh; phối hợp y tế–bảo vệ–bếp."
-    ),
-    "Dự án": (
-        "• Điều phối các dự án học tập / dự án nhà trường theo kế hoạch năm.\n"
-        "• Phối hợp tổ chuyên môn và sự kiện để triển khai, báo cáo tiến độ."
-    ),
-    "Y tế": (
-        "• Sơ cấp cứu, theo dõi sức khỏe HS; tư vấn/phối hợp PH khi ốm.\n"
-        "• Hồ sơ–báo cáo y tế; kiểm soát vệ sinh–ATTP; quản lý tủ thuốc.\n"
-        "• Khám SK định kỳ; hỗ trợ y tế dã ngoại/sự kiện."
-    ),
-    "Quan hệ khách hàng": (
-        "• Tiếp nhận ý kiến/phản hồi PH (face, zalo, điện thoại, email).\n"
-        "• Phối hợp bộ phận chuyên môn trả lời; theo dõi trải nghiệm khách hàng."
-    ),
-    "tư vấn tuyển sinh": (
-        "• Tư vấn chương trình, học phí, ưu đãi; chăm page/zalo/điện thoại; cập nhật CRM.\n"
-        "• Dẫn tham quan, test đầu vào, xếp lớp, làm hồ sơ nhập học, thu phí.\n"
-        "• Theo dõi PH 1–3 tháng đầu; chịu trách nhiệm chuyển đổi data → nhập học."
-    ),
-    "Marketing": (
-        "• Lên chiến dịch truyền thông theo quý/năm; tìm kiếm KH tiềm năng.\n"
-        "• Tổ chức sự kiện/hội thảo giáo dục; phối hợp Content đăng bài/video."
-    ),
-    "Content": (
-        "• Lên ý tưởng, viết bài, biên tập ảnh/video cho fanpage/zalo/kênh trường.\n"
-        "• Phối hợp sự kiện–tuyển sinh lấy tư liệu; lịch đăng bài theo phân công."
-    ),
-    "Hội thảo": (
-        "• Lên kế hoạch, kịch bản Open Day / hội thảo / ngày trải nghiệm.\n"
-        "• Điều phối nhân sự, nội dung diễn giả, đón tiếp PH."
-    ),
     "Quản lý CTV": (
         "• Quản lý cộng tác viên hỗ trợ tuyển sinh/sự kiện.\n"
         "• Phân công, theo dõi hiệu quả CTV và báo cáo cấp quản lý."
     ),
-    "Pháp chế": (
-        "• Đảm bảo tuân thủ pháp luật; tư vấn BLĐ.\n"
-        "• Soạn/thẩm định hợp đồng, giấy ủy quyền, văn bản nội bộ, quy chế.\n"
-        "• Thủ tục pháp lý DN/dự án; giấy phép LĐ người nước ngoài."
+    "Bảo vệ": (
+        "• Kiểm soát cổng, khách ra vào, xe PH; hỗ trợ HS lên–xuống xe đưa đón.\n"
+        "• Trực ca ngày/đêm theo khung giờ; tuần tra an ninh, báo cáo bất thường."
+    ),
+    "Vệ sinh": (
+        "• Vệ sinh lớp học, hành lang, WC, sân theo checklist hàng ngày.\n"
+        "• Giám sát chấm công tổ VS; order hóa chất; đảm bảo 5S toàn trường."
+    ),
+    "Khác": (
+        "• Các vị trí/công việc phát sinh ngoài các phòng ban chính.\n"
+        "• Thực hiện theo điều phối của Luồng 4 / BGH."
     ),
     "Kế toán": (
         "• Học phí & công nợ: tính/theo dõi HP, đốc thúc công nợ, thu phí.\n"
         "• Chi phí–NCC–quỹ: đối chiếu thanh toán, thủ quỹ, giao dịch ngân hàng.\n"
         "• Lương–BHXH–thuế theo phân công; báo cáo BLĐ."
     ),
-    "IT": (
-        "• Số hóa / biên soạn nội dung giảng dạy; chuẩn hóa format theo guideline.\n"
-        "• Quản lý kho nội dung học thuật; hỗ trợ phần mềm nhà trường, tài khoản, thiết bị."
-    ),
-    "Bảo vệ": (
-        "• Kiểm soát cổng, khách ra vào, xe PH; hỗ trợ HS lên–xuống xe đưa đón.\n"
-        "• Trực ca ngày/đêm theo khung giờ; tuần tra an ninh, báo cáo bất thường."
-    ),
-    "Bảo trì": (
-        "• Kiểm tra/sửa điện, nước, quạt, ĐH, khóa, bàn ghế, thiết bị học tập.\n"
-        "• Xử lý sự cố CSVC; kiểm tra an toàn; hỗ trợ set-up lớp/sự kiện."
-    ),
-    "Vệ sinh": (
-        "• Vệ sinh lớp học, hành lang, WC, sân theo checklist hàng ngày.\n"
-        "• Giám sát chấm công tổ VS; order hóa chất; đảm bảo 5S toàn trường."
-    ),
-    "Công đoàn": (
-        "• Đại diện người lao động; phối hợp chế độ, phúc lợi, hoạt động đoàn thể.\n"
-        "• Tổ chức hoạt động gắn kết, hỗ trợ NS khi có phát sinh chế độ."
-    ),
-    "Bếp": (
-        "• Quản lý nguyên liệu, chất lượng món, ATTP; xây dựng thực đơn & cost.\n"
-        "• Phân công nhân sự bếp; kiểm soát quy trình chế biến trước khi phục vụ HS."
-    ),
-    "Khác": (
-        "• Các vị trí/công việc phát sinh ngoài các phòng ban chính.\n"
-        "• Thực hiện theo điều phối của Luồng 4 / BGH."
-    ),
+}
+
+# Map department_names (HR) → node/role key
+DEPT_NAME_TO_ROLE = {
+    "bep": "Bếp",
+    "y te": "Y tế",
+    "tuyen sinh": "tư vấn tuyển sinh",
+    "it": "IT",
+    "giao vien tin hoc": "IT",
+    "phap che": "Pháp chế",
+    "marketing": "Marketing",
+    "lao cong": "Vệ sinh",
+    "bao tri": "Bảo trì",
+    "bao ve": "Bảo vệ",
+    "cong doan": "Công đoàn",
+    "content": "Content",
+    "ke toan": "Kế toán",
+    "xe dua don": "Đưa đón",
 }
 
 
@@ -158,7 +114,43 @@ def fold(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip().lower()
 
 
-def clean_lines(parts: list[str], max_chars: int = 2200) -> str:
+BEP_TRUONG_KEY = fold("Mai Văn Hợp")
+BEP_CHINH_KEY = fold("Nguyễn Văn Hậu")
+
+
+def compact(text: str, max_len: int = 160) -> str:
+    """Rút gọn câu nhưng không bỏ đầu việc — chỉ rút phần chữ thừa."""
+    t = re.sub(r"\s+", " ", (text or "").strip())
+    t = t.replace("；", ";").replace("–", "–")
+    # bỏ cụm dư thừa phổ biến
+    for pat, rep in (
+        (r"theo quy định( nhà trường| được phê duyệt| được duyệt)?", ""),
+        (r"theo phân công( của[^.;,]*)?", ""),
+        (r"nếu có\b", ""),
+        (r"\s{2,}", " "),
+    ):
+        t = re.sub(pat, rep, t, flags=re.I)
+    t = t.strip(" ;,.")
+    if len(t) <= max_len:
+        return t
+    # cắt tại dấu câu gần nhất, vẫn giữ ý chính của đầu việc
+    cut = t[: max_len - 1]
+    for sep in ("; ", ". ", ", ", " – ", " — ", " / "):
+        idx = cut.rfind(sep)
+        if idx >= max_len // 2:
+            return cut[:idx].rstrip(" ;,.") + "."
+    return cut.rstrip() + "…"
+
+
+def bullet(label: str, detail: str = "", max_detail: int = 160) -> str:
+    label = re.sub(r"\s+", " ", (label or "").strip())
+    detail = compact(detail, max_detail) if detail else ""
+    if detail:
+        return f"• {label}: {detail}"
+    return f"• {label}"
+
+
+def clean_bullets(parts: list[str]) -> str:
     out: list[str] = []
     skip_prefixes = (
         "nguồn:",
@@ -170,167 +162,180 @@ def clean_lines(parts: list[str], max_chars: int = 2200) -> str:
         "quản lý nhận xét",
         "đề xuất hỗ trợ",
         "ht =",
-        "ht:",
         "căn cứ:",
+        "khung đề xuất",
+        "tiêu chuẩn đề xuất",
     )
-    skip_exact = {
-        "01 | mô tả công việc",
-        "01 | mô tả công việc chi tiết",
-        "02 | checklist hàng ngày",
-        "03 | báo cáo tuần",
-        "02 | quy trình một ngày làm việc",
-        "03 | checklist hàng ngày – theo tuần",
-        "04 | báo cáo tuần – gửi quản lý trực tiếp",
-        "05 | việc tồn – kế hoạch tuần sau",
-        "06 | căn cứ & nội dung cần xác nhận",
-        "tồn đọng và kế hoạch tuần tới",
-        "iq school | quản trị nhân sự | 2026–2027",
-    }
     for raw in parts:
         t = re.sub(r"\s+", " ", (raw or "").strip())
         if not t:
             continue
         low = t.lower()
-        if low in skip_exact:
-            continue
         if any(low.startswith(p) for p in skip_prefixes):
-            continue
-        if low.startswith("## sheet:"):
             continue
         if "........" in t or t.count(".") >= 20:
             continue
         if re.fullmatch(r"[\d\W_]+", t):
             continue
+        if not t.startswith("•"):
+            t = "• " + t
         out.append(t)
-    text = "\n".join(out)
-    if len(text) > max_chars:
-        cut = text[:max_chars]
-        last_nl = cut.rfind("\n")
-        text = (cut[:last_nl] if last_nl > max_chars // 2 else cut).rstrip() + "…"
-    return text.strip()
+    # giữ toàn bộ đầu việc — không cắt theo số lượng / max_chars
+    return "\n".join(out).strip()
 
 
-def bullets_from_table_rows(rows: list[list[str]], max_items: int = 14) -> list[str]:
-    bullets: list[str] = []
-    for cells in rows:
-        cells = [c.strip() for c in cells if c and str(c).strip()]
-        if len(cells) < 2:
-            continue
-        # skip header-ish
-        joined = " | ".join(cells).lower()
-        if any(
-            h in joined
-            for h in (
-                "nhóm nhiệm vụ",
-                "khung giờ",
-                "stt |",
-                "nội dung kiểm tra",
-                "trạng thái",
-                "kế hoạch | thực tế",
-                "chỉ tiêu",
-            )
-        ):
-            if "nhóm nhiệm vụ" in joined or "khung giờ" in joined or joined.startswith("stt"):
-                continue
-        head, *rest = cells
-        body = " — ".join(rest[:2])
-        line = f"• {head}: {body}" if body else f"• {head}"
-        if len(line) > 220:
-            line = line[:217] + "…"
-        bullets.append(line)
-        if len(bullets) >= max_items:
-            break
-    return bullets
-
-
-def sheet_matrix(ws) -> list[list[str]]:
-    rows = []
-    for r in ws.iter_rows(max_row=min(80, ws.max_row or 1), max_col=min(8, ws.max_column or 1), values_only=True):
+def sheet_rows(ws, max_row: int = 120, max_col: int = 8) -> list[list[str]]:
+    rows: list[list[str]] = []
+    for r in ws.iter_rows(
+        max_row=min(max_row, ws.max_row or 1),
+        max_col=min(max_col, ws.max_column or 1),
+        values_only=True,
+    ):
         cells = [str(v).strip() for v in r if v is not None and str(v).strip()]
         if cells:
             rows.append(cells)
     return rows
 
 
-def extract_section_01(rows: list[list[str]]) -> tuple[str | None, str]:
-    """Lấy title + phần mô tả trước checklist/báo cáo."""
+def is_section_break(low: str, cells: list[str]) -> bool:
+    """Chỉ dừng ở tiêu đề section (checklist/báo cáo…), không dừng vì nội dung đầu việc."""
+    head = (cells[0] if cells else "").lower().strip()
+    if re.match(r"^\d+\s*\|?\s*(checklist|báo cáo|tieu chuan|tiêu chuẩn)", head):
+        return True
+    if head.startswith("02") or head.startswith("03") or head.startswith("04"):
+        if any(k in head for k in ("checklist", "báo cáo", "tiêu chuẩn", "tieu chuan")):
+            return True
+    if low.startswith("ii.") or low.startswith("iii."):
+        return True
+    if "checklist" in head and len(cells) <= 2:
+        return True
+    if head.startswith("báo cáo") and "tuần" in head:
+        return True
+    if "tiêu chuẩn hoàn thành" in low and len(cells) <= 2:
+        return True
+    return False
+
+
+def extract_stt_group_content(rows: list[list[str]]) -> tuple[str | None, str]:
+    """STT | Nhóm công việc | Nội dung — đủ mọi dòng, rút gọn chữ."""
     title = None
-    body_rows: list[list[str]] = []
+    bullets: list[str] = []
+    for cells in rows:
+        joined = " | ".join(cells)
+        low = joined.lower()
+        if title is None and ("jd" in low or "mô tả công việc" in low or "nhân viên" in low):
+            if len(cells[0]) < 140:
+                title = (
+                    cells[0]
+                    .replace("IQ SCHOOL | ", "")
+                    .replace("MÔ TẢ CÔNG VIỆC – ", "")
+                    .strip()
+                )
+        if low.startswith("stt") or (
+            "nhóm công việc" in low and "nội dung" in low
+        ):
+            continue
+        if bullets and is_section_break(low, cells):
+            break
+        # 1 | Group | Content
+        if len(cells) >= 3 and re.fullmatch(r"\d+", str(cells[0])):
+            bullets.append(bullet(cells[1], cells[2]))
+        elif len(cells) >= 2 and re.fullmatch(r"\d+", str(cells[0])):
+            bullets.append(bullet(cells[1]))
+    return title, clean_bullets(bullets)
+
+
+def extract_time_task_result(rows: list[list[str]]) -> tuple[str | None, str]:
+    """Khung giờ | Công việc | Kết quả — đủ mọi đầu việc trước checklist."""
+    title = None
+    bullets: list[str] = []
     started = False
     for cells in rows:
         joined = " | ".join(cells)
         low = joined.lower()
-        if "mô tả công việc" in low and not started:
+        if "mô tả công việc" in low:
             started = True
             continue
-        if started and (
-            "checklist" in low
-            or "báo cáo tuần" in low
-            or low.startswith("02 |")
-            or low.startswith("03 |")
+        if not started and len(cells) == 1 and len(cells[0]) < 120:
+            if any(
+                k in low
+                for k in (
+                    "giáo viên",
+                    "nhân viên",
+                    "bảo trì",
+                    "pháp chế",
+                    "y tế",
+                    "hiệu trưởng",
+                    "ceo",
+                )
+            ):
+                title = cells[0]
+            continue
+        if not started:
+            continue
+        if bullets and (
+            is_section_break(low, cells)
+            or low.startswith("ngày áp dụng")
+            or (low.startswith("yêu cầu") and len(cells) == 1)
+            or (low.startswith("kpi") and len(cells) == 1)
+            or (low.startswith("nguyên tắc") and len(cells) == 1)
         ):
             break
-        if not started:
-            # title candidates before section 01
-            if len(cells) == 1 and len(cells[0]) < 120 and "iq school" not in low:
-                if any(
-                    k in low
-                    for k in (
-                        "giáo viên",
-                        "hiệu trưởng",
-                        "ceo",
-                        "giám đốc",
-                        "kế toán",
-                        "hr",
-                        "quản lý",
-                        "foreign",
-                        "fet",
-                    )
-                ):
-                    title = cells[0]
+        if "khung giờ" in low or ("thời điểm" in low and "công việc" in low):
             continue
-        # after start
-        if len(cells) == 1:
-            t = cells[0]
-            lowt = t.lower()
-            if "ngày áp dụng" in lowt or "người phê duyệt" in lowt:
-                continue
-            if not title and len(t) < 140 and not t.startswith("Ca làm việc"):
-                if any(
-                    k in lowt
-                    for k in (
-                        "giáo viên",
-                        "hiệu trưởng",
-                        "ceo",
-                        "giám đốc",
-                        "kế toán",
-                        "quản lý",
-                        "foreign",
-                        "fet",
-                        "•",
-                    )
-                ):
-                    title = t.split("•")[0].strip() if "•" in t else t
-                    # keep role line as content too if has bullet role
-                    if "•" in t:
-                        body_rows.append([t])
-                    continue
-            body_rows.append(cells)
-        else:
-            body_rows.append(cells)
+        if len(cells) >= 2:
+            detail = cells[1]
+            if len(cells) >= 3 and cells[2] and cells[2].lower() not in detail.lower():
+                detail = f"{cells[1]} — {cells[2]}"
+            bullets.append(bullet(cells[0], detail, max_detail=180))
+        elif len(cells) == 1 and cells[0] and not cells[0].lower().startswith("ca làm"):
+            if any(k in low for k in ("định kỳ", "5s", "phối hợp", "nhiệm vụ")):
+                bullets.append(bullet(cells[0], max_detail=200))
+    return title, clean_bullets(bullets)
 
-    bullets = bullets_from_table_rows(body_rows)
-    if not bullets:
-        # flatten prose lines
-        prose = []
-        for cells in body_rows:
-            line = " — ".join(cells)
-            if line:
-                prose.append("• " + line if not line.startswith("•") else line)
-        text = clean_lines(prose)
-    else:
-        text = clean_lines(bullets)
-    return title, text
+
+def extract_luong_sheet(rows: list[list[str]]) -> tuple[str | None, str]:
+    """Sheet Luồng 2/3: STT | Nhóm | Mô tả | Kết quả..."""
+    title = None
+    bullets: list[str] = []
+    in_jd = False
+    for cells in rows:
+        joined = " | ".join(cells)
+        low = joined.lower()
+        if title is None and "iq school" in low and len(cells[0]) < 120:
+            title = cells[0].replace("IQ SCHOOL | ", "").strip()
+        if "mô tả công việc" in low or (low.startswith("i.") and "jd" in low):
+            in_jd = True
+            continue
+        if in_jd and bullets and (is_section_break(low, cells) or low.startswith("ii.")):
+            break
+        if not in_jd:
+            continue
+        if "nhóm nhiệm vụ" in low or low.startswith("stt"):
+            continue
+        if len(cells) >= 3 and re.fullmatch(r"\d+", str(cells[0])):
+            detail = cells[2]
+            if len(cells) >= 4 and cells[3]:
+                detail = f"{cells[2]} — {cells[3]}"
+            bullets.append(bullet(cells[1], detail, max_detail=170))
+        elif len(cells) >= 2 and re.fullmatch(r"\d+", str(cells[0])):
+            bullets.append(bullet(cells[1], "", max_detail=170))
+    return title, clean_bullets(bullets)
+
+
+def extract_cong_doan(rows: list[list[str]]) -> tuple[str | None, str]:
+    title = "Công đoàn cơ sở"
+    bullets: list[str] = []
+    for cells in rows:
+        joined = " | ".join(cells)
+        low = joined.lower()
+        if bullets and is_section_break(low, cells):
+            break
+        if low.startswith("stt") or ("nhóm công việc" in low and "mô tả" in low):
+            continue
+        if len(cells) >= 3 and re.fullmatch(r"\d+", str(cells[0])):
+            bullets.append(bullet(cells[1], cells[2], max_detail=170))
+    return title, clean_bullets(bullets)
 
 
 def extract_docx_jd(path: Path) -> tuple[str | None, str]:
@@ -356,12 +361,19 @@ def extract_docx_jd(path: Path) -> tuple[str | None, str]:
             if "mô tả công việc" not in low or len(p) > 30:
                 title = p
                 break
-    # Prefer responsibility table
-    bullets = bullets_from_table_rows(table_rows, max_items=16)
-    if bullets:
-        return title, clean_lines(bullets, max_chars=2400)
 
-    # Fallback: paragraphs between intro and checklist
+    bullets: list[str] = []
+    for cells in table_rows:
+        joined = " | ".join(cells).lower()
+        if "checklist" in joined or "bm01" in joined:
+            break
+        if len(cells) >= 3:
+            bullets.append(bullet(f"{cells[0]} / {cells[1]}", cells[2], max_detail=170))
+        elif len(cells) >= 2:
+            bullets.append(bullet(cells[0], cells[1], max_detail=170))
+    if bullets:
+        return title, clean_bullets(bullets)
+
     body: list[str] = []
     started = False
     for p in paras:
@@ -371,62 +383,109 @@ def extract_docx_jd(path: Path) -> tuple[str | None, str]:
         if "checklist" in low or "bm01" in low:
             break
         if started:
-            body.append(p if p.startswith("•") else f"• {p}")
+            body.append(p if p.startswith("•") else f"• {compact(p, 200)}")
     if not body:
-        body = [f"• {p}" for p in paras[2:18]]
-    return title, clean_lines(body, max_chars=2400)
+        body = [f"• {compact(p, 200)}" for p in paras[2:20]]
+    return title, clean_bullets(body)
+
+
+def _seed_missing_person_jds_from_employees(by_person: dict) -> None:
+    """Giữ JD riêng (CEO/HT) khi file .docx không còn — lấy từ employees.json hoặc git."""
+    import subprocess
+
+    keep_sources = (
+        "JD_CEO_Nguyen_Ba_Hung_IQ.docx",
+        "JD_Hieu_truong_Mam_non_Le_Nguyet_IQ.docx",
+    )
+    payloads: list[dict] = []
+    if EMP_PATH.exists():
+        try:
+            payloads.append(json.loads(EMP_PATH.read_text(encoding="utf-8")))
+        except Exception:
+            pass
+    try:
+        raw = subprocess.check_output(
+            ["git", "show", "5c90934:client/public/data/employees.json"],
+            cwd=str(ROOT),
+            stderr=subprocess.DEVNULL,
+        )
+        payloads.append(json.loads(raw.decode("utf-8")))
+    except Exception:
+        pass
+
+    for data in payloads:
+        for e in data.get("employees") or []:
+            src = e.get("jd_source") or ""
+            if src not in keep_sources:
+                continue
+            key = fold(e.get("name") or "")
+            if not key or key in by_person:
+                continue
+            text = (e.get("job_description") or "").strip()
+            if not text or text.count("•") < 5:
+                continue
+            by_person[key] = make_jd(
+                e.get("job_title"),
+                text,
+                src,
+                shared=False,
+            )
+
+
+def make_jd(
+    title: str | None,
+    text: str,
+    source: str,
+    shared: bool = True,
+    status: str | None = None,
+) -> dict:
+    out = {
+        "job_title": title,
+        "job_description": text,
+        "jd_source": source,
+        "jd_shared": shared,
+    }
+    if status:
+        out["jd_status"] = status
+    return out
 
 
 def load_jd_catalog() -> dict:
-    """Trả về catalog JD: person map + role/dept map."""
     by_person: dict[str, dict] = {}
     by_role: dict[str, dict] = {}
 
-    def put_person(name_key: str, title: str | None, text: str, source: str, shared: bool = False):
-        if not text:
-            return
-        by_person[fold(name_key)] = {
-            "job_title": title,
-            "job_description": text,
-            "jd_source": source,
-            "jd_shared": shared,
-        }
+    def put_person(name: str, jd: dict):
+        if jd.get("job_description"):
+            by_person[fold(name)] = jd
 
-    def put_role(role_key: str, title: str | None, text: str, source: str):
-        if not text:
-            return
-        by_role[role_key] = {
-            "job_title": title,
-            "job_description": text,
-            "jd_source": source,
-            "jd_shared": True,
-        }
+    def put_role(role: str, jd: dict):
+        if jd.get("job_description"):
+            by_role[role] = jd
 
-    # --- Shared role JDs ---
+    # --- Teaching roles (JD/) ---
     mn = JD_DIR / "IQ_JD_Giao_vien_Mam_non và trợ giảng TA MN.xlsx"
     if mn.exists():
         wb = openpyxl.load_workbook(str(mn), data_only=True)
         for sheet, role in (("GV Mầm non", "GV Mầm non"), ("GV trợ giảng TA MN", "VET Mầm non")):
             if sheet in wb.sheetnames:
-                title, text = extract_section_01(sheet_matrix(wb[sheet]))
-                put_role(role, title or role, text, mn.name)
+                title, text = extract_time_task_result(sheet_rows(wb[sheet]))
+                put_role(role, make_jd(title or role, text, mn.name))
 
     th = JD_DIR / "IQ_JD_Giao_vien_Tieu_hoc ( toán -tv) và GVTA TIỂU HỌC.xlsx"
     if th.exists():
         wb = openpyxl.load_workbook(str(th), data_only=True)
         for sheet, role in (("GV Tiếng Anh", "GV Tiếng Anh"), ("GV Tiếng Việt", "GV Tiếng Việt")):
             if sheet in wb.sheetnames:
-                title, text = extract_section_01(sheet_matrix(wb[sheet]))
-                put_role(role, title or role, text, th.name)
+                title, text = extract_time_task_result(sheet_rows(wb[sheet]))
+                put_role(role, make_jd(title or role, text, th.name))
 
     trung = JD_DIR / "JD_Giao_vien_Tieng_Trung_IQ.xlsx"
     if trung.exists():
         wb = openpyxl.load_workbook(str(trung), data_only=True)
         if "01 JD" in wb.sheetnames:
-            rows = sheet_matrix(wb["01 JD"])
-            title, text = extract_section_01(rows)
-            if not text or len(text) < 80:
-                # File không có mục "01 | MÔ TẢ…" — lấy bảng nhiệm vụ
+            rows = sheet_rows(wb["01 JD"])
+            title, text = extract_stt_group_content(rows)
+            if not text or text.count("\n") < 3:
                 bullets = []
                 started = False
                 for cells in rows:
@@ -438,13 +497,7 @@ def load_jd_catalog() -> dict:
                     if started and ("phối hợp và trách nhiệm" in low or low.startswith("iii.")):
                         break
                     if started and len(cells) >= 2:
-                        bullets.append(f"• {cells[0]}: {cells[1]}")
-                # thêm hỗ trợ lớp
-                for cells in rows:
-                    joined = " | ".join(cells).lower()
-                    if "hỗ trợ lớp" in joined or "bán trú" in joined:
-                        break
-                support = []
+                        bullets.append(bullet(cells[0], cells[1]))
                 take = False
                 for cells in rows:
                     joined = " | ".join(cells).lower()
@@ -454,16 +507,16 @@ def load_jd_catalog() -> dict:
                     if take and (joined.startswith("nguyên tắc") or joined.startswith("vi.")):
                         break
                     if take and len(cells) >= 2:
-                        support.append(f"• {cells[0]}: {cells[1]}")
-                text = clean_lines(bullets + support[:6], max_chars=2400)
+                        bullets.append(bullet(cells[0], cells[1]))
+                text = clean_bullets(bullets)
                 title = title or "Giáo viên Tiếng Trung"
-            put_role("GV Tiếng Trung", title or "Giáo viên Tiếng Trung", text, trung.name)
+            put_role("GV Tiếng Trung", make_jd(title or "Giáo viên Tiếng Trung", text, trung.name))
 
     fet = JD_DIR / "JD_GVNN_FET_IQ.xlsx"
     if fet.exists():
         wb = openpyxl.load_workbook(str(fet), data_only=True)
         if "GVNN - FET" in wb.sheetnames:
-            rows = sheet_matrix(wb["GVNN - FET"])
+            rows = sheet_rows(wb["GVNN - FET"])
             bullets = []
             started = False
             for cells in rows:
@@ -479,16 +532,16 @@ def load_jd_catalog() -> dict:
                 if "nhóm / area" in low or "đầu việc / task" in low:
                     continue
                 if len(cells) >= 3:
-                    area, task, detail = cells[0], cells[1], cells[2]
-                    bullets.append(f"• {area} / {task}: {detail}")
+                    bullets.append(bullet(f"{cells[0]} / {cells[1]}", cells[2], max_detail=180))
                 elif len(cells) >= 2:
-                    bullets.append(f"• {cells[0]}: {cells[1]}")
-            text = clean_lines(bullets, max_chars=2400)
+                    bullets.append(bullet(cells[0], cells[1]))
             put_role(
                 "GVNN",
-                "Foreign English Teacher (FET) – Giáo viên nước ngoài",
-                text,
-                fet.name,
+                make_jd(
+                    "Foreign English Teacher (FET) – Giáo viên nước ngoài",
+                    clean_bullets(bullets),
+                    fet.name,
+                ),
             )
 
     nk = JD_DIR / "JD_Nang_khieu_IQ_3.xlsx"
@@ -501,7 +554,7 @@ def load_jd_catalog() -> dict:
         ):
             if sheet not in wb.sheetnames:
                 continue
-            rows = sheet_matrix(wb[sheet])
+            rows = sheet_rows(wb[sheet])
             title = None
             for cells in rows[:3]:
                 joined = " | ".join(cells)
@@ -514,9 +567,8 @@ def load_jd_catalog() -> dict:
                 if "checklist" in joined or "báo cáo tuần" in joined:
                     break
                 if len(cells) >= 3 and cells[0] not in ("Nhóm nhiệm vụ",):
-                    bullets.append(f"• {cells[0]} / {cells[1]}: {cells[2]}")
-            text = clean_lines(bullets, max_chars=2400)
-            put_role(role, title or role, text, f"{nk.name} / {sheet}")
+                    bullets.append(bullet(f"{cells[0]} / {cells[1]}", cells[2], max_detail=170))
+            put_role(role, make_jd(title or role, clean_bullets(bullets), f"{nk.name} / {sheet}"))
 
     # --- Person-specific: Hội đồng trường ---
     hdt = JD_DIR / "IQ_JD_Hoi_dong_truong.xlsx"
@@ -533,15 +585,17 @@ def load_jd_catalog() -> dict:
         for sheet, full_name in person_sheets.items():
             if sheet not in wb.sheetnames:
                 continue
-            rows = sheet_matrix(wb[sheet])
-            title, text = extract_section_01(rows)
-            # Prefer explicit title line with name
+            rows = sheet_rows(wb[sheet])
+            title, text = extract_time_task_result(rows)
             for cells in rows[:20]:
                 joined = " | ".join(cells)
                 if "•" in joined and full_name.split()[-1] in joined:
                     title = joined.replace("•", "—").strip()
                     break
-            put_person(full_name, title or full_name, text, f"{hdt.name} / {sheet}")
+            put_person(
+                full_name,
+                make_jd(title or full_name, text, f"{hdt.name} / {sheet}", shared=False),
+            )
 
     # --- Person-specific: Kế toán ---
     kt = JD_DIR / "JD kế toán 12.2026.xlsx"
@@ -553,12 +607,12 @@ def load_jd_catalog() -> dict:
             "Việt Anh": "Đặng Việt Anh",
             "Hoà": "Nguyễn Thị Hòa",
             "Hằng": "Nguyễn Thị Hằng",
-            "Nguyệt": "Đinh Thị Nguyệt",  # nếu có trên sơ đồ; không có thì bỏ qua khi match
+            "Nguyệt": "Đinh Thị Nguyệt",
         }
         for sheet, full_name in kt_map.items():
             if sheet not in wb.sheetnames:
                 continue
-            rows = sheet_matrix(wb[sheet])
+            rows = sheet_rows(wb[sheet])
             title = None
             scope = None
             for cells in rows[:10]:
@@ -581,36 +635,139 @@ def load_jd_catalog() -> dict:
                 if not in_desc:
                     continue
                 if cells and cells[0].isdigit() and len(cells) >= 3:
-                    bullets.append(f"• {cells[1]}: {cells[2]}")
-            text = clean_lines(bullets, max_chars=2400)
+                    bullets.append(bullet(cells[1], cells[2]))
+            text = clean_bullets(bullets)
             if scope and title:
                 title = f"{title} — {scope}"
             elif scope:
                 title = scope
-            put_person(full_name, title or f"Kế toán — {sheet}", text, f"{kt.name} / {sheet}")
+            put_person(
+                full_name,
+                make_jd(title or f"Kế toán — {sheet}", text, f"{kt.name} / {sheet}", shared=False),
+            )
 
-    # --- Person-specific docx ---
     ceo = JD_DIR / "JD_CEO_Nguyen_Ba_Hung_IQ.docx"
     if ceo.exists():
         title, text = extract_docx_jd(ceo)
         put_person(
             "Nguyễn Bá Hùng",
-            title or "Giám đốc điều hành (CEO) – Nguyễn Bá Hùng",
-            text,
-            ceo.name,
+            make_jd(
+                title or "Giám đốc điều hành (CEO) – Nguyễn Bá Hùng",
+                text,
+                ceo.name,
+                shared=False,
+            ),
         )
 
     ht_mn = JD_DIR / "JD_Hieu_truong_Mam_non_Le_Nguyet_IQ.docx"
     if ht_mn.exists():
         title, text = extract_docx_jd(ht_mn)
-        put_person(
-            "Lê Thị Hồng Nguyệt",
+        jd = make_jd(
             title or "Hiệu trưởng Mầm non IQ Hà Đông – Lê Nguyệt",
             text,
             ht_mn.name,
+            shared=False,
         )
-        # alias short name
-        put_person("Lê Nguyệt", title or "Hiệu trưởng Mầm non IQ Hà Đông – Lê Nguyệt", text, ht_mn.name)
+        put_person("Lê Thị Hồng Nguyệt", jd)
+        put_person("Lê Nguyệt", jd)
+
+    # Khôi phục JD riêng từ bản employees đã có nếu file nguồn (.docx) không còn
+    _seed_missing_person_jds_from_employees(by_person)
+
+    # --- LUỒNG 4 ---
+    mapping_l4 = [
+        ("JD_Bep_truong_IQ.xlsx", "01. JD", "Bếp trưởng"),
+        ("JD_Bep_chinh_IQ.xlsx", "01. JD", "Bếp chính"),
+        ("JD_Phu_bep_IQ.xlsx", "01. JD", "Phụ bếp"),
+        ("JD_Tap_vu_IQ.xlsx", "01. JD", "Tạp vụ"),
+        ("JD_IT_Truong_hoc_IQ.xlsx", "01 JD", "IT"),
+        ("JD_Marketing_IQ.xlsx", "01 JD", "Marketing"),
+        ("JD_Nhan_vien_Tuyen_sinh_IQ.xlsx", "01 JD", "tư vấn tuyển sinh"),
+    ]
+    for fname, sheet, role in mapping_l4:
+        path = LUONG4_DIR / fname
+        if not path.exists():
+            continue
+        wb = openpyxl.load_workbook(str(path), data_only=True)
+        if sheet not in wb.sheetnames:
+            continue
+        title, text = extract_stt_group_content(sheet_rows(wb[sheet]))
+        put_role(role, make_jd(title or role, text, f"LUỒNG 4/{fname}"))
+
+    # Bảo trì (chú Khuyên) — time/task format
+    baotri = LUONG4_DIR / "IQ_JD_Bao_tri_Chu_Khuyen.xlsx"
+    if baotri.exists():
+        wb = openpyxl.load_workbook(str(baotri), data_only=True)
+        sn = wb.sheetnames[0]
+        title, text = extract_time_task_result(sheet_rows(wb[sn]))
+        put_role("Bảo trì", make_jd(title or "Nhân viên Bảo trì", text, f"LUỒNG 4/{baotri.name}"))
+        put_person(
+            "Nguyễn Viết Khuyên",
+            make_jd(title or "Nhân viên Bảo trì – Chú Khuyên", text, f"LUỒNG 4/{baotri.name}", shared=False),
+        )
+        put_person(
+            "Nguyễn Viết Khuyên",
+            make_jd(title or "Nhân viên Bảo trì – Chú Khuyên", text, f"LUỒNG 4/{baotri.name}", shared=False),
+        )
+
+    phapche = LUONG4_DIR / "Thảo bsung_IQ_JD_Phap_che.xlsx"
+    if phapche.exists():
+        wb = openpyxl.load_workbook(str(phapche), data_only=True)
+        sn = "Pháp chế" if "Pháp chế" in wb.sheetnames else wb.sheetnames[0]
+        title, text = extract_time_task_result(sheet_rows(wb[sn]))
+        put_role("Pháp chế", make_jd(title or "Nhân viên Pháp chế", text, f"LUỒNG 4/{phapche.name}"))
+
+    congdoan = LUONG4_DIR / "JD_Cong_doan_IQ_1_sheet.xlsx"
+    if congdoan.exists():
+        wb = openpyxl.load_workbook(str(congdoan), data_only=True)
+        sn = wb.sheetnames[0]
+        title, text = extract_cong_doan(sheet_rows(wb[sn]))
+        put_role("Công đoàn", make_jd(title, text, f"LUỒNG 4/{congdoan.name}"))
+
+    # --- tài liệu: Luồng 2 + 3 + Y tế ---
+    l2 = TAILIEU_DIR / "IQ_JD_5_vi_tri_Luong_2.xlsx"
+    if l2.exists():
+        wb = openpyxl.load_workbook(str(l2), data_only=True)
+        for sn in wb.sheetnames:
+            title, text = extract_luong_sheet(sheet_rows(wb[sn]))
+            put_role(sn, make_jd(title or sn, text, f"tài liệu/{l2.name} / {sn}"))
+
+    l3 = TAILIEU_DIR / "IQ_JD_6_vi_tri_Luong_3.xlsx"
+    if l3.exists():
+        wb = openpyxl.load_workbook(str(l3), data_only=True)
+        sheet_to_role = {
+            "Quan hệ khách hàng": "Quan hệ khách hàng",
+            "Tư vấn tuyển sinh": "tư vấn tuyển sinh",
+            "Content": "Content",
+            "Hội thảo": "Hội thảo",
+            "Quản lý CTV": "Quản lý CTV",
+            # Marketing: ưu tiên file LUỒNG 4 — bỏ qua sheet này nếu đã có
+        }
+        for sn, role in sheet_to_role.items():
+            if sn not in wb.sheetnames:
+                continue
+            if role == "tư vấn tuyển sinh" and role in by_role:
+                # đã có JD tuyển sinh chi tiết từ LUỒNG 4
+                continue
+            title, text = extract_luong_sheet(sheet_rows(wb[sn]))
+            put_role(role, make_jd(title or role, text, f"tài liệu/{l3.name} / {sn}"))
+
+    yte = TAILIEU_DIR / "IQ_JD_Y_te_truong_hoc - LUỒNG 2.xlsx"
+    if yte.exists():
+        wb = openpyxl.load_workbook(str(yte), data_only=True)
+        sn = wb.sheetnames[0]
+        title, text = extract_time_task_result(sheet_rows(wb[sn]))
+        put_role("Y tế", make_jd(title or "Nhân viên Y tế trường học", text, f"tài liệu/{yte.name}"))
+
+    # Fallback dept texts còn lại
+    for role, text in JD_BY_DEPT.items():
+        if role not in by_role:
+            put_role(role, make_jd(role, text, f"fallback/{role}"))
+
+    # Alias Bếp chung = phụ bếp (chỉ dùng khi biết rõ; pending thì không)
+    if "Phụ bếp" in by_role and "Bếp" not in by_role:
+        # không gán mặc định — bếp pending xử lý riêng
+        pass
 
     return {"by_person": by_person, "by_role": by_role}
 
@@ -634,7 +791,6 @@ def is_mam_non(emp: dict) -> bool:
         "pp4",
         "pp5",
     )
-    # PP alone is pre-primary; Donald/Dumbo/Panda/Bambi are MN brands at IQ
     return any(k in classes for k in keys) and not re.search(r"\b[1-5]a\d", classes)
 
 
@@ -658,11 +814,11 @@ def pick_nang_khieu_role(emp: dict) -> str:
             ]
         )
     )
-    if "my thuat" in blob or "mỹ thuật" in (emp.get("name") or "").lower():
+    if "my thuat" in blob:
         return "GV Mỹ thuật"
-    if any(k in blob for k in ("the duc", "the chat", "bong", "the dục")):
+    if any(k in blob for k in ("the duc", "the chat", "bong")):
         return "GV Thể dục"
-    if any(k in blob for k in ("am nhac", "dan", "nhay", "piano", "mua", "âm nhạc")):
+    if any(k in blob for k in ("am nhac", "dan", "nhay", "piano", "mua")):
         return "GV Âm nhạc"
     name = emp.get("name") or ""
     if "Mỹ thuật" in name:
@@ -675,12 +831,9 @@ def pick_nang_khieu_role(emp: dict) -> str:
 
 
 PERSON_ALIASES = {
-    # short JD name → full employee name(s)
     fold("Lê Nguyệt"): fold("Lê Thị Hồng Nguyệt"),
 }
 
-
-# JD kế toán chỉ áp cho đúng người trong node Kế toán
 KT_PERSON_KEYS = {
     fold("Nguyễn Thị Hiền"),
     fold("Phạm Thị Luyên"),
@@ -690,22 +843,88 @@ KT_PERSON_KEYS = {
     fold("Đinh Thị Nguyệt"),
 }
 
+# Node name → catalog role key(s)
+NODE_TO_ROLE = {
+    "Tiếng anh": None,  # special
+    "Tiếng việt": None,
+    "Tiếng trung": "GV Tiếng Trung",
+    "GVNN": "GVNN",
+    "Năng Khiếu": None,
+    "Toán": "Toán",
+    "Kế toán": "Kế toán",
+    "IT": "IT",
+    "Y tế": "Y tế",
+    "Pháp chế": "Pháp chế",
+    "Bếp": "Bếp",  # special per-person
+    "Bảo vệ": "Bảo vệ",
+    "Bảo trì": "Bảo trì",
+    "Vệ sinh": "Vệ sinh",
+    "Content": "Content",
+    "Marketing": "Marketing",
+    "tư vấn tuyển sinh": "tư vấn tuyển sinh",
+    "Quan hệ khách hàng": "Quan hệ khách hàng",
+    "CLB": "CLB",
+    "Đưa đón": "Đưa đón",
+    "Trông muộn": "Trông muộn",
+    "Sự kiện dã ngoại": "Sự kiện dã ngoại",
+    "Dự án": "Dự án",
+    "Hội thảo": "Hội thảo",
+    "Công đoàn": "Công đoàn",
+    "Hỗ trợ/đợi lớp": "Hỗ trợ/đợi lớp",
+    "Quản lý CTV": "Quản lý CTV",
+    "HĐQT": "HĐQT",
+    "Hội đồng trường": "Hội đồng trường",
+    "CEO": "CEO",
+    "Luồng 1": "Luồng 1",
+    "Luồng 2": "Luồng 2",
+    "Luồng 3": "Luồng 3",
+    "Luồng 4": "Luồng 4",
+    "Khác": "Khác",
+}
 
-def resolve_person(emp: dict, by_person: dict) -> dict | None:
-    """Chỉ match theo họ tên đầy đủ (tránh nhầm Hằng/Huệ/Hòa)."""
+
+def role_jd_for_node(emp: dict, node_name: str, by_role: dict) -> dict | None:
+    if node_name == "Tiếng anh":
+        if is_mam_non(emp):
+            return by_role.get("VET Mầm non") or by_role.get("GV Tiếng Anh")
+        return by_role.get("GV Tiếng Anh")
+    if node_name == "Tiếng việt":
+        if is_mam_non(emp):
+            return by_role.get("GV Mầm non") or by_role.get("GV Tiếng Việt")
+        return by_role.get("GV Tiếng Việt")
+    if node_name == "Năng Khiếu":
+        return by_role.get(pick_nang_khieu_role(emp))
+    if node_name == "Bếp":
+        key = fold(emp.get("name") or "")
+        if key == BEP_TRUONG_KEY:
+            return by_role.get("Bếp trưởng")
+        if key == BEP_CHINH_KEY:
+            return by_role.get("Bếp chính")
+        return make_jd(
+            "Bếp (chờ phân vai)",
+            "• Chưa phân rõ Phụ bếp / Tạp vụ — cần bổ sung thông tin trước khi gán JD chi tiết.",
+            "pending/Bếp",
+            shared=True,
+            status="pending",
+        )
+    role = NODE_TO_ROLE.get(node_name)
+    if role:
+        return by_role.get(role)
+    return by_role.get(node_name)
+
+
+def resolve_person_jd(emp: dict, by_person: dict) -> dict | None:
     name = emp.get("name") or ""
-    key = fold(name)
-    key = PERSON_ALIASES.get(key, key)
+    key = PERSON_ALIASES.get(fold(name), fold(name))
     nodes = [n.get("name") for n in (emp.get("nodes") or [])]
 
     if key in by_person:
-        # Trùng tên Hằng (GV vs Kế toán): JD kế toán chỉ khi thuộc node Kế toán
         if key in KT_PERSON_KEYS and "Kế toán" not in nodes:
+            # trùng tên: chỉ áp JD kế toán khi thuộc node Kế toán
             pass
         else:
             return by_person[key]
 
-    # Kế toán: map theo họ tên gần đúng + bắt buộc thuộc node Kế toán
     if "Kế toán" in nodes:
         kt_needles = [
             (fold("Nguyễn Thị Hiền"), "hien"),
@@ -713,6 +932,7 @@ def resolve_person(emp: dict, by_person: dict) -> dict | None:
             (fold("Đặng Việt Anh"), "viet anh"),
             (fold("Nguyễn Thị Hòa"), "hoa"),
             (fold("Nguyễn Thị Hằng"), "hang"),
+            (fold("Đinh Thị Nguyệt"), "nguyet"),
         ]
         for full_key, needle in kt_needles:
             if needle in key and full_key in by_person:
@@ -720,102 +940,173 @@ def resolve_person(emp: dict, by_person: dict) -> dict | None:
     return None
 
 
-def resolve_jd(emp: dict, catalog: dict) -> dict | None:
+def person_jd_nodes(emp: dict, person_jd: dict) -> set[str]:
+    """Node nào nên hiện JD riêng của người đó (các node khác dùng JD phòng ban)."""
+    src = (person_jd.get("jd_source") or "").lower()
+    title = (person_jd.get("job_title") or "").lower()
+    name = emp.get("name") or ""
+    nodes = {n.get("name") for n in (emp.get("nodes") or [])}
+    out: set[str] = set()
+    if "ceo" in src or fold(name) == fold("Nguyễn Bá Hùng"):
+        out.update(n for n in nodes if n in {"CEO", "HĐQT", "Hội đồng trường"})
+    elif "hieu_truong" in src or "hiệu trưởng" in title:
+        out.update(n for n in nodes if n in {"Hội đồng trường"})
+    elif "hoi_dong_truong" in src or "hội đồng" in src:
+        out.add("Hội đồng trường")
+    elif "kế toán" in src or "ke toan" in fold(src):
+        out.add("Kế toán")
+    elif "bao_tri" in src or "bảo trì" in src:
+        out.add("Bảo trì")
+    elif nodes:
+        pri = primary_node_name(emp)
+        if pri:
+            out.add(pri)
+    return out & nodes if nodes else out
+
+
+def dept_roles_from_names(emp: dict) -> list[str]:
+    roles = []
+    for d in emp.get("department_names") or []:
+        key = fold(d)
+        # exact-ish
+        mapped = None
+        for needle, role in DEPT_NAME_TO_ROLE.items():
+            if needle in key:
+                mapped = role
+                break
+        if mapped:
+            roles.append(mapped)
+        elif d in NODE_TO_ROLE or d in JD_BY_DEPT:
+            roles.append(d)
+    return roles
+
+
+def build_node_jds(emp: dict, catalog: dict) -> dict[str, dict]:
     by_person = catalog["by_person"]
     by_role = catalog["by_role"]
+    node_jds: dict[str, dict] = {}
+    nodes = [n.get("name") for n in (emp.get("nodes") or []) if n.get("name")]
 
-    person_hit = resolve_person(emp, by_person)
-    if person_hit:
-        return person_hit
+    person_jd = resolve_person_jd(emp, by_person)
+    person_nodes = person_jd_nodes(emp, person_jd) if person_jd else set()
 
-    # Role / department shared JD — ưu tiên primary, rồi node chuyên môn
-    primary = primary_node_name(emp)
-    role_code = emp.get("role_code")
-    node_names = [n.get("name") for n in (emp.get("nodes") or [])]
+    if emp.get("role_code") == "EMP_FET" and "GVNN" not in nodes:
+        # FET không nằm node vẫn có thể có JD GVNN ở default
+        pass
 
-    def from_dept(nm: str | None) -> dict | None:
-        if not nm:
-            return None
-        if nm == "Tiếng anh":
-            if is_mam_non(emp):
-                return by_role.get("VET Mầm non") or by_role.get("GV Tiếng Anh")
-            return by_role.get("GV Tiếng Anh")
-        if nm == "Tiếng việt":
-            if is_mam_non(emp):
-                return by_role.get("GV Mầm non") or by_role.get("GV Tiếng Việt")
-            return by_role.get("GV Tiếng Việt")
-        if nm == "Tiếng trung":
-            return by_role.get("GV Tiếng Trung")
-        if nm == "GVNN":
-            return by_role.get("GVNN")
-        if nm == "Năng Khiếu":
-            return by_role.get(pick_nang_khieu_role(emp))
-        if nm == "Toán":
-            return {
-                "job_title": "Giáo viên Toán",
-                "job_description": JD_BY_DEPT["Toán"],
-                "jd_source": "fallback/Toán",
-                "jd_shared": True,
-            }
-        if nm in JD_BY_DEPT:
-            return {
-                "job_title": nm,
-                "job_description": JD_BY_DEPT[nm],
-                "jd_source": f"fallback/{nm}",
-                "jd_shared": True,
-            }
-        return None
-
-    if role_code == "EMP_FET":
-        hit = by_role.get("GVNN")
+    for nm in nodes:
+        if person_jd and nm in person_nodes:
+            node_jds[nm] = dict(person_jd)
+            continue
+        # Bếp special before generic
+        if nm == "Bếp":
+            key = fold(emp.get("name") or "")
+            if key == BEP_TRUONG_KEY and by_role.get("Bếp trưởng"):
+                node_jds[nm] = dict(by_role["Bếp trưởng"])
+                continue
+            if key == BEP_CHINH_KEY and by_role.get("Bếp chính"):
+                node_jds[nm] = dict(by_role["Bếp chính"])
+                continue
+            node_jds[nm] = make_jd(
+                "Bếp (chờ phân vai)",
+                "• Chưa phân rõ Phụ bếp / Tạp vụ — cần bổ sung thông tin trước khi gán JD chi tiết.",
+                "pending/Bếp",
+                shared=True,
+                status="pending",
+            )
+            continue
+        hit = role_jd_for_node(emp, nm, by_role)
         if hit:
-            return hit
+            node_jds[nm] = dict(hit)
 
-    # Ưu tiên các node chuyên môn trước leadership / kiêm nhiệm phụ
-    specialty_order = [
-        "Năng Khiếu",
-        "Tiếng anh",
-        "Tiếng việt",
-        "Tiếng trung",
-        "Toán",
-        "GVNN",
-        "Kế toán",
-        "IT",
-        "Y tế",
-        "Pháp chế",
-        "Bếp",
-        "Bảo vệ",
-        "Bảo trì",
-        "Vệ sinh",
-        "Content",
-        "Marketing",
-        "tư vấn tuyển sinh",
-        "Quan hệ khách hàng",
-        "CLB",
-        "Đưa đón",
-        "Trông muộn",
-        "Sự kiện dã ngoại",
-        "Dự án",
-        "Hội thảo",
-        "Công đoàn",
-        "Hỗ trợ/đợi lớp",
-    ]
-    for nm in specialty_order:
-        if nm in node_names:
-            hit = from_dept(nm)
-            if hit:
-                return hit
+    # FET role code
+    if emp.get("role_code") == "EMP_FET" and by_role.get("GVNN"):
+        if "GVNN" in nodes:
+            if "GVNN" not in person_nodes:
+                node_jds["GVNN"] = dict(by_role["GVNN"])
+        elif not nodes:
+            node_jds["_default"] = dict(by_role["GVNN"])
 
-    hit = from_dept(primary)
-    if hit:
-        return hit
+    return node_jds
 
-    leadership = {"HĐQT", "Hội đồng trường", "CEO", "Luồng 1", "Luồng 2", "Luồng 3", "Luồng 4"}
-    for nm in node_names:
-        if nm in leadership:
-            hit = from_dept(nm)
-            if hit:
-                return hit
+
+SPECIALTY_DEFAULT_ORDER = [
+    "Năng Khiếu",
+    "Tiếng anh",
+    "Tiếng việt",
+    "Tiếng trung",
+    "Toán",
+    "GVNN",
+    "Kế toán",
+    "IT",
+    "Y tế",
+    "Pháp chế",
+    "Bếp",
+    "Bảo vệ",
+    "Bảo trì",
+    "Vệ sinh",
+    "Content",
+    "Marketing",
+    "tư vấn tuyển sinh",
+    "Quan hệ khách hàng",
+    "CLB",
+    "Đưa đón",
+    "Trông muộn",
+    "Sự kiện dã ngoại",
+    "Dự án",
+    "Hội thảo",
+    "Công đoàn",
+    "Hỗ trợ/đợi lớp",
+    "CEO",
+    "HĐQT",
+    "Hội đồng trường",
+]
+
+
+def pick_default_jd(emp: dict, node_jds: dict[str, dict], catalog: dict) -> dict | None:
+    """JD mặc định khi xem không theo node: ưu tiên JD riêng, rồi chuyên môn, rồi primary."""
+    person = resolve_person_jd(emp, catalog["by_person"])
+    if person:
+        return person
+    if emp.get("role_code") == "EMP_FET" and catalog["by_role"].get("GVNN"):
+        return catalog["by_role"]["GVNN"]
+
+    for nm in SPECIALTY_DEFAULT_ORDER:
+        if nm in node_jds and node_jds[nm].get("jd_status") != "pending":
+            return node_jds[nm]
+    for nm in SPECIALTY_DEFAULT_ORDER:
+        if nm in node_jds:
+            return node_jds[nm]
+
+    pri = primary_node_name(emp)
+    if pri and pri in node_jds:
+        return node_jds[pri]
+    if node_jds:
+        for k, v in node_jds.items():
+            if k != "_default":
+                return v
+        return next(iter(node_jds.values()))
+
+    # chưa gắn node: theo department_names
+    for role in dept_roles_from_names(emp):
+        if role == "Bếp":
+            key = fold(emp.get("name") or "")
+            if key == BEP_TRUONG_KEY:
+                return catalog["by_role"].get("Bếp trưởng")
+            if key == BEP_CHINH_KEY:
+                return catalog["by_role"].get("Bếp chính")
+            return make_jd(
+                "Bếp (chờ phân vai)",
+                "• Chưa phân rõ Phụ bếp / Tạp vụ — cần bổ sung thông tin trước khi gán JD chi tiết.",
+                "pending/Bếp",
+                shared=True,
+                status="pending",
+            )
+        if role in catalog["by_role"]:
+            return catalog["by_role"][role]
+        mapped = role_jd_for_node(emp, role, catalog["by_role"])
+        if mapped:
+            return mapped
     return None
 
 
@@ -824,54 +1115,76 @@ def main():
     data = json.loads(EMP_PATH.read_text(encoding="utf-8"))
     emps = data["employees"]
 
-    matched_person = 0
-    matched_shared = 0
+    matched = 0
+    pending = 0
     unmatched = 0
 
     for e in emps:
-        # clear previous
-        e.pop("job_title", None)
-        e.pop("job_description", None)
-        e.pop("jd_source", None)
-        e.pop("jd_shared", None)
+        for k in (
+            "job_title",
+            "job_description",
+            "jd_source",
+            "jd_shared",
+            "jd_status",
+            "node_jds",
+        ):
+            e.pop(k, None)
 
-        if not (e.get("nodes") or []):
+        node_jds = build_node_jds(e, catalog)
+        # không lưu key nội bộ
+        public_node_jds = {k: v for k, v in node_jds.items() if k != "_default"}
+        if public_node_jds:
+            e["node_jds"] = public_node_jds
+
+        default = pick_default_jd(e, node_jds, catalog)
+        if not default and "_default" in node_jds:
+            default = node_jds["_default"]
+
+        if not default:
+            if e.get("nodes"):
+                unmatched += 1
+                e["job_title"] = primary_node_name(e)
+                e["job_description"] = "Chưa có mô tả công việc tương ứng — cần bổ sung."
+                e["jd_shared"] = True
             continue
 
-        jd = resolve_jd(e, catalog)
-        if not jd:
-            unmatched += 1
-            e["job_title"] = primary_node_name(e)
-            e["job_description"] = "Chưa có mô tả công việc tương ứng — cần bổ sung."
-            e["jd_shared"] = True
-            continue
-
-        e["job_title"] = jd.get("job_title")
-        e["job_description"] = jd.get("job_description")
-        e["jd_shared"] = bool(jd.get("jd_shared"))
-        # keep source for maintainers; UI can ignore
-        e["jd_source"] = jd.get("jd_source")
-        if jd.get("jd_shared"):
-            matched_shared += 1
-        else:
-            matched_person += 1
+        e["job_title"] = default.get("job_title")
+        e["job_description"] = default.get("job_description")
+        e["jd_shared"] = bool(default.get("jd_shared"))
+        e["jd_source"] = default.get("jd_source")
+        if default.get("jd_status"):
+            e["jd_status"] = default["jd_status"]
+            pending += 1
+        matched += 1
 
     EMP_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    assigned = sum(1 for e in emps if e.get("nodes"))
+
     with_jd = sum(1 for e in emps if e.get("job_description"))
-    print(f"Assigned on chart: {assigned}")
+    with_nodes = sum(1 for e in emps if e.get("nodes"))
+    multi = sum(1 for e in emps if len(e.get("node_jds") or {}) >= 2)
+    print(f"On chart: {with_nodes}")
     print(f"With JD text: {with_jd}")
-    print(f"Person-specific: {matched_person}")
-    print(f"Shared/role: {matched_shared}")
-    print(f"Unmatched fallback empty: {unmatched}")
-    # sample
-    for sample in ("Nguyễn Bá Hùng", "Ngô Thị Huệ", "Nguyễn Thị Hiền", "James"):
+    print(f"Matched: {matched} | Pending: {pending} | Unmatched on-chart: {unmatched}")
+    print(f"Multi-node JD maps: {multi}")
+    print("Roles loaded:", ", ".join(sorted(catalog["by_role"])))
+    for sample in (
+        "Mai Văn Hợp",
+        "Nguyễn Văn Hậu",
+        "Nguyễn Bích Liên",
+        "Trần Trường Sơn",
+        "Nguyễn Thị Thu Thảo",
+        "Lã Thị Yến",
+        "Chu Thị Thanh",
+        "Nguyễn Bá Hùng",
+    ):
         for e in emps:
             if e.get("name") == sample:
                 print("---", sample)
-                print("title:", e.get("job_title"))
-                print("shared:", e.get("jd_shared"), "source:", e.get("jd_source"))
-                print((e.get("job_description") or "")[:280].replace("\n", " | "))
+                print(" default:", e.get("jd_source"), "| status:", e.get("jd_status"))
+                print(" nodes:", list((e.get("node_jds") or {}).keys()))
+                for nk, nj in (e.get("node_jds") or {}).items():
+                    print(f"  [{nk}] {nj.get('jd_source')} bullets={nj.get('job_description','').count('•')}")
+                print((e.get("job_description") or "")[:220].replace("\n", " | "))
                 break
 
 

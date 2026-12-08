@@ -1,6 +1,11 @@
 import { ChevronRight, Users, X } from 'lucide-react'
 import { useState } from 'react'
-import { employeeDescription, type Employee, type OrgNode } from '../api'
+import {
+  employeeDescription,
+  resolveEmployeeJd,
+  type Employee,
+  type OrgNode,
+} from '../api'
 import { EmployeeDetail } from './EmployeeDetail'
 import { TagPill } from './TagPill'
 
@@ -20,6 +25,7 @@ export function NodePanel({ node, employees, members, onClose }: Props) {
         <EmployeeDetail
           employee={detail}
           variant="panel"
+          contextNodeName={node.name}
           onClose={() => setDetail(null)}
         />
       </aside>
@@ -56,6 +62,7 @@ export function NodePanel({ node, employees, members, onClose }: Props) {
         {members.map((m) => {
           const enriched = employees.find((e) => e.id === m.id) || m
           const tags = enriched.nodes || m.nodes || []
+          const jd = resolveEmployeeJd(enriched, node.name)
           return (
             <button
               key={m.id}
@@ -66,14 +73,17 @@ export function NodePanel({ node, employees, members, onClose }: Props) {
               <div className="min-w-0">
                 <p className="truncate text-sm font-semibold text-slate-800">{m.name}</p>
                 <p className="truncate text-xs text-slate-500">
-                  {enriched.job_title ||
+                  {jd.job_title ||
                     employeeDescription(enriched) ||
                     'Chưa gắn lớp / phòng ban'}
                 </p>
-                {enriched.job_description && (
+                {jd.job_description && (
                   <p className="mt-0.5 line-clamp-2 text-[11px] text-slate-400">
-                    {enriched.job_description}
+                    {jd.job_description}
                   </p>
+                )}
+                {jd.jd_status === 'pending' && (
+                  <p className="mt-0.5 text-[10px] font-medium text-orange-700">Chờ phân vai</p>
                 )}
                 {tags.length > 0 && (
                   <div className="mt-1.5 flex flex-wrap gap-1">

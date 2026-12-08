@@ -145,10 +145,10 @@ function NodeCard({
 
   const size =
     variant === 'lead'
-      ? 'min-w-[200px] px-5 py-3 text-base rounded-xl'
+      ? 'min-w-[min(100%,168px)] sm:min-w-[200px] px-3.5 py-3 text-sm sm:px-5 sm:text-base rounded-xl'
       : variant === 'stream'
-        ? 'w-full px-3.5 py-2.5 text-[15px] rounded-lg'
-        : 'w-full px-3.5 py-2.5 text-sm rounded-lg'
+        ? 'w-full min-h-11 px-3 py-2.5 text-sm sm:px-3.5 sm:text-[15px] rounded-lg'
+        : 'w-full min-h-11 px-3 py-2.5 text-sm rounded-lg'
 
   return (
     <button
