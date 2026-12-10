@@ -89,6 +89,46 @@ JD_BY_DEPT = {
     ),
 }
 
+# JD riêng theo phân công 04 NV vệ sinh (Excel)
+VE_SINH_PERSON_JDS: dict[str, tuple[str, str]] = {
+    "Bùi Thị Xuyên": (
+        "Vệ sinh — NV1 (Tầng 1 + tầng hầm sáng)",
+        "• Vai trò: Phụ trách khu vực — tầng hầm, WC tầng 1, vệ sinh lớp học tầng 4; quét sân ngoài.\n"
+        "• Buổi sáng: Vệ sinh 02 WC tầng 1 → xuống tầng hầm vệ sinh khu vực ăn sáng.\n"
+        "• 11h15–13h30: Duy trì tầng 1 và 02 WC; xử lý phát sinh.\n"
+        "• Đầu giờ chiều: Duy trì tầng 1, sảnh, hành lang, WC.\n"
+        "• Cuối ngày: Thu rác tầng 1; kiểm tra sảnh / WC.\n"
+        "• Ghi chú: Không xuống tầng hầm đầu ca; chỉ xuống sau khi xong 02 WC tầng 1.",
+    ),
+    "Nguyễn Thị Ngân": (
+        "Vệ sinh — NV2 (Tầng 2)",
+        "• Vai trò: Phụ trách khu vực — tầng 2 + lớp học; vệ sinh cầu thang 2 lần/ngày (sáng sớm và 15h trước đón phụ huynh).\n"
+        "• Buổi sáng: Vệ sinh tầng 2: lớp học, hành lang, WC, khu vực chung.\n"
+        "• 11h15–13h30: Duy trì tầng 2; xử lý phát sinh.\n"
+        "• Đầu giờ chiều: Duy trì / hỗ trợ theo lịch tổ.\n"
+        "• Cuối ngày: 16:00 vệ sinh thức ăn thừa, lau bàn, WC, sàn.\n"
+        "• Ghi chú: Cầu thang thoát hiểm tầng 2 — duy trì quét 1 lần/tuần.",
+    ),
+    "Trần Thị Hồng": (
+        "Vệ sinh — NV3 (Tầng 3 + tầng hầm trưa)",
+        "• Vai trò: Phụ trách khu vực — sảnh tầng 1, 3, 4, 5; khu ăn Dumbo và lớp tầng 3; lau cửa kính các tầng; vệ sinh thang máy trong–ngoài; thứ 7 vệ sinh tổng / giặt thảm; giám sát công việc các tầng.\n"
+        "• Buổi sáng: Sảnh và lớp tầng 3, khu vực chung và sảnh các tầng.\n"
+        "• 11h15–13h30: 11:30 trực tầng hầm giờ ăn trưa; xử lý đồ ăn / nước đổ, khu rửa tay và phát sinh.\n"
+        "• Đầu giờ chiều: 13:00 vệ sinh khu ăn trưa, chuẩn bị ăn xế 14:00.\n"
+        "• Cuối ngày: Kiểm tra lại tất cả sảnh và thang máy.\n"
+        "• Ghi chú: Đầu mối chính tầng hầm trong giờ ăn trưa.",
+    ),
+    "Trần Thị Hà": (
+        "Vệ sinh — NV4 (Tầng 4–5)",
+        "• Vai trò: Phụ trách khu vực — vệ sinh WC tầng 3, 4, 5; vệ sinh phòng thầy James hàng ngày; quét cầu thang thoát hiểm 1 lần/tuần.\n"
+        "• Buổi sáng: Vệ sinh WC tầng 3, 4, 5; khu thoát hiểm (quét 1 lần/tuần).\n"
+        "• 11h15–13h30: Duy trì tầng 4–5; xử lý phát sinh.\n"
+        "• Đầu giờ chiều: Kiểm tra lại WC, lớp học, hành lang tầng 3, 4, 5.\n"
+        "• Cuối ngày: Thu rác tầng 3–4–5; kiểm tra cuối ngày.\n"
+        "• Ghi chú: Việc chung / định kỳ xoay theo lịch tổ.",
+    ),
+}
+
 # Map department_names (HR) → node/role key
 DEPT_NAME_TO_ROLE = {
     "bep": "Bếp",
@@ -674,6 +714,13 @@ def load_jd_catalog() -> dict:
     # Khôi phục JD riêng từ bản employees đã có nếu file nguồn (.docx) không còn
     _seed_missing_person_jds_from_employees(by_person)
 
+    # Phân công 04 NV vệ sinh (Excel) — JD riêng theo người
+    for vs_name, (vs_title, vs_text) in VE_SINH_PERSON_JDS.items():
+        put_person(
+            vs_name,
+            make_jd(vs_title, vs_text, "excel/Phân công 04 NS vệ sinh", shared=False),
+        )
+
     # --- LUỒNG 4 ---
     mapping_l4 = [
         ("JD_Bep_truong_IQ.xlsx", "01. JD", "Bếp trưởng"),
@@ -957,6 +1004,10 @@ def person_jd_nodes(emp: dict, person_jd: dict) -> set[str]:
         out.add("Kế toán")
     elif "bao_tri" in src or "bảo trì" in src:
         out.add("Bảo trì")
+    elif "vệ sinh" in src or "ve sinh" in fold(src) or fold(name) in {
+        fold(n) for n in VE_SINH_PERSON_JDS
+    }:
+        out.add("Vệ sinh")
     elif nodes:
         pri = primary_node_name(emp)
         if pri:
@@ -1176,6 +1227,10 @@ def main():
         "Lã Thị Yến",
         "Chu Thị Thanh",
         "Nguyễn Bá Hùng",
+        "Bùi Thị Xuyên",
+        "Nguyễn Thị Ngân",
+        "Trần Thị Hồng",
+        "Trần Thị Hà",
     ):
         for e in emps:
             if e.get("name") == sample:
